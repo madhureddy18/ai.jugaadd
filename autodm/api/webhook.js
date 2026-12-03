@@ -4,6 +4,7 @@
 //   comment containing a keyword  -> public reply under the comment + private-reply DM with a "Send it" button
 //   they tap "Send it"/"I followed" -> follow check -> link (or "follow first", up to 3 tries, then link anyway)
 //   typed DMs never trigger by keyword; each reel's comments get THAT reel's DM
+//   one of OUR reels sent to us in DMs -> that reel's own flow (Send it -> follow check -> that reel's link); other reels: no reply
 // Stateless: which reel/step someone is on travels inside the button payload, so no database is needed.
 //
 // Env (Vercel → Settings → Environment Variables):
@@ -134,6 +135,22 @@ async function lastAutoInChat(uid) {
   return autos().length === 1 ? autos()[0] : null;
 }
 
+// A reel shared into our DMs: match it to the automation of THAT reel only (by reel id -> our media permalink/caption, or by the shared URL's code).
+async function sharedReelAuto(attachments) {
+  for (const at of attachments || []) {
+    if (!/^(ig_reel|reel|share|ig_post|media_share)$/.test(at.type || '')) continue;
+    const p = at.payload || {};
+    const id = p.reel_video_id || p.media_id || p.id || '';
+    const info = id ? await mediaInfo(String(id)) : { link: '', caption: '' };
+    const url = String(p.url || '');
+    const pool = autos().filter(a => a.shared_reel !== false);
+    const hit = (info.link || info.caption) ? (pool.find(a => a.reel_first && onReel(a, info)) || pool.find(a => onReel(a, info)))
+      : pool.find(a => [a.reel, ...(a.reels || [])].some(r => code(r) && url.includes(code(r))));
+    if (hit) return hit;
+  }
+  return null;
+}
+
 async function onMessage(m) {
   if (m.postback && !m.message) m.message = { text: m.postback.title || '', quick_reply: { payload: m.postback.payload } };
   if (!m.message || m.message.is_echo || !m.sender) return;
@@ -146,6 +163,15 @@ async function onMessage(m) {
     const [kind, id, n] = payload.split('|');
     if (kind !== 'SEND' && kind !== 'FOLLOWED') return;
     a = autoById(id); tries = Number(n) || 0;
+  } else if ((m.message.attachments || []).length) {
+    // someone sent one of OUR reels to us in DMs -> that reel's own DM flow (Send it -> follow check -> that reel's link).
+    // Unknown reels (other creators', reels with no DM set up) get no reply.
+    const sa = await sharedReelAuto(m.message.attachments);
+    if (!sa) { log('shared item ignored (not one of our DM reels)'); return; }
+    const who = await ig('GET', `${uid}?fields=username`).then(p => p.username || '').catch(() => '');
+    await send(myId, { id: uid }, openingMsg(sa, who));
+    log(`opening DM sent (${sa.id}) for a shared reel`);
+    return;
   } else {
     // typed DMs never trigger by keyword (people chat normally in DMs); only the old buttons' words continue a flow
     const t = (m.message.text || '').toLowerCase().trim();

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Make a game with AI and put it on Play Store</title>
+<meta name="description" content="Step by step: build a small game with Claude, publish it on Google Play (one-time US$25), and earn from ads.">
+<style>
+:root{--bg:#0b0f2a;--card:#141a40;--ink:#f6f4ee;--mute:#aab0d0;--acc:#ffc53d;--grn:#3ddc97;--org:#ff8a3d;--line:rgba(150,170,255,.25)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:680px;margin:0 auto;padding:0 16px 60px}
+.hero{padding:34px 4px 10px}.hero h1{margin:0 0 6px;font-size:clamp(28px,8vw,40px);line-height:1.1;color:var(--acc)}.hero p{margin:0;color:var(--mute)}
+.rule{background:rgba(61,220,151,.12);border:1px solid rgba(61,220,151,.5);border-radius:14px;padding:12px 14px;margin:18px 0}
+.warn{background:rgba(255,138,61,.12);border:1px solid rgba(255,138,61,.55);border-radius:14px;padding:12px 14px;margin:18px 0}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px 12px;margin:12px 0}
+.card h2{margin:0 0 8px;font-size:18px;padding-right:34px}.num{position:absolute;top:12px;right:14px;color:var(--acc);font-weight:800}
+.card ul{margin:6px 0 8px;padding-left:20px}.card li{margin:4px 0}
+pre{white-space:pre-wrap;background:#0a0d22;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:14px;margin:6px 0 8px}
+button{background:var(--acc);color:#1a1206;border:0;border-radius:10px;padding:8px 14px;font-weight:800;cursor:pointer}
+.tag{display:inline-block;background:rgba(255,197,61,.15);color:var(--acc);border-radius:8px;padding:1px 8px;font-size:13px;font-weight:700;margin-right:6px}
+.foot{color:var(--mute);font-size:13px;margin-top:22px}a{color:var(--acc)}
+</style></head><body><main>
+<div class="hero"><p>🎮 from @maddiee.makess</p><h1>Make a game with AI and put it on Play Store</h1><p>You bring the idea. Claude writes the code. Google Play puts it on phones. Ads pay you when people play.</p></div>
+<div class="rule">✅ <b>The whole path:</b> idea → Claude writes the game → test on your phone → Play Console (one-time <b>US$25 ≈ ₹2,100</b>) → 12 testers for 14 days → publish → ads.</div>
+
+<div class="card"><span class="num">1</span><h2>💡 Pick a tiny idea</h2>
+<p>Small and fun beats big. One-tap games are the easiest to finish: dodge, jump, catch, stack.</p>
+<ul><li>🛵 A scooty dodging potholes</li><li>🍵 Catch the falling chai cups</li><li>🧱 Stack the bricks as high as you can</li></ul>
+<p><span class="tag">tip</span>Finish one small game first. You can always make a bigger one next.</p></div>
+
+<div class="card"><span class="num">2</span><h2>🤖 Let Claude write the game</h2>
+<p>Use <b>Godot</b> (free, made for games, exports straight to Android). Paste this to Claude, then ask it to fix anything that doesn't work.</p>
+<pre id="p1">I want to make my first mobile game in Godot 4 (I'm a beginner). Idea: a scooty rides on a road and the player taps to jump over potholes. Coins appear on the road; touching one adds to the score. Speed slowly increases. Game over when the scooty hits a pothole, with a "Play again" button and the best score saved.
+Give me: the scene setup step by step, every script in full (GDScript), simple shapes for graphics I can replace later, and how to run it on my Android phone.</pre>
+<button onclick="cp('p1',this)">Copy prompt</button></div>
+
+<div class="card"><span class="num">3</span><h2>📱 Test it on your own phone</h2>
+<ul><li>Godot → Project → Export → Android. Claude can walk you through installing the Android export templates.</li>
+<li>Play it 20 times. Fix what feels annoying: Claude is great at "the jump feels too floaty, fix it".</li>
+<li>For Play Store you export an <b>Android App Bundle (.aab)</b>, not an APK.</li></ul></div>
+
+<div class="card"><span class="num">4</span><h2>💳 Make your Play Console account (one time)</h2>
+<ul><li>Go to <a href="https://play.google.com/console">play.google.com/console</a>, sign in with Gmail.</li>
+<li>Pay the <b>one-time US$25</b> registration fee (≈ ₹2,100) with a Visa or Mastercard card that works for international payments. No monthly or yearly fee.</li>
+<li>Verify your identity with a government ID. You must be 18 or older.</li></ul></div>
+
+<div class="card"><span class="num">5</span><h2>🧪 The 12 testers × 14 days rule</h2>
+<p>New <b>personal</b> accounts must run a <b>closed test</b> before going public: at least <b>12 testers</b> opted in for <b>14 days in a row</b>. Then you apply for production access.</p>
+<ul><li>Add their Gmail addresses in Play Console → Testing → Closed testing.</li>
+<li>They must join through your test link and install from Play Store, and stay in for all 14 days. If someone drops out, the count can fall below 12.</li>
+<li>Ask friends, family, classmates. Ask them to actually open the game a few times.</li></ul>
+<p><span class="tag">tester swap</span>Need testers? DM <a href="https://www.instagram.com/maddiee.makess/">@maddiee.makess</a> the word <b>TESTER</b> with your game's test link. We'll put creators together so you test each other's games.</p></div>
+
+<div class="card"><span class="num">6</span><h2>🚀 Publish</h2>
+<ul><li>Store listing: game name, short description, icon (512×512), a few screenshots. Claude can write the description.</li>
+<li>Fill the content rating form, the data safety form and a privacy policy link (ask Claude to write a simple privacy page).</li>
+<li>Send it for review. Keep about a week free between submitting and going live.</li></ul></div>
+
+<div class="card"><span class="num">7</span><h2>📺 Earn from ads (AdMob)</h2>
+<ul><li>Make a free <a href="https://admob.google.com">AdMob</a> account and create an ad unit for your game.</li>
+<li>Show an ad between rounds (after game over), not in the middle of play: players stay happier.</li>
+<li>Payouts go to your bank once you cross AdMob's payment threshold; add your PAN and bank details in AdMob payments.</li></ul>
+<pre id="p2">Add Google AdMob to my Godot 4 Android game. Show a test interstitial ad after every 3rd game over, and a rewarded ad that gives +1 life. Use Google's test ad IDs first, and tell me exactly where to swap in my real ad unit IDs.</pre>
+<button onclick="cp('p2',this)">Copy prompt</button></div>
+
+<div class="warn">⚠️ <b>Be real about the money:</b> most small games earn a little at first. What grows it: more players (share it, make reels about it), a fun first 10 seconds, and making your next game better. Never click your own ads; AdMob bans accounts for that.</div>
+
+<p class="foot">Fees and rules are from Google Play Console Help at the time of writing (one-time US$25 registration; 12 testers for 14 days for new personal accounts) and can change; check play.google.com/console before you pay. Follow <a href="https://www.instagram.com/maddiee.makess/">@maddiee.makess</a> for more ways to build with AI.</p>
+</main>
+<script>
+function cp(id,b){navigator.clipboard.writeText(document.getElementById(id).innerText).then(()=>{const t=b.innerText;b.innerText='Copied ✓';setTimeout(()=>b.innerText=t,1500)})}
+</script>
+</body></html>
