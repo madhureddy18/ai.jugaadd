@@ -85,10 +85,10 @@ window.SCENE = {
     rbox(BED.w + 0.06, 0.75, 0.08, SM(0x6b4a33, 0.6), BED.x, 0.62, BED.z - BED.d / 2 - 0.02, 0.03);
     const pillow = rbox(0.55, 0.12, 0.34, SM(0xfafafa, 0.8), BED.x - 0.55, 0.57, BED.z - 0.4, 0.06); pillow.rotation.x = -0.25;
     // nightstand + lamp + piggy bank (right of Maddie, under the hover-bot)
-    const DY = 0.62, NS = { x: 0.55, z: -0.75 };
+    const DY = 0.62, NS = { x: 0.47, z: -0.82 };
     rbox(0.5, DY, 0.45, SM(0xc99a6a, 0.6), NS.x, DY / 2, NS.z, 0.02); rbox(0.36, 0.015, 0.02, SM(0x6b4a33, 0.5), NS.x, DY * 0.55, NS.z + 0.23, 0.005);
     cyl(0.05, 0.07, 0.03, SM(0x333333, 0.4), NS.x + 0.13, DY + 0.015, NS.z - 0.1, 16); cyl(0.01, 0.01, 0.22, SM(0x333333, 0.4), NS.x + 0.13, DY + 0.13, NS.z - 0.1, 8);
-    const shade = cyl(0.08, 0.12, 0.12, new THREE.MeshStandardMaterial({ color: 0xffe2a8, emissive: 0xffb45a, emissiveIntensity: 0.6, roughness: 0.8, side: THREE.DoubleSide }), NS.x + 0.13, DY + 0.27, NS.z - 0.1, 24);
+    const shade = cyl(0.08, 0.12, 0.12, new THREE.MeshStandardMaterial({ color: 0xffe2a8, emissive: 0xffb45a, emissiveIntensity: 0.3, roughness: 0.8, side: THREE.DoubleSide }), NS.x + 0.13, DY + 0.27, NS.z - 0.1, 24);
     const pig = grp(NS.x - 0.08, DY, NS.z + 0.06); pig.rotation.y = -0.6;
     const pigM = SM(0xff8fb1, 0.35, { metalness: 0.05 });
     { const b = sph(0.085, pigM, 0, 0.085, 0, pig); b.scale.set(1.25, 1, 1); const sn = cyl(0.032, 0.035, 0.03, pigM, 0.11, 0.085, 0, 16, pig); sn.rotation.z = Math.PI / 2;
@@ -158,12 +158,12 @@ window.SCENE = {
             #include <alphatest_fragment>`); };
       M.head.add(sh); })();
     // Maddie's empty wallet (right hand) for the hook
-    const wal = new THREE.Group(); M.arms[1].hand.add(wal); wal.position.set(-0.04, 0.05, 0.03);
+    const wal = new THREE.Group(); M.arms[1].hand.add(wal); wal.position.set(-0.04, 0.05, 0.03); wal.scale.setScalar(1.6);
     const walM = SM(0x7a4a2a, 0.55); const wa = rbox(0.12, 0.085, 0.012, walM, -0.03, 0, 0, 0.01, wal); const wb = rbox(0.12, 0.085, 0.012, walM, 0.03, 0, 0, 0.01, wal);
     wa.rotation.y = 0.5; wb.rotation.y = -0.5; rbox(0.1, 0.06, 0.004, SM(0x4b2a16, 0.6), 0, 0, 0.004, 0.004, wal);
 
     // ================= PROPS (all real 3D, floating between them) =================
-    const A = new THREE.Vector3(0.12, 1.42, -0.35);     // the "stage" in the air between Maddie and the bot
+    const A = new THREE.Vector3(0.1, 1.86, -0.8);       // the "stage": floating above, between Maddie and the bot (keeps faces + caption band clear)
     const glowSprite = (col, s) => { const tx = K.canvasTex(128, 128, (x, w, h) => { const g = x.createRadialGradient(64, 64, 2, 64, 64, 62); g.addColorStop(0, col); g.addColorStop(1, 'rgba(0,0,0,0)'); x.fillStyle = g; x.fillRect(0, 0, w, h); });
       const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tx, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false })); sp.scale.setScalar(s); return sp; };
     // --- dust puff from the empty wallet
@@ -178,7 +178,7 @@ window.SCENE = {
       [-0.04, 0.04].forEach(x => { const st = cyl(0.022, 0.022, 0.03, SM(0x111111, 0.5), x, -0.03, 0.085, 16, ctrl); st.rotation.x = Math.PI / 2; });
       const halo = glowSprite('rgba(255,140,60,0.55)', 0.75); ctrl.add(halo); halo.position.z = -0.05; }
     // --- coins (burst on WHAT, rain into the piggy bank on ADS)
-    const coinGeo = new THREE.CylinderGeometry(0.03, 0.03, 0.008, 24), coinM = SM(0xffc63a, 0.25, { metalness: 0.85, emissive: 0x6a4200, emissiveIntensity: 0.35 });
+    const coinGeo = new THREE.CylinderGeometry(0.03, 0.03, 0.008, 24), coinM = SM(0xffc63a, 0.25, { metalness: 0.85, emissive: 0x6a4200, emissiveIntensity: 0.2 });
     const burst = Array.from({ length: 22 }, (_, i) => { const m = new THREE.Mesh(coinGeo, coinM); S.add(m); const a = rng() * Math.PI * 2, el = (rng() - 0.3) * 1.2; return { m, d: new THREE.Vector3(Math.cos(a) * Math.cos(el), Math.sin(el) + 0.6, Math.sin(a) * Math.cos(el) * 0.6), sp: 0.7 + rng() * 0.8, r: rng() * 6 }; });
     // --- "make": code blocks that assemble into a hologram panel
     const codeLines = ['function update() {', '  scooty.x += speed;', '  if (pothole.hit(scooty))', '    scooty.jump();', '  coins += pickup();', '  score++;', '}', 'showAd(every: 3 levels);', 'publish("Play Store");'];
@@ -192,10 +192,10 @@ window.SCENE = {
         hx.fillText(s, 30, 92 + i * 36); if (chars <= 0 && Math.floor(t * 3) % 2) hx.fillRect(30 + hx.measureText(s).width + 3, 72 + i * 36, 13, 26); });
       holoTex.needsUpdate = true; };
     const holo = new THREE.Mesh(new THREE.PlaneGeometry(0.64, 0.42), new THREE.MeshBasicMaterial({ map: holoTex, transparent: true, depthWrite: false, toneMapped: false, side: THREE.DoubleSide }));
-    holo.position.set(A.x + 0.05, A.y + 0.05, A.z); S.add(holo);
+    holo.position.set(A.x + 0.02, A.y + 0.04, A.z); S.add(holo);
     const blockTex = K.canvasTex(64, 64, (x, w, h) => { x.fillStyle = '#0f3a5c'; x.fillRect(0, 0, w, h); x.strokeStyle = '#6ee0ff'; x.lineWidth = 5; x.strokeRect(3, 3, w - 6, h - 6); x.fillStyle = '#9ff0ff'; x.font = '800 22px monospace'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('</>', 32, 34); });
     const blocks = Array.from({ length: 14 }, (_, i) => { const m = new THREE.Mesh(new RB(0.06, 0.06, 0.06, 2, 0.01), new THREE.MeshBasicMaterial({ map: blockTex, toneMapped: false })); S.add(m);
-      const tgt = new THREE.Vector3(A.x + 0.05 + ((i % 7) - 3) * 0.085, A.y + 0.05 + (Math.floor(i / 7) - 0.5) * 0.12, A.z); const from = new THREE.Vector3(R.g.position.x + (rng() - 0.5) * 0.2, DY + 0.45 + (rng() - 0.5) * 0.2, R.g.position.z + 0.05);
+      const tgt = new THREE.Vector3(A.x + 0.02 + ((i % 7) - 3) * 0.07, A.y + 0.04 + (Math.floor(i / 7) - 0.5) * 0.1, A.z); const from = new THREE.Vector3(R.g.position.x + (rng() - 0.5) * 0.2, DY + 0.45 + (rng() - 0.5) * 0.2, R.g.position.z + 0.05);
       return { m, tgt, from, d: i * 0.05 }; });
     // --- the game diorama: scooty dodging potholes on a Hyderabad road, mini Charminar behind
     const dio = grp(A.x, A.y - 0.08, A.z);
@@ -228,8 +228,8 @@ window.SCENE = {
     drawScore(0);
     // --- the Play door: a glowing arch with a multi-colour play triangle
     const door = grp(A.x - 0.02, A.y - 0.02, A.z - 0.25);
-    { const triC = K.canvasTex(256, 256, (x, w, h) => { const cols = ['#00d4a0', '#3aa0ff', '#ffcf3a', '#ff4d6a']; x.save(); x.beginPath(); x.moveTo(60, 30); x.lineTo(220, 128); x.lineTo(60, 226); x.closePath(); x.clip();
-        x.fillStyle = cols[0]; x.fillRect(0, 0, w, h); x.fillStyle = cols[1]; x.beginPath(); x.moveTo(60, 30); x.lineTo(140, 128); x.lineTo(60, 226); x.fill(); x.fillStyle = cols[2]; x.beginPath(); x.moveTo(140, 128); x.lineTo(220, 128); x.lineTo(60, 226); x.fill(); x.fillStyle = cols[3]; x.beginPath(); x.moveTo(140, 128); x.lineTo(60, 226); x.lineTo(100, 226); x.fill(); x.restore(); });
+    { const triC = K.canvasTex(256, 256, (x, w, h) => { const g = x.createLinearGradient(60, 30, 220, 226); g.addColorStop(0, '#5ff0c0'); g.addColorStop(1, '#3a8cff'); x.fillStyle = g;
+        x.beginPath(); x.moveTo(70, 34); x.quadraticCurveTo(56, 34, 56, 50); x.lineTo(56, 206); x.quadraticCurveTo(56, 222, 70, 222); x.lineTo(212, 140); x.quadraticCurveTo(226, 128, 212, 116); x.closePath(); x.fill(); });
       const archM = GM(0x8fd8ff, 1.2);
       const fr = new THREE.Mesh(new THREE.TorusGeometry(0.26, 0.022, 12, 60, Math.PI), archM); fr.position.y = 0.12; door.add(fr);
       [-0.26, 0.26].forEach(x => { const p = cyl(0.022, 0.022, 0.4, archM, x, -0.08, 0, 14, door); });
@@ -237,7 +237,7 @@ window.SCENE = {
       const tri = new THREE.Mesh(new THREE.PlaneGeometry(0.3, 0.3), new THREE.MeshBasicMaterial({ map: triC, transparent: true, toneMapped: false })); tri.position.set(0, 0.0, 0.01); door.add(tri); door.userData.tri = tri;
       const halo = glowSprite('rgba(120,220,255,0.6)', 1.3); halo.position.z = -0.05; door.add(halo); }
     // --- price tag ₹2,000 + "ONCE"
-    const tag = grp(A.x + 0.28, A.y + 0.12, A.z + 0.05);
+    const tag = grp(A.x + 0.12, A.y + 0.06, A.z + 0.08);
     { const tagTex = K.canvasTex(320, 180, (x, w, h) => { x.fillStyle = '#ffd04a'; x.beginPath(); x.moveTo(40, 0); x.lineTo(w, 0); x.lineTo(w, h); x.lineTo(40, h); x.lineTo(0, h / 2); x.closePath(); x.fill(); x.fillStyle = '#5a3a00'; x.beginPath(); x.arc(34, h / 2, 12, 0, 7); x.fill();
         x.fillStyle = '#2b1a00'; x.font = `800 74px ${FR}`; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('₹2,000', 185, 76); x.font = `700 30px ${FR}`; x.fillText('one time', 185, 140); });
       const tg = new THREE.Mesh(new THREE.PlaneGeometry(0.3, 0.17), new THREE.MeshStandardMaterial({ map: tagTex, roughness: 0.5, side: THREE.DoubleSide, emissive: 0x332200, emissiveIntensity: 0.4 })); tg.position.set(0.15, -0.1, 0); tag.add(tg);
@@ -263,7 +263,7 @@ window.SCENE = {
     const zTex = K.canvasTex(64, 64, (x, w, h) => { x.fillStyle = '#cfe0ff'; x.font = `800 52px ${FR}`; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('Z', 32, 34); });
     const zz = [0, 1, 2].map(i => { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: zTex, transparent: true, depthWrite: false, toneMapped: false })); S.add(s); return { s, i }; });
     // --- CTA sign + paper plane
-    const signG = grp(A.x - 0.02, A.y + 0.08, A.z + 0.05);
+    const signG = grp(A.x - 0.02, A.y + 0.02, A.z + 0.05);
     { const sTex = K.canvasTex(640, 400, (x, w, h) => { const g = x.createLinearGradient(0, 0, w, h); g.addColorStop(0, '#ff8a3d'); g.addColorStop(1, '#e8492f'); x.fillStyle = g; x.beginPath(); x.roundRect(6, 6, w - 12, h - 12, 46); x.fill(); x.strokeStyle = '#fff2d8'; x.lineWidth = 8; x.stroke();
         x.fillStyle = '#fff'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.font = `700 50px ${FR}`; x.fillText('💬 Comment', w / 2, 90); x.font = `800 150px ${FR}`; x.fillText('GAME', w / 2, 210);
         x.font = `700 40px ${FR}`; x.fillStyle = '#fff2d8'; x.fillText('📩 or send this reel to me', w / 2, 330); });
@@ -283,7 +283,7 @@ window.SCENE = {
     const key = new THREE.DirectionalLight(0xfff0dc, 1.0); key.position.set(1.2, 2.8, 2.2); key.target.position.set(0, 0.9, -0.8); key.castShadow = true; key.shadow.mapSize.set(2048, 2048); key.shadow.bias = -0.0005;
     key.shadow.camera.left = -3; key.shadow.camera.right = 3; key.shadow.camera.top = 3; key.shadow.camera.bottom = -3; S.add(key); S.add(key.target);
     const front = new THREE.DirectionalLight(0xffffff, 0.55); front.position.set(-0.3, 1.4, 3); front.target.position.set(0, 1, -0.8); S.add(front); S.add(front.target);
-    const lampL = new THREE.PointLight(0xffb45a, 1.4, 3.2, 1.5); lampL.position.set(NS.x + 0.13, DY + 0.3, NS.z - 0.05); S.add(lampL);
+    const lampL = new THREE.PointLight(0xffb45a, 1.0, 3.2, 1.5); lampL.position.set(NS.x + 0.13, DY + 0.3, NS.z - 0.05); S.add(lampL);
     const winL = new THREE.PointLight(0xff9a6a, 0.8, 4, 1.4); winL.position.set(1.2, 1.7, WZ + 0.6); S.add(winL);
     const fairyL = new THREE.PointLight(0xff7ab8, 0.5, 3, 1.6); fairyL.position.set(-0.5, 2.4, WZ + 0.5); S.add(fairyL);
     const propL = new THREE.PointLight(0x8fd8ff, 0, 1.6, 1.6); propL.position.copy(A).add(new THREE.Vector3(0, 0.1, 0.35)); S.add(propL);
@@ -318,7 +318,7 @@ window.SCENE = {
       const [aL, aR] = M.arms;
       aR.sh.rotation.set(-0.3 - wk * 0.5, -0.15 - wk * 0.25, 0.05); aR.el.rotation.set(-0.15 - wk * 0.6, 0, 0);
       aL.sh.rotation.set(-0.3, 0.15, -0.05); aL.el.rotation.set(-0.1, 0, 0);
-      wal.visible = wk > 0.05; wal.scale.setScalar(cl(wk * 1.4));
+      wal.visible = wk > 0.05; wal.scale.setScalar(1.6 * cl(wk * 1.4));
       let rL = [-0.2, 0.05]; const explain = t >= C.PLAY && t < C.WHAT || (t >= C.MAKE && t < C.NODEV) || (t >= C.CODE && t < C.IDEA) || (t >= C.STORE && t < C.ONCE) || (t >= C.LIFE && t < C.SLEEP) || (t >= C.ESP && t < C.CTA) || t >= C.SHARE;
       if (explain) rL = [0.42, 0.02]; if (t >= C.IDEA && t < C.STORE) rL = [0.75, -0.15];
       rYaw = sm(rYaw, rL[0], k); rPitch = sm(rPitch, rL[1], k);
@@ -341,47 +341,47 @@ window.SCENE = {
       // code blocks fly from the bot into a panel (MAKE..CODE), panel types code (CODE..IDEA)
       const bA = t < C.MAKE + 0.3 ? 0 : t < C.CODE + 0.2 ? 1 : 1 - pr(t, C.CODE + 0.2, C.CODE + 0.5);
       blocks.forEach(b => { const k = eo(pr(t, C.MAKE + 0.3 + b.d, C.MAKE + 1.0 + b.d)); b.m.visible = bA > 0 && k > 0; b.m.position.lerpVectors(b.from, b.tgt, k); b.m.position.y += Math.sin(k * Math.PI) * 0.12; b.m.rotation.set(t * 2 + b.d * 9, t * 3, 0); b.m.scale.setScalar(bA * (0.6 + 0.4 * k)); });
-      const hA = win(t, C.CODE - 0.05, C.IDEA - 0.05, 0.3, 0.25); holo.visible = hA > 0.01; holo.scale.set(hA, hA, 1); holo.rotation.y = -0.2 + Math.sin(t * 0.8) * 0.05;
+      const hA = win(t, C.CODE - 0.05, C.IDEA - 0.05, 0.3, 0.25); holo.visible = hA > 0.01; holo.scale.set(hA * 0.82, hA * 0.82, 1); holo.rotation.y = -0.2 + Math.sin(t * 0.8) * 0.05;
       if (holo.visible) drawHolo(Math.floor(pr(t, C.CODE + 0.1, B('idea') + 0.4) * 170), t);
       // diorama: appears on IDEA, plays through FUN, shrinks into an "app" and flies into the Play door on STORE
       const dA = t < C.IDEA ? 0 : eb(pr(t, C.IDEA + 0.3, C.IDEA + 0.8)), into = eo(pr(t, C.STORE + 0.5, C.STORE + 1.3));
-      dio.visible = dA > 0.01 && into < 0.99; dio.scale.setScalar(dA * 1.05 * (1 - into * 0.85)); dio.position.set(A.x + into * -0.12, A.y - 0.08 + Math.sin(t * 1.5) * 0.012 + into * 0.03, A.z - into * 0.25);
+      dio.visible = dA > 0.01 && into < 0.99; dio.scale.setScalar(dA * 0.82 * (1 - into * 0.85)); dio.position.set(A.x + into * -0.12, A.y - 0.08 + Math.sin(t * 1.5) * 0.012 + into * 0.03, A.z - into * 0.25);
       dioIn.rotation.y = -0.55 + Math.sin(t * 0.6) * 0.15 + into * 0.55;
       if (dio.visible) { const run = t - C.IDEA; dio.userData.roadTex.offset.y = -run * 0.9; const sx = -0.02;
         let jump = 0; potholes.forEach(p => { const u = ((run * 0.45 + p.off) % 1); const x = 0.29 - u * 0.58; p.p.position.set(x, 0.002, 0.07); const d = Math.abs(x - sx); if (d < 0.07) jump = Math.max(jump, Math.cos(d / 0.07 * Math.PI / 2)); });
         dioCoins.forEach(c => { const u = ((run * 0.45 + c.off) % 1); const x = 0.29 - u * 0.58; c.c.position.set(x, 0.05, 0.07); c.c.rotation.z = t * 5; c.c.visible = x > sx + 0.01 || x < sx - 0.04; });
         scooty.position.set(sx, jump * 0.06, 0.07); scooty.rotation.z = jump * 0.25; drawScore(Math.floor(cl(run / 6) * 120)); }
       // the Play door on STORE..ADS
-      const doorA = win(t, C.STORE + 0.1, C.ADS - 0.1, 0.45, 0.35); door.visible = doorA > 0.01; door.scale.setScalar(doorA * (1 + 0.15 * K.pulse(t, C.STORE + 1.3, 0.4))); door.rotation.y = Math.sin(t * 0.7) * 0.12; door.userData.tri.rotation.z = Math.sin(t * 2) * 0.05;
-      door.position.x = A.x - 0.02 - eo(pr(t, C.ONCE, C.ONCE + 0.4)) * 0.16;
+      const doorA = win(t, C.STORE + 0.1, C.ADS - 0.1, 0.45, 0.35); door.visible = doorA > 0.01; door.scale.setScalar(doorA * 0.62 * (1 + 0.15 * K.pulse(t, C.STORE + 1.3, 0.4))); door.rotation.y = Math.sin(t * 0.7) * 0.12; door.userData.tri.rotation.z = Math.sin(t * 2) * 0.05;
+      door.position.x = A.x - 0.02 - eo(pr(t, C.ONCE, C.ONCE + 0.4)) * 0.14;
       // price tag (store line, after "two thousand")
       const tagA = win(t, B('store') + 1.6, C.ADS - 0.15, 0.4, 0.3); tag.visible = tagA > 0.01; tag.scale.setScalar(tagA); tag.rotation.z = Math.sin(t * 2.4) * 0.12 + K.wobble(t, B('store') + 1.6, 0.4, 12, 3);
-      tag.position.x = A.x + 0.28 - eo(pr(t, C.ONCE, C.ONCE + 0.4)) * 0.05;
+      tag.position.x = A.x + 0.12 - eo(pr(t, C.ONCE, C.ONCE + 0.4)) * 0.02; tag.scale.multiplyScalar(0.8);
       // calendar pages flying off on ONCE/LIFE ("not every month")
       pages.forEach(p => { const t0 = C.ONCE + 0.3 + p.i * 0.12, dt = t - t0; if (dt < 0 || t > C.ADS + 0.3) { p.p.visible = false; return; } p.p.visible = true;
         const fall = eo(cl(dt / 1.4)); p.p.position.set(A.x + 0.25 + Math.cos(p.a) * fall * 0.6, A.y - 0.05 + fall * (0.35 + p.sp * 0.2) - dt * dt * 0.15, A.z + 0.1 + Math.sin(p.a) * fall * 0.3);
         p.p.rotation.set(dt * 3 * p.sp, dt * 4, dt * 2); p.p.scale.setScalar(cl(1.2 - dt * 0.5)); });
       const infA = win(t, B('life') + 0.1, C.ADS - 0.1, 0.4, 0.3); inf.visible = infA > 0.01; inf.scale.setScalar(infA * 1.1); inf.rotation.set(0, Math.sin(t) * 0.3, 0);
-      inf.position.set(A.x + 0.28, A.y - 0.12, A.z + 0.05);
+      inf.position.set(A.x + 0.2, A.y - 0.08, A.z + 0.08); inf.scale.multiplyScalar(0.8);
       // ring of phones + ads + coin rain into the piggy bank (ADS..CTA)
       const ringA = win(t, C.ADS, C.CTA - 0.2, 0.5, 0.4);
       phones.forEach(p => { p.m.visible = ringA > 0.01; if (!p.m.visible) return; const ang = p.i / 8 * Math.PI * 2 + t * 0.35;
-        p.m.position.set(A.x + Math.cos(ang) * 0.42 * ringA, A.y + 0.02 + Math.sin(ang) * 0.24 * ringA, A.z + Math.sin(ang * 0.5) * 0.05); p.m.rotation.set(0, -0.15, Math.sin(t + p.i) * 0.1); p.m.scale.setScalar(ringA);
+        p.m.position.set(A.x + Math.cos(ang) * 0.38 * ringA, A.y + 0.04 + Math.sin(ang) * 0.13 * ringA, A.z + Math.sin(ang) * 0.12); p.m.rotation.set(0, -0.15, Math.sin(t + p.i) * 0.1); p.m.scale.setScalar(ringA);
         const showAd = t >= B('ads') + 0.9 && ((Math.floor((t - B('ads')) * 1.3) + p.i) % 3 === 0); p.m.material[4].map = showAd ? pAd : pGame; });
       flyCoins.forEach(c => { const per = 1.3, t0 = B('ads') + 1.2 + c.d, dt = t - t0; if (dt < 0 || t > C.CTA) { c.m.visible = false; return; } const u = (dt % (per * 3)) / per; if (u > 1) { c.m.visible = false; return; }
         const ph = phones[c.src].m.position; c.m.visible = true; const x = lerp(ph.x, pigP.x, u), z = lerp(ph.z, pigP.z, u), y = lerp(ph.y, pigP.y, u) + Math.sin(u * Math.PI) * 0.25; c.m.position.set(x, y, z); c.m.rotation.set(u * 10, u * 6, 0); c.m.scale.setScalar(1 - u * 0.4); });
-      const pp = t > B('ads') + 1.2 && t < C.CTA ? Math.max(0, Math.sin((t - B('ads')) * 7.5)) : 0; pig.scale.setScalar(1 + pp * 0.06); pigGlow.intensity = pp * 0.8 + (t > B('ads') + 1.2 && t < C.CTA + 0.5 ? 0.25 : 0);
+      const pp = t > B('ads') + 1.2 && t < C.CTA ? Math.max(0, Math.sin((t - B('ads')) * 7.5)) : 0; pig.scale.setScalar(1 + pp * 0.06); pigGlow.intensity = pp * 0.3 + (t > B('ads') + 1.2 && t < C.CTA + 0.5 ? 0.1 : 0);
       // Zzz
       zz.forEach(z => { const p = ((t * 0.5 + z.i / 3) % 1), on = cl((t - C.ESP) * 2) * (t < C.CTA ? 1 : 0); z.s.position.set(-0.05 + p * 0.25, 1.95 + p * 0.3, -0.85); z.s.scale.setScalar(0.06 + p * 0.06); z.s.material.opacity = on * Math.sin(p * Math.PI); });
       // CTA sign + paper plane (send this reel to me) + friends' phones (share)
-      const sA = t < C.CTA ? 0 : eb(pr(t, C.CTA + 0.1, C.CTA + 0.55)); signG.visible = sA > 0.01; signG.scale.setScalar(sA * (1 + 0.03 * Math.sin(t * 6) * cl((t - C.CTA - 0.6) * 2))); signG.rotation.y = Math.sin(t * 0.8) * 0.12;
-      const pt = pr(t, B('cta') + 1.9, B('cta') + 3.4); plane.visible = pt > 0 && pt < 1; const px = lerp(-0.25, 0.55, pt), py = A.y - 0.22 + Math.sin(pt * Math.PI) * 0.18, pz = lerp(-0.75, 0.6, eo(pt));
+      const sA = t < C.CTA ? 0 : eb(pr(t, C.CTA + 0.1, C.CTA + 0.55)); signG.visible = sA > 0.01; signG.scale.setScalar(sA * 0.82 * (1 + 0.03 * Math.sin(t * 6) * cl((t - C.CTA - 0.6) * 2))); signG.rotation.y = Math.sin(t * 0.8) * 0.12;
+      const pt = pr(t, B('cta') + 1.9, B('cta') + 3.4); plane.visible = pt > 0 && pt < 1; const px = lerp(-0.35, 0.45, pt), py = A.y - 0.3 + Math.sin(pt * Math.PI) * 0.2, pz = lerp(-0.7, 0.5, eo(pt));
       plane.position.set(px, py, pz); plane.lookAt(px + 0.3, py + Math.cos(pt * Math.PI) * 0.15, pz + 0.6); plane.rotateZ(Math.sin(t * 8) * 0.15);
-      friends.forEach(f => { const fa = win(t, C.SHARE + 0.3 + f.i * 0.25, D, 0.35, 0.2); f.m.visible = fa > 0.01; f.m.scale.setScalar(fa); f.m.position.set(A.x + (f.i - 1) * 0.2, A.y - 0.31 + Math.sin(t * 2 + f.i) * 0.01, A.z + 0.12); f.m.rotation.set(-0.1, 0, (f.i - 1) * -0.12); });
+      friends.forEach(f => { const fa = win(t, C.SHARE + 0.3 + f.i * 0.25, D, 0.35, 0.2); f.m.visible = fa > 0.01; f.m.scale.setScalar(fa); f.m.position.set(0.3 + f.i * 0.12, 1.5 + f.i * 0.03 + Math.sin(t * 2 + f.i) * 0.01, -0.55); f.m.rotation.set(-0.1, -0.2, (f.i - 1) * -0.12); });
       // lighting mood
       const n = night(t);
       hemi.intensity = lerp(0.9, 0.38, n); key.intensity = lerp(1.0, 0.22, n); front.intensity = lerp(0.55, 0.25, n); winL.color.setHex(n > 0.5 ? 0x7a9aff : 0xff9a6a); winL.intensity = lerp(0.8, 1.0, n);
-      lampL.intensity = lerp(1.4, 0.7, n); propL.intensity = (ctrl.visible || holo.visible || dio.visible || door.visible || signG.visible ? 0.8 : 0) + n * 0.3;
+      lampL.intensity = lerp(1.0, 0.6, n); propL.intensity = (ctrl.visible || holo.visible || dio.visible || door.visible || signG.visible ? 0.8 : 0) + n * 0.3;
       if (Math.floor(t * 10) % 3 === 0) drawSky(n, t);
       fairy.forEach(f => f.m.color.copy(f.base).multiplyScalar(0.6 + 0.4 * (0.5 + 0.5 * Math.sin(t * 3 + f.ph))));
     };
@@ -390,21 +390,21 @@ window.SCENE = {
     const P = (pos, look, fov) => ({ pos, look, fov });
     const MHL = [-0.2, 1.46, -0.94], RHL = [NS.x - 0.02, 1.15, NS.z + 0.02], AL = [A.x, A.y, A.z];
     const sh = {
-      est: [P([0.3, 1.6, 2.7], [-0.05, 1.25, -1.0], 44), P([0.05, 1.52, 1.6], [-0.08, 1.35, -0.9], 36)],
-      mad: [P([0.08, 1.48, 1.3], MHL, 30), P([0.06, 1.47, 1.12], MHL, 30)],
-      robo: [P([0.15, 1.25, 1.25], RHL, 30), P([0.16, 1.24, 1.08], RHL, 30)],
-      prop: [P([0.1, 1.5, 0.95], AL, 34), P([0.12, 1.48, 0.8], AL, 34)],
-      propL: [P([-0.35, 1.55, 0.95], [A.x + 0.05, A.y, A.z], 36), P([-0.3, 1.52, 0.82], [A.x + 0.05, A.y, A.z], 36)],
-      propR: [P([0.6, 1.5, 0.9], [A.x - 0.05, A.y, A.z], 36), P([0.55, 1.48, 0.78], [A.x - 0.05, A.y, A.z], 36)],
-      two: [P([0.1, 1.55, 1.75], [0.05, 1.3, -0.6], 40), P([0.06, 1.54, 1.6], [0.05, 1.3, -0.6], 40)],
-      pig: [P([0.45, 1.3, 0.75], [0.35, 1.05, -0.55], 38), P([0.4, 1.32, 0.68], [0.3, 1.1, -0.55], 40)],
-      wide: [P([0.15, 1.6, 1.9], [0.08, 1.35, -0.5], 42), P([0.12, 1.58, 1.75], [0.08, 1.35, -0.5], 42)],
-      cta: [P([0.05, 1.5, 1.75], [0.02, 1.32, -0.5], 42), P([0.05, 1.49, 1.55], [0.02, 1.32, -0.5], 42)],
+      est: [P([0.2, 1.58, 2.3], [0.02, 1.45, -0.9], 42), P([0.08, 1.52, 1.85], [0.02, 1.47, -0.9], 40)],
+      mad: [P([0.06, 1.52, 1.55], [-0.16, 1.55, -0.94], 32), P([0.05, 1.52, 1.4], [-0.16, 1.55, -0.94], 32)],
+      robo: [P([0.42, 1.28, 0.85], [RHL[0], RHL[1] + 0.12, RHL[2]], 34), P([0.42, 1.28, 0.72], [RHL[0], RHL[1] + 0.12, RHL[2]], 34)],
+      prop: [P([0.05, 1.55, 1.85], [0.02, 1.57, -0.85], 38), P([0.06, 1.55, 1.68], [0.02, 1.57, -0.85], 38)],
+      propL: [P([-0.32, 1.57, 1.78], [0.0, 1.57, -0.85], 38), P([-0.28, 1.56, 1.62], [0.0, 1.57, -0.85], 38)],
+      propR: [P([0.45, 1.55, 1.78], [0.06, 1.56, -0.85], 38), P([0.4, 1.55, 1.62], [0.06, 1.56, -0.85], 38)],
+      two: [P([0.12, 1.52, 2.1], [0.1, 1.5, -0.7], 40), P([0.1, 1.52, 1.95], [0.1, 1.5, -0.7], 40)],
+      pig: [P([0.75, 1.2, 0.45], [0.4, 1.0, -0.78], 38), P([0.7, 1.22, 0.35], [0.38, 1.04, -0.78], 40)],
+      wide: [P([0.15, 1.55, 2.15], [0.1, 1.53, -0.7], 40), P([0.12, 1.55, 2.0], [0.1, 1.53, -0.7], 40)],
+      cta: [P([0.06, 1.55, 2.05], [0.08, 1.52, -0.7], 40), P([0.06, 1.55, 1.85], [0.08, 1.52, -0.7], 40)],
     };
     const plan = [
       [C.HOOK, C.PLAY, sh.est], [C.PLAY, C.WHAT, sh.robo], [C.WHAT, C.MAKE, sh.prop], [C.MAKE, C.NODEV, sh.propR], [C.NODEV, C.CODE, sh.mad], [C.CODE, C.IDEA, sh.propL],
       [C.IDEA, C.FUN, sh.prop], [C.FUN, C.STORE, sh.mad], [C.STORE, C.ONCE, sh.two], [C.ONCE, C.LIFE, sh.mad], [C.LIFE, C.ADS, sh.propR],
-      [C.ADS, C.SLEEP, sh.wide], [C.SLEEP, C.ESP, sh.mad], [C.ESP, C.CTA, sh.pig], [C.CTA, C.SHARE, sh.cta], [C.SHARE, D + 5, sh.two],
+      [C.ADS, C.SLEEP, sh.wide], [C.SLEEP, C.ESP, sh.mad], [C.ESP, C.CTA, sh.pig], [C.CTA, C.SHARE, sh.cta], [C.SHARE, D + 5, sh.wide],
     ];
     const SHAKE = [C.WHAT, C.ONCE];
     const smooth = k => k * k * (3 - 2 * k);
@@ -431,16 +431,16 @@ window.SCENE = {
     const flash = t => { let a = 0; cuts.forEach(c => { const d = t - c; if (d >= 0 && d < 0.18) a = Math.max(a, 1 - d / 0.18); }); return a; };
     const hudDraw = t => {
       h.clearRect(0, 0, HW, HH); h.globalAlpha = 1; h.drawImage(vig, 0, 0);
-      chip('💸 ₹0', 540, 300, 44, '#2b2440', '#ffd04a', t, 0.6, C.PLAY, -0.05);
-      chip('🎮 PLAY GAMES?!', 540, 300, 44, '#e8692f', '#fff', t, B('what') + 0.1, C.MAKE - 0.1, 0.04);
-      stamp('MAKE THEM 🛠️', 540, 320, 60, '#2f7fd0', B('make') + 0.5, t, C.NODEV);
-      chip('💡 your idea  +  🤖 AI code', 540, 300, 40, '#0f3a5c', '#9ff0ff', t, B('code') + 0.6, C.IDEA);
-      chip('🛵 vs 🕳️  Hyderabad edition', 540, 300, 40, '#2f8a3a', '#fff', t, B('idea') + 0.9, C.STORE);
-      stamp('ONCE IN A LIFETIME', 540, 320, 56, '#e8492f', B('store') + 2.6, t, C.ONCE + 0.1, -0.08);
-      stamp('NO MONTHLY FEE ✓', 540, 320, 56, '#2aa86a', B('life') + 0.9, t, C.ADS - 0.1, 0.06);
-      chip('▶️ play  →  📺 ad  →  🪙 you earn', 540, 300, 38, '#1f1a33', '#ffd04a', t, B('ads') + 0.5, C.SLEEP);
-      chip('😴 …still earning', 540, 300, 44, '#1f2a5a', '#cfe0ff', t, B('esp') + 0.3, C.CTA);
-      chip('📤 share with a gamer friend', 540, 300, 40, '#e8692f', '#fff', t, B('share') + 0.4);
+      chip('💸 ₹0', 540, 125, 48, '#2b2440', '#ffd04a', t, 0.6, C.PLAY, -0.05);
+      chip('🎮 PLAY GAMES?!', 540, 125, 48, '#e8692f', '#fff', t, B('what') + 0.1, C.MAKE - 0.1, 0.04);
+      stamp('MAKE THEM 🛠️', 540, 140, 60, '#2f7fd0', B('make') + 0.5, t, C.NODEV);
+      chip('💡 your idea  +  🤖 AI code', 540, 125, 44, '#0f3a5c', '#9ff0ff', t, B('code') + 0.6, C.IDEA);
+      chip('🛵 vs 🕳️  Hyderabad edition', 540, 125, 44, '#2f8a3a', '#fff', t, B('idea') + 0.9, C.STORE);
+      stamp('ONCE IN A LIFETIME', 540, 140, 56, '#e8492f', B('store') + 2.6, t, C.ONCE + 0.1, -0.08);
+      stamp('NO MONTHLY FEE ✓', 540, 140, 56, '#2aa86a', B('life') + 0.9, t, C.ADS - 0.1, 0.06);
+      chip('▶️ play  →  📺 ad  →  🪙 you earn', 540, 125, 42, '#1f1a33', '#ffd04a', t, B('ads') + 0.5, C.SLEEP);
+      chip('😴 …still earning', 540, 125, 48, '#1f2a5a', '#cfe0ff', t, B('esp') + 0.3, C.CTA);
+      chip('📤 share with a gamer friend', 540, 125, 44, '#e8692f', '#fff', t, B('share') + 0.4);
       const f = flash(t); if (f > 0) { h.fillStyle = `rgba(255,255,255,${f * 0.55})`; h.fillRect(0, 0, HW, HH); }
       const fi = 1 - pr(t, 0, 0.25); if (fi > 0) { h.fillStyle = `rgba(0,0,0,${fi})`; h.fillRect(0, 0, HW, HH); }
       h.fillStyle = 'rgba(255,255,255,0.14)'; h.fillRect(0, 0, HW, 6); const g = h.createLinearGradient(0, 0, HW, 0); g.addColorStop(0, '#ffd04a'); g.addColorStop(1, '#e8692f'); h.fillStyle = g; h.fillRect(0, 0, HW * cl(t / D), 6);
