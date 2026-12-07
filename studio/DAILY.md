@@ -1,0 +1,86 @@
+# @maddiee.makess — automated series runbook (source of truth)
+
+Set up 2026-12-07. Goal: **476 → 1,000 followers**. Maddyy approved fully automatic posting for both series;
+do not wait for his approval. He only reviews series A builds after they post.
+This file overrides older notes ("plan first, build on 'build it'", "no scheduling") for these two series only.
+
+## What the numbers say (stats.json, refresh it every run)
+- Winners = **useful freebie + comment/DM**: "Claude made this v2" 25.4K views · 457 shares · 1,060 saves · 644 comments;
+  "13 free Claude skills" 38 shares · 75 saves; "Replica apps" 53 saves.
+- Losers = generic "Why?" facts (rupee lines, biscuit holes, milk, train X): ~1–1.5K views, **0 shares, ~0 saves, ~0 comments → no follows.** Don't make those.
+- Instagram ranks reels on watch time, then **sends per reach** (DM shares — the strongest signal for reaching non-followers), then likes per reach. Saves matter too.
+  So every reel must be something a viewer would **send to a friend/parent** or **save for later**.
+- Midday posts did as well or better than 7:30 PM ones.
+
+## The two series
+**B — "One useful thing a day" (daily, posts 12:30 PM IST).** One real, free, useful thing for people in India:
+a government service, a phone/money safety trick, a free AI tool, a GitHub repo, a free website. Pick from `studio/TOPICS.md`
+(first `todo` row) unless today's fresh scan (below) finds something clearly better — then add it to the top and use it.
+**A — "Claude builds it" (Wed + Sat, posts 7:30 PM IST).** Claude actually builds a small free tool, hosts it on this repo's
+GitHub Pages under `t/<slug>/`, and the reel shows it being built + used. Pick the first `todo` row of `studio/BUILDS.md`.
+On-screen chip "Day N" (N = row number) is allowed for A only. No "EP" labels anywhere.
+
+## Fresh scan (B, 5 minutes max)
+Web search for something new this week: GitHub trending, Product Hunt, Hacker News, Indian govt service launches (PIB, NPCI, RBI, DoT),
+new free AI features. Only take it if it is **free (or has a real free tier), real, works in India, and useful to a normal person**.
+
+## Verify before scripting (never skip — the page is Meta Verified)
+- Open the official page (WebFetch). Confirm: it exists, the name/URL is exact, it is free (say "free tier" if limited), it works in India,
+  and the 3 steps you will show are correct today. Note the source URL in the topic row.
+- No scams, no "earn money fast", no piracy/mod APKs, no tools that need people to upload sensitive documents to unknown sites.
+- If anything can't be confirmed, skip to the next topic and mark the row `skip: <reason>`.
+
+## CTA rotation (Maddyy's rule: mix all three)
+Look at the CTA of the last 3 queued/posted series reels (posted.json + queue/) and pick so the pattern runs
+**COMMENT → SHARE → COMMENT → LINK → COMMENT → SHARE → …** (comments are the main follower engine because the DM has the follow gate).
+1. **COMMENT** — caption ends "Comment <WORD> and I'll DM you the link 📩" (WORD = one short word). The reel's last line says
+   "Comment <WORD>…" (spoken once, short). Add an automation to `autodm/automations.json` (copy the `game` entry shape):
+   `id`, `keywords:[word]`, `caption_has: "#<tag>"`, `any_comment: true`, `follow_gate: true`, link to `p/<slug>/`,
+   texts in the same friendly style, `active: true`. Put `#<tag>` (unique, e.g. `#find14`) in the caption.
+2. **SHARE** — the reel ends "Send this reel to my DMs and I'll send you the link" + "📤 send it to someone who needs this".
+   Same automation entry as COMMENT (shared reels match by `caption_has`), so both comments and DM-shares get the link with the follow gate.
+   Caption: "📤 Send this reel to @maddiee.makess in DMs → I'll send the link. Or comment anything."
+3. **LINK** — no DM needed: put the exact site/app name + URL in `first_comment` (post.py posts it as the first comment) and say
+   "Link's in the first comment 👇" in the caption and the last line. Instagram links in comments aren't clickable, so also write the
+   name people can search ("search 'Sanchar Saathi' on Google"). Still add the automation so comments get DMs too.
+Every COMMENT/SHARE reel also gets a freebie page `p/<slug>/index.html` (copy the style of `p/game/`): what it is, the official link,
+the 3 steps, a one-line safety note, "Follow @maddiee.makess for one useful thing every day".
+
+## Reel format (both series)
+- 30–45 s for B, 45–60 s for A. Full 9:16, no bars, no watermark/handle, captions Fredoka placed high, yellow keywords.
+- Maddie (blue tee, little fuller beard, human body, no blush) + the hover-bot mascot with headphones. Opens "Hey Claude…" (or "Hey Maddie…").
+- Hook in the first 2 s = the pain ("My dad's phone got stolen…", "₹49,000 is sitting in your old bank account…"), then the find, then
+  3 steps acted out as **real 3D scenes** (phone screen only when a step truly needs it), then the CTA. End card line: "📤 Send to someone who …".
+- **Every reel looks new**: new set/location, palette and props that fit the topic (Maddyy found the same set every reel boring).
+  Never the spiky burst-ray lighting. Log the look in the Look log below.
+- Voices: graduation-reel voices `maddie_G` 0.94x / `claude_G` 0.98x (copy `studio/voices/aij_autopilot.json`), expressive emotion tags,
+  very short gaps between lines, not too fast.
+- Cover = a strong frame from the reel (`tools/make_cover.py`). 5 hashtags max.
+
+## How to make it (same kit as every earlier reel)
+1. Clone `madhureddy18/insideyou-shorts` (branch `codevid-wip`, folder `codevid`) next to this repo. Use `gh api` REST only (GraphQL is blocked).
+2. Write `studio/scenes/aij_<key>_lines.js` + `aij_<key>_body.js`. The quickest base is `studio/why/gen.py` + an `r_<key>.py`
+   (see `r_rupee.py`) — change the SET, LIGHTS and WORLD so it looks new.
+3. Voices: `studio/voices/aij_<key>.json` → dispatch `voices.yml` with that config → collect `voices-out-0..5` branches right after →
+   put the wavs in `codevid/voice/aij_<key>/NN.wav` (+ `.real`). Transcribe (transcribe.yml) if timing needs it.
+4. Preview grid with `studio/why/prev.sh <key> "<times>" real`; look at it. Fix anything broken (floating limbs, text off-screen,
+   empty shots, overlapping captions). Then render (`node render.js`, CHROME_PATH from prev.sh).
+5. Look at a contact sheet of the final MP4 (and listen to the start/end). Never queue a half-made reel.
+6. Queue: `queue/<id>.mp4`, `queue/<id>.jpg`, `queue/<id>.json` (fields like `queue/nothing-saved.json`) with
+   `"at": "<today>T12:30:00+05:30"` for B (if past 12:15, today 19:30; if a B reel is already queued today, tomorrow 12:30) and
+   `"at": "<today>T19:30:00+05:30"` for A. post.yml posts it within 15 min of that time.
+7. Mark the row `done <date> <id> <CTA>` in TOPICS.md / BUILDS.md, add the Look log line, commit
+   (end messages with "Co-Authored-By: Claude <noreply@anthropic.com>"), pull --rebase, push.
+8. Tell Maddyy (SendUserMessage + SendUserFile): topic, the MP4, posting time, CTA type, and one line on the new look.
+   For A also the live tool link and "review it when you can". If anything failed, say what in 1–2 lines.
+
+## Series A build rules
+- Static site only (HTML/JS in `t/<slug>/index.html`), works on a phone, loads fast, Fresh, clean design.
+- **Nothing the user types or uploads leaves their phone** (no server, no analytics on inputs). Say so on the page.
+- Actually useful and correct; cite the source of any numbers (rates, rules) on the page with the date checked.
+- Test it in a headless browser (Playwright) at 390×844: it loads, the main flow works, no console errors.
+- Footer: "Built by Claude for @maddiee.makess · free · nothing saved".
+- The reel: "Hey Claude, people keep asking for X…" → building montage (real 3D, code blocks becoming the tool) → Maddie uses it →
+  the result → CTA (rotation above; the link is `https://madhureddy18.github.io/ai.jugaadd/t/<slug>/`).
+
+## Look log (one line per reel: date · id · set · palette · special prop)

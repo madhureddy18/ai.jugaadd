@@ -1,0 +1,27 @@
+# Series B — "One useful thing a day" (backlog)
+
+Take the first `todo` row. Verify everything on the official page first (see DAILY.md). Mix categories — never two of the same tag in a row.
+Status: `todo` / `done <date> <id> <CTA>` / `skip: <reason>`. Hooks are starting points; rewrite them in Maddie's voice.
+
+| # | tag | topic | hook (pain) | send-to line | status |
+|---|-----|-------|-------------|--------------|--------|
+| 1 | GOV | Sanchar Saathi: block a lost/stolen phone on every network (CEIR) | "Dad's phone got stolen. Police said 'we'll see'." | someone who just lost their phone | todo |
+| 2 | AI | Squoosh (Google, free): shrink a photo to under 50 KB for govt/exam forms, in the browser | "Form says photo under 50 KB. Mine is 4 MB." | a friend filling exam forms | todo |
+| 3 | MONEY | RBI UDGAM: find money lying unclaimed in old bank accounts (yours or late family members') | "₹ lakhs are sitting in banks and nobody claims them." | your parents | todo |
+| 4 | PHONE | Sanchar Saathi "Know your mobile connections": see every SIM taken on your ID and report the unknown ones | "Someone could be using a SIM in YOUR name." | your family group | todo |
+| 5 | APP | LocalSend: free open-source AirDrop between Android, iPhone, laptop — no internet, no cable | "Android to laptop, 200 photos, no cable." | that friend with an iPhone | todo |
+| 6 | GOV | DigiLocker: driving licence + RC on your phone, accepted at traffic checks | "Forgot my licence. Traffic police stopped me." | someone who rides daily | todo |
+| 7 | AI | NotebookLM: turn your notes/PDF into a podcast you can listen to | "Exam tomorrow. 200 pages. No time to read." | your study group | todo |
+| 8 | PHONE | Have I Been Pwned: check if your email/password leaked in a data breach | "My Instagram got hacked. The password was leaked years ago." | everyone you know | todo |
+| 9 | GOV | Aadhaar biometric lock (myAadhaar / mAadhaar): stop fingerprint misuse (AePS fraud) | "Money went out of his account. He never shared an OTP." | your parents | todo |
+| 10 | APP | Upscayl: free open-source AI photo upscaler, runs on your laptop | "Old family photo, blurry. Made it HD free." | the family photographer | todo |
+| 11 | GOV | Parivahan e-Challan: check pending challans on your bike/car number | "Got a challan SMS. Real or scam?" | your biker friends | todo |
+| 12 | AI | Google AI Studio: use Gemini's best models free | "I paid ₹1,900 a month for AI. This is free." | a friend paying for AI | todo |
+| 13 | GOV | Chakshu (Sanchar Saathi): report fraud calls/SMS/WhatsApp so the number gets blocked | "'Your KYC is expired' calls every day." | your parents | todo |
+| 14 | APP | PDF24 Tools: free PDF compress/merge/sign, no watermark, no login | "Upload limit 200 KB. My PDF is 3 MB." | the college group | todo |
+| 15 | AI | Ollama / LM Studio: run AI offline on your own laptop, free, private | "No internet in the hostel. Still have AI." | your coder friend | todo |
+| 16 | GOV | Bhashini (govt): free translation/voice across Indian languages | "Amma only reads Telugu. The letter is in English." | someone who helps parents with forms | todo |
+| 17 | PHONE | Google Maps offline maps before a trip (Goa/hills, no network) | "No network in the ghats. Maps died." | your trip group | todo |
+| 18 | MONEY | Check your PF balance + passbook (EPFO / UMANG) | "Changed jobs twice. Where's my PF?" | a friend who just switched jobs | todo |
+| 19 | AI | Free AI tool that removes background from photos (pick the best free one after checking) | "Need a white background passport photo, now." | someone applying for a passport | todo |
+| 20 | MONEY | Free yearly credit report (CIBIL / other bureaus) — check before a loan | "Loan rejected. Bank said 'score'." | a friend planning a loan | todo |
