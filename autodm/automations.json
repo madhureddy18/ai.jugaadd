@@ -367,9 +367,9 @@
    "follow_button": "I followed ✅",
    "final_text": "Here you go {{name}} 🧾 Upload your PhonePe or bank statement and see every month, your whole year, your small spends and how much you can save. It's read on your phone only. Nothing is uploaded or saved.",
    "link_label": "Open PaisaMap 🧾",
-   "link": "https://paisamap.online",
+   "link": "https://paisamap.online/money/",
    "direct": false,
-   "direct_text": "Hey {{name}} 👋 PaisaMap is live 🧾 https://paisamap.online",
+   "direct_text": "Hey {{name}} 👋 PaisaMap is live 🧾 https://paisamap.online/money/",
    "any_comment": true,
    "comment_replies_off": [],
    "only_keywords": true
@@ -415,9 +415,9 @@
    "follow_button": "I followed ✅",
    "final_text": "Here you go {{name}} 📍 Upload your PhonePe, Google Pay or bank statement. It's read on your phone only. Nothing is uploaded. Nothing is saved. Rate it at the end and tell us what to add 🙏",
    "link_label": "Open PaisaMap 📍",
-   "link": "https://paisamap.online",
+   "link": "https://paisamap.online/money/",
    "direct": false,
-   "direct_text": "Hey {{name}} 👋 PaisaMap: see where your money went 📍 https://paisamap.online",
+   "direct_text": "Hey {{name}} 👋 PaisaMap: see where your money went 📍 https://paisamap.online/money/",
    "any_comment": true,
    "comment_replies_off": [],
    "only_keywords": true

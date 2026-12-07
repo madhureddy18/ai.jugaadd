@@ -16,8 +16,9 @@ This file overrides older notes ("plan first, build on 'build it'", "no scheduli
 **B — "One useful thing a day" (daily, posts 12:30 PM IST).** One real, free, useful thing for people in India:
 a government service, a phone/money safety trick, a free AI tool, a GitHub repo, a free website. Pick from `studio/TOPICS.md`
 (first `todo` row) unless today's fresh scan (below) finds something clearly better — then add it to the top and use it.
-**A — "Claude builds it" (Wed + Sat, posts 7:30 PM IST).** Claude actually builds a small free tool, hosts it on this repo's
-GitHub Pages under `t/<slug>/`, and the reel shows it being built + used. Pick the first `todo` row of `studio/BUILDS.md`.
+**A — "Claude builds it" (Wed + Sat, posts 7:30 PM IST).** Claude actually builds a small free tool and publishes it on
+**paisamap.online/<slug>/** (repo `madhureddy18/paisamap`, GitHub Pages with the custom domain — never on github.io links),
+and the reel shows it being built + used. Pick the first `todo` row of `studio/BUILDS.md`.
 On-screen chip "Day N" (N = row number) is allowed for A only. No "EP" labels anywhere.
 
 ## Fresh scan (B, 5 minutes max)
@@ -45,6 +46,13 @@ Look at the CTA of the last 3 queued/posted series reels (posted.json + queue/) 
    name people can search ("search 'Sanchar Saathi' on Google"). Still add the automation so comments get DMs too.
 Every COMMENT/SHARE reel also gets a freebie page `p/<slug>/index.html` (copy the style of `p/game/`): what it is, the official link,
 the 3 steps, a one-line safety note, "Follow @maddiee.makess for one useful thing every day".
+
+## Numbers rule (Maddyy, 7 Dec 2026)
+- Hooks and on-screen numbers are **big, real, sourced numbers** about the world — "₹78,000 crore unclaimed in Indian banks",
+  "1.5 crore stolen phones traced" — checked on an official/news page today, with the source noted in the topic row.
+- **Never use Maddyy's own numbers**: not his followers, views, likes, salary, spending, savings, or "my reel got 69 views" style lines.
+  The characters can be Maddie and Claude, but the stats are never his.
+- Never round up or invent a number. If you can't source it, don't show a number.
 
 ## Reel format (both series)
 - 30–45 s for B, 45–60 s for A. Full 9:16, no bars, no watermark/handle, captions Fredoka placed high, yellow keywords.
@@ -75,12 +83,15 @@ the 3 steps, a one-line safety note, "Follow @maddiee.makess for one useful thin
    For A also the live tool link and "review it when you can". If anything failed, say what in 1–2 lines.
 
 ## Series A build rules
-- Static site only (HTML/JS in `t/<slug>/index.html`), works on a phone, loads fast, Fresh, clean design.
+- Clone `madhureddy18/paisamap`. The tool goes in `<slug>/index.html` (static HTML/JS, phone-first, fast). Match the site's
+  Fresh Mint look (see root `index.html`: Bricolage font from `/fonts/`, colours #f2f7f3 / #0b8f68 / #10261d), with a
+  "← All free tools" link to `/` at the top. Add an entry to `tools.json` (slug, emoji, name, one line, tag, added = today).
+  Never touch `/money/` or `CNAME`. Push to main; check https://paisamap.online/<slug>/ is live (GitHub Pages, a minute or two).
 - **Nothing the user types or uploads leaves their phone** (no server, no analytics on inputs). Say so on the page.
 - Actually useful and correct; cite the source of any numbers (rates, rules) on the page with the date checked.
 - Test it in a headless browser (Playwright) at 390×844: it loads, the main flow works, no console errors.
-- Footer: "Built by Claude for @maddiee.makess · free · nothing saved".
-- The reel: "Hey Claude, people keep asking for X…" → building montage (real 3D, code blocks becoming the tool) → Maddie uses it →
-  the result → CTA (rotation above; the link is `https://madhureddy18.github.io/ai.jugaadd/t/<slug>/`).
+- Footer: "Built with Claude for @maddiee.makess · free · nothing saved · Privacy" (link `/privacy.html`).
+- The reel: "Hey Claude, people keep asking for X…" (with a big real number) → building montage (real 3D, code blocks becoming the tool)
+  → Maddie uses it → the result → CTA (rotation above; the link is `https://paisamap.online/<slug>/`, say "paisamap dot online" out loud).
 
 ## Look log (one line per reel: date · id · set · palette · special prop)

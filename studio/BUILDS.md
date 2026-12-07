@@ -1,6 +1,6 @@
 # Series A — "Claude builds it" (Wed + Sat, 7:30 PM IST)
 
-Take the first `todo` row. "Day N" chip = this row's number. Host at `t/<slug>/` (https://madhureddy18.github.io/ai.jugaadd/t/<slug>/).
+Take the first `todo` row. "Day N" chip = this row's number. Publish at **https://paisamap.online/<slug>/** (repo madhureddy18/paisamap, add to tools.json).
 Rules in DAILY.md (static, phone-first, nothing leaves the phone, sources for numbers, tested at 390×844).
 Status: `todo` / `done <date> <id> <CTA> <tool url>` / `skip: <reason>`.
 
