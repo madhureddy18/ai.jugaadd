@@ -15,13 +15,13 @@
  "jobs": [
   {
    "voice": "maddie_G",
-   "text": "[sigh] Hey Claude... my dad's phone got stolen. Police just said, we'll see.",
+   "text": "[sigh] Hey Claude... my dad's phone got stolen. Police said, we'll see.",
    "speed": 0.94,
    "file": "01.wav"
   },
   {
    "voice": "claude_G",
-   "text": "Over fifty lakh stolen phones are already blocked in India. Over ten lakh came back.",
+   "text": "Over fifty lakh stolen phones are blocked in India. Over ten lakh came back.",
    "speed": 0.98,
    "file": "02.wav"
   },
@@ -33,19 +33,19 @@
   },
   {
    "voice": "claude_G",
-   "text": "Sanchar Saathi. A free government site. Step one: police complaint, and a new SIM on his old number.",
+   "text": "Sanchar Saathi. Free, from the government. Step one: police complaint, and a new SIM on his number.",
    "speed": 0.98,
    "file": "04.wav"
   },
   {
    "voice": "claude_G",
-   "text": "Step two: tap Block lost phone. Enter the I M E I from the box, and the complaint number.",
+   "text": "Step two: tap Block lost phone. Enter the I M E I from the box.",
    "speed": 0.98,
    "file": "05.wav"
   },
   {
    "voice": "claude_G",
-   "text": "Now that phone is blocked on every network in India. Put in any SIM, and it gets traced.",
+   "text": "Now it's blocked on every network in India. Any new SIM, and it gets traced.",
    "speed": 0.98,
    "file": "06.wav"
   },
@@ -57,21 +57,15 @@
   },
   {
    "voice": "claude_G",
-   "text": "Step three: save the request I D. Found it? Use that I D to unblock.",
+   "text": "Step three: save the request I D. That's how you unblock it.",
    "speed": 0.98,
    "file": "08.wav"
   },
   {
-   "voice": "maddie_G",
-   "text": "[dissatisfaction-hnn] Why did nobody tell my dad this?!",
-   "speed": 0.94,
-   "file": "09.wav"
-  },
-  {
    "voice": "claude_G",
-   "text": "Comment BLOCK, and I'll D M you the link.",
+   "text": "Comment BLOCK. I'll D M you the link.",
    "speed": 0.98,
-   "file": "10.wav"
+   "file": "09.wav"
   }
  ],
  "_help_ref": "Voices cloned from Maddyy's graduation reel (Video-43019, 18 Nov 2026): maddie_G = 0.00-6.85 s, claude_G = 10.45-18.95 s. He prefers these expressive voices."
