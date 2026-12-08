@@ -1,0 +1,78 @@
+{
+ "_help": "THE voices for every @maddiee.makess reel (Option 3 (American teen Maddie + young British Claude), re-chosen 2026-11-11). Never change the refs: every line is cloned from them so Maddie and Claude always sound the same. Per reel: copy this file to studio/voices/<scene>.json, fill 'jobs' (one per line, emotion tags like [sigh] [laughter] [surprise-oh] [surprise-wa] [question-en] [dissatisfaction-hnn] go inside the text), run the 'voices (OmniVoice)' workflow with that config, then put the wavs in codevid/voice/<scene>/NN.wav (render.js uses them automatically).",
+ "ref_text": {
+  "maddie": "Claude, I graduated today. Zero offers. So I'm going back. Master's. Stanford.",
+  "claude": "Okay. Give me your resume. Step one. Connect Playwright. Free, made by Microsoft. Two hundred career pages."
+ },
+ "voices": {
+  "maddie_G": "cloned from Maddyy's graduation reel",
+  "claude_G": "cloned from Maddyy's graduation reel"
+ },
+ "cast": {
+  "maddie": "maddie_G",
+  "claude": "claude_G"
+ },
+ "jobs": [
+  {
+   "voice": "maddie_G",
+   "text": "[sigh] Hey Claude... my dad's phone got stolen. Police just said, we'll see.",
+   "speed": 0.94,
+   "file": "01.wav"
+  },
+  {
+   "voice": "claude_G",
+   "text": "Over fifty lakh stolen phones are already blocked in India. Over ten lakh came back.",
+   "speed": 0.98,
+   "file": "02.wav"
+  },
+  {
+   "voice": "maddie_G",
+   "text": "[surprise-oh] Wait... how?!",
+   "speed": 0.94,
+   "file": "03.wav"
+  },
+  {
+   "voice": "claude_G",
+   "text": "Sanchar Saathi. A free government site. Step one: police complaint, and a new SIM on his old number.",
+   "speed": 0.98,
+   "file": "04.wav"
+  },
+  {
+   "voice": "claude_G",
+   "text": "Step two: tap Block lost phone. Enter the I M E I from the box, and the complaint number.",
+   "speed": 0.98,
+   "file": "05.wav"
+  },
+  {
+   "voice": "claude_G",
+   "text": "Now that phone is blocked on every network in India. Put in any SIM, and it gets traced.",
+   "speed": 0.98,
+   "file": "06.wav"
+  },
+  {
+   "voice": "maddie_G",
+   "text": "[question-en] And if we get it back?",
+   "speed": 0.94,
+   "file": "07.wav"
+  },
+  {
+   "voice": "claude_G",
+   "text": "Step three: save the request I D. One tap, it's unblocked.",
+   "speed": 0.98,
+   "file": "08.wav"
+  },
+  {
+   "voice": "maddie_G",
+   "text": "[dissatisfaction-hnn] Why did nobody tell my dad this?!",
+   "speed": 0.94,
+   "file": "09.wav"
+  },
+  {
+   "voice": "claude_G",
+   "text": "Comment BLOCK, and I'll D M you the link.",
+   "speed": 0.98,
+   "file": "10.wav"
+  }
+ ],
+ "_help_ref": "Voices cloned from Maddyy's graduation reel (Video-43019, 18 Nov 2026): maddie_G = 0.00-6.85 s, claude_G = 10.45-18.95 s. He prefers these expressive voices."
+}
