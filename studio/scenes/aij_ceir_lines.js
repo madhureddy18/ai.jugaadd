@@ -8,7 +8,7 @@ window.JR_LINES = [
   LN('claude', "Step two: tap *Block lost phone*. Enter the *IMEI* from the box, and the complaint number.", "Step two: tap Block lost phone. Enter the I M E I from the box, and the complaint number.", { id: 's2', gap: 0.18 }),
   LN('claude', "Now that phone is *blocked* on every network in India. Put in any SIM, and it gets *traced*.", "Now that phone is blocked on every network in India. Put in any SIM, and it gets traced.", { id: 'dead', gap: 0.18 }),
   LN('maddie', "And if we get it *back*?", "[question-en] And if we get it back?", { id: 'back', gap: 0.18 }),
-  LN('claude', "Step three: save the *request ID*. One tap, it's *unblocked*.", "Step three: save the request I D. One tap, it's unblocked.", { id: 's3', gap: 0.18 }),
+  LN('claude', "Step three: save the *request ID*. Found it? Use that ID to *unblock*.", "Step three: save the request I D. Found it? Use that I D to unblock.", { id: 's3', gap: 0.18 }),
   LN('maddie', "Why did *nobody* tell my dad this?!", "[dissatisfaction-hnn] Why did nobody tell my dad this?!", { id: 'nobody', gap: 0.18 }),
   LN('claude', "Comment *BLOCK*, and I'll DM you the link.", "Comment BLOCK, and I'll D M you the link.", { id: 'cta', gap: 0.18 }),
 ];
