@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T08:16+05:30",
+ "updated": "2026-12-09T01:14+05:30",
  "account": {
   "username": "maddiee.makess",
-  "followers_count": 476,
+  "followers_count": 474,
   "follows_count": 2,
-  "media_count": 22,
+  "media_count": 23,
   "id": "28220049247674020"
  },
  "followers_history": [
@@ -15,36 +15,54 @@
   [
    "2026-12-08",
    476
+  ],
+  [
+   "2026-12-09",
+   474
   ]
  ],
  "reels": [
   {
+   "id": "18403316338224689",
+   "permalink": "https://www.instagram.com/reel/Dgra2CUCxZ0/",
+   "timestamp": "2026-12-08T07:01:38+0000",
+   "like_count": 34,
+   "comments_count": 0,
+   "media_product_type": "REELS",
+   "caption": "My dad's phone got stolen. Police said \"we'll see\" 📵\nOver 50 lakh lost/stolen phones are already blocked in India, and o",
+   "views": 1381,
+   "reach": 1121,
+   "saved": 9,
+   "shares": 2,
+   "total_interactions": 45
+  },
+  {
    "id": "17925880530448854",
    "permalink": "https://www.instagram.com/reel/DgcuECZBsph/",
    "timestamp": "2026-12-02T14:01:15+0000",
-   "like_count": 31,
+   "like_count": 32,
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "\"Phone off bro, it'll blast!\" ⛽📵\nTwist: experts have never documented a single petrol pump fire caused by a phone.\nThe r",
-   "views": 1228,
+   "views": 1229,
    "reach": 1069,
    "saved": 3,
    "shares": 0,
-   "total_interactions": 34
+   "total_interactions": 35
   },
   {
    "id": "18098261537667647",
    "permalink": "https://www.instagram.com/reel/DgaJYNNvyh_/",
    "timestamp": "2026-12-01T14:02:22+0000",
-   "like_count": 31,
+   "like_count": 32,
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "Close your eyes and touch the edges of a ₹100 note 💵\nThose raised slanted lines are for people who can't see. ₹100 has 4",
-   "views": 1501,
+   "views": 1503,
    "reach": 1247,
    "saved": 2,
    "shares": 0,
-   "total_interactions": 33
+   "total_interactions": 34
   },
   {
    "id": "18041998106652591",
@@ -54,8 +72,8 @@
    "comments_count": 1,
    "media_product_type": "REELS",
    "caption": "Those tiny holes in your biscuit aren't just design 🍪\nDough has water. In the oven it turns into steam. With no holes, t",
-   "views": 1539,
-   "reach": 1309,
+   "views": 1540,
+   "reach": 1311,
    "saved": 0,
    "shares": 0,
    "total_interactions": 28
@@ -82,8 +100,8 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "Ever noticed the big yellow X on the last coach of every train? 🚆\nIt's a safety check. When a train passes a station, th",
-   "views": 1589,
-   "reach": 1414,
+   "views": 1590,
+   "reach": 1415,
    "saved": 7,
    "shares": 0,
    "total_interactions": 73
@@ -250,8 +268,8 @@
    "comments_count": 39,
    "media_product_type": "REELS",
    "caption": "13 Free Claude skills for Instagram 📲\nComment SKILL and I'll DM you the link + 2-minute setup 📩\n\n#claudeskills #claudeai",
-   "views": 2516,
-   "reach": 1964,
+   "views": 2517,
+   "reach": 1967,
    "saved": 75,
    "shares": 38,
    "total_interactions": 219
@@ -275,28 +293,28 @@
    "permalink": "https://www.instagram.com/reel/DfjVCpqjcfW/",
    "timestamp": "2026-11-10T07:05:57+0000",
    "like_count": 850,
-   "comments_count": 645,
+   "comments_count": 646,
    "media_product_type": "REELS",
    "caption": "No extra cost, just your Claude.\nComment PROMPT and I'll DM you the prompt file\n\n#claudeai #aianimation #contentcreator ",
-   "views": 25467,
-   "reach": 18672,
-   "saved": 1061,
-   "shares": 457,
-   "total_interactions": 3038
+   "views": 25500,
+   "reach": 18714,
+   "saved": 1063,
+   "shares": 459,
+   "total_interactions": 3043
   },
   {
    "id": "17955691275316299",
    "permalink": "https://www.instagram.com/reel/DfZsDWLm1fv/",
    "timestamp": "2026-11-06T13:14:35+0000",
-   "like_count": 34,
+   "like_count": 33,
    "comments_count": 7,
    "media_product_type": "REELS",
    "caption": "Comment PROMPT and I'll DM you the GitHub link + the full setup guide 📩\nSend this to a friend who just graduated 🎓\n\n#job",
-   "views": 2237,
+   "views": 2238,
    "reach": 1799,
    "saved": 32,
    "shares": 17,
-   "total_interactions": 91
+   "total_interactions": 90
   },
   {
    "id": "18651701617047946",
