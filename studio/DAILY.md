@@ -82,6 +82,13 @@ the 3 steps, a one-line safety note, "Follow @maddiee.makess for one useful thin
 8. Tell Maddyy (SendUserMessage + SendUserFile): topic, the MP4, posting time, CTA type, and one line on the new look.
    For A also the live tool link and "review it when you can". If anything failed, say what in 1–2 lines.
 
+**Kit setup gotchas (learned 2026-12-08):** in `codevid` run `PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm install` and
+`git apply` `studio/render-keywords.patch` + `render-docscore.patch` (without keywords the captions show literal `*stars*`;
+`render-cinema.patch` conflicts, skip it). With real voices, copy the wavs (24 kHz mono) into `out/aij_<key>_work/voice/` plus a
+`key.json` of `[who, say, speed||0]` per line, or render.js tries local TTS and fails. OmniVoice lines run long: compress pauses with
+ffmpeg `silenceremove` (stop_duration 0.24, stop_silence 0.16) and keep B scripts to ~9 short lines (~100 words) to land ≤45 s.
+After a caption-only fix, `node render.js <scene> --reuse-frames` re-muxes in seconds.
+
 ## Series A build rules
 - Clone `madhureddy18/paisamap`. The tool goes in `<slug>/index.html` (static HTML/JS, phone-first, fast). Match the site's
   Fresh Mint look (see root `index.html`: Bricolage font from `/fonts/`, colours #f2f7f3 / #0b8f68 / #10261d), with a
