@@ -17,7 +17,7 @@ window.SCENE = {
     const sph = (r, m, x, y, z, parent = S) => { const o = new THREE.Mesh(new THREE.SphereGeometry(r, 18, 12), m); o.position.set(x, y, z); o.castShadow = true; parent.add(o); return o; };
     const V = (x, y, z) => new THREE.Vector3(x, y, z);
 
-    const rng = K.rng(135);
+    const rng = K.rng(93);
     const C = {}; window.SCENE.lines.forEach(l => C[l.id] = B(l.id) - 0.1);
     const RY = 0.82; const dummy = new THREE.Object3D();
     // ================= HOME SET =================
@@ -232,10 +232,10 @@ window.SCENE = {
       // (2) complaint + SIM
       const inProps = t >= C.s1 && t < C.s2; propsG.visible = inProps;
       if (inProps) { const a = eb(pr(t, C.s1 + 0.3, C.s1 + 0.8)), b2 = eb(pr(t, B('s1') + (E('s1') - B('s1')) * 0.6, B('s1') + (E('s1') - B('s1')) * 0.6 + 0.5));
-        fir.position.set(-0.08, 1.32, -0.3); fir.rotation.set(0, 0.25 + Math.sin(t * 0.8) * 0.06, -0.06); fir.scale.setScalar(Math.max(0.001, a));
-        sim.position.set(0.13, 0.9, 0.08); sim.rotation.set(-0.2, -0.35 + Math.sin(t * 1.1) * 0.1, 0.12); sim.scale.setScalar(Math.max(0.001, b2)); }
+        fir.position.set(-0.08, 1.2, -0.3); fir.rotation.set(0, 0.25 + Math.sin(t * 0.8) * 0.06, -0.06); fir.scale.setScalar(Math.max(0.001, a));
+        sim.position.set(0.13, 0.8, 0.08); sim.rotation.set(-0.2, -0.35 + Math.sin(t * 1.1) * 0.1, 0.12); sim.scale.setScalar(Math.max(0.001, b2)); }
       // (3) big phone + (4) towers
-      const inPh = (t >= C.s2 && t < C.back) || (t >= C.s3 && t < C.nobody); bigG.visible = inPh;
+      const inPh = (t >= C.s2 && t < C.back) || (t >= C.s3 && t < C.cta); bigG.visible = inPh;
       if (t < C.dead) drawScr('form', pr(t, C.s2 + 0.2, E('s2') - 0.2)); else if (t < C.back) drawScr('blocked', 0); else drawScr('unblock', pr(t, C.s3 + 0.2, E('s3') - 0.3));
       bigG.rotation.y = Math.sin(t * 0.7) * 0.05; bigG.position.y = 1.2 + Math.sin(t * 1.2) * 0.01;
       const inTow = t >= C.dead && t < C.back; towG.visible = inTow;
@@ -260,7 +260,7 @@ window.SCENE = {
       towers: [P([NX + 0.3, 2.0, 2.9], [NX, 1.0, -0.6], 46), P([NX + 0.1, 1.85, 2.6], [NX, 1.0, -0.6], 46)],
 
     };
-    const PLAN = [[0, 'two'], [1.7, 'mad'], [C.num, 'wall'], [C.how, 'mad'], [C.s1, 'robo'], [C.s1 + 1.7, 'props'], [C.s2, 'phone'], [C.dead, 'towers'], [C.back, 'two'], [C.s3, 'phone'], [C.nobody, 'mad'], [C.cta, 'cta']];
+    const PLAN = [[0, 'two'], [1.7, 'mad'], [C.num, 'wall'], [C.how, 'mad'], [C.s1, 'robo'], [C.s1 + 1.7, 'props'], [C.s2, 'phone'], [C.dead, 'towers'], [C.back, 'two'], [C.s3, 'phone'], [C.cta, 'cta']];
     const plan = PLAN.map((p, i) => [p[0], i + 1 < PLAN.length ? PLAN[i + 1][0] : D + 5, sh[p[1]], p[1]]).filter(p => p[1] > p[0]);
     const smooth = k => k * k * (3 - 2 * k);
     const lift = (p, dy) => ({ pos: [p.pos[0], p.pos[1] + dy, p.pos[2]], look: [p.look[0], p.look[1] + dy, p.look[2]], fov: p.fov });
@@ -310,7 +310,7 @@ window.SCENE = {
       label(t, C.s2 + 0.1, C.dead, '2️⃣ Block lost phone → IMEI', DARK, '#ffd34a', 200);
       if (t >= C.dead + 1.4 && t < C.back) stamp('BLOCKED ON EVERY NETWORK', 540, 250, 40, '#ff5a64', C.dead + 1.4, t, -0.05, 'rgba(10,14,40,0.95)');
       { const tA = B('dead') + (E('dead') - B('dead')) * 0.55; if (t >= tA && t < C.back) stamp('📍 TRACED', 540, 360, 44, '#ffd34a', tA, t, 0.05, 'rgba(10,14,40,0.95)'); }
-      label(t, C.s3 + 0.1, C.nobody, '3️⃣ Save the Request ID → unblock', DARK, '#7ff0b0', 200);
+      label(t, C.s3 + 0.1, C.cta, '3️⃣ Save the Request ID → unblock', DARK, '#7ff0b0', 200);
       endCard(t, '📵 Lost phone? Block it free', 'sancharsaathi.gov.in · Comment BLOCK', '📤 Send to someone who lost a phone');
 
     };
@@ -330,7 +330,7 @@ window.SCENE = {
 
     sfx.push(['bass', 0.3, 0.3], ['whoosh', C.num, 0.3]); for (let i = 0; i < 6; i++) sfx.push(['ding', B('num') + 0.3 + i * 0.35, 0.18]);
     sfx.push(['boing', C.how, 0.2], ['whoosh', C.s1, 0.25], ['pop', C.s1 + 2.0, 0.25], ['pop', B('s1') + (E('s1') - B('s1')) * 0.6, 0.25], ['whoosh', C.s2, 0.3], ['chime', E('s2') - 0.4, 0.3]);
-    sfx.push(['whoosh', C.dead, 0.3], ['bass', C.dead + 1.4, 0.35], ['chime', B('dead') + (E('dead') - B('dead')) * 0.55, 0.35], ['whoosh', C.s3, 0.3], ['chime', E('s3') - 0.4, 0.3], ['boing', C.nobody, 0.2], ['whoosh', C.cta, 0.3], ['chime', B('cta') + 0.5, 0.4]);
+    sfx.push(['whoosh', C.dead, 0.3], ['bass', C.dead + 1.4, 0.35], ['chime', B('dead') + (E('dead') - B('dead')) * 0.55, 0.35], ['whoosh', C.s3, 0.3], ['chime', E('s3') - 0.4, 0.3], ['whoosh', C.cta, 0.3], ['chime', B('cta') + 0.5, 0.4]);
 
     return { duration: D, update, shots, sfx, watermark: false, endCard: false, capFont: 'Fredoka Light', capMarginV: 520, capSize: 66 };
   },

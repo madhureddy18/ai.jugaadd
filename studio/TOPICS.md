@@ -5,7 +5,7 @@ Status: `todo` / `done <date> <id> <CTA>` / `skip: <reason>`. Hooks are starting
 
 | # | tag | topic | hook (pain) | send-to line | status |
 |---|-----|-------|-------------|--------------|--------|
-| 1 | GOV | Sanchar Saathi: block a lost/stolen phone on every network (CEIR) | "Dad's phone got stolen. Police said 'we'll see'." | someone who just lost their phone | todo |
+| 1 | GOV | Sanchar Saathi: block a lost/stolen phone on every network (CEIR) | "Dad's phone got stolen. Police said 'we'll see'." | someone who just lost their phone | done 2026-12-08 ceir COMMENT — src: ceir.sancharsaathi.gov.in (CEIR manual), PIB PRID 2256945 (50,48,516 blocked / 10,25,928 recovered, 29 Apr 2026) |
 | 2 | AI | Squoosh (Google, free): shrink a photo to under 50 KB for govt/exam forms, in the browser | "Form says photo under 50 KB. Mine is 4 MB." | a friend filling exam forms | todo |
 | 3 | MONEY | RBI UDGAM: find money lying unclaimed in old bank accounts (yours or late family members') | "₹ lakhs are sitting in banks and nobody claims them." | your parents | todo |
 | 4 | PHONE | Sanchar Saathi "Know your mobile connections": see every SIM taken on your ID and report the unknown ones | "Someone could be using a SIM in YOUR name." | your family group | todo |

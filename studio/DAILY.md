@@ -95,3 +95,4 @@ the 3 steps, a one-line safety note, "Follow @maddiee.makess for one useful thin
   → Maddie uses it → the result → CTA (rotation above; the link is `https://paisamap.online/<slug>/`, say "paisamap dot online" out loud).
 
 ## Look log (one line per reel: date · id · set · palette · special prop)
+- 2026-12-08 · ceir · rooftop terrace at dusk (parapet, black water tank, clothesline, string lights, tulsi pot, city skyline) + network control-room explainer · teal sky → coral sunset; navy/teal grid world with signal green/red · blue drum under the bot, wall of 154 phones going red/green, towers with beams, 3D complaint paper + SIM
