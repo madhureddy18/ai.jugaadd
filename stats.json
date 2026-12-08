@@ -1,33 +1,23 @@
 {
- "updated": "2026-12-07T19:33+05:30",
+ "updated": "2026-12-08T08:14+05:30",
  "account": {
   "username": "maddiee.makess",
   "followers_count": 476,
   "follows_count": 2,
-  "media_count": 23,
+  "media_count": 22,
   "id": "28220049247674020"
  },
  "followers_history": [
   [
    "2026-12-07",
    476
+  ],
+  [
+   "2026-12-08",
+   476
   ]
  ],
  "reels": [
-  {
-   "id": "18129036301899389",
-   "permalink": "https://www.instagram.com/reel/DghJ4pNCj6g/",
-   "timestamp": "2026-12-04T07:21:31+0000",
-   "like_count": 3,
-   "comments_count": 1,
-   "media_product_type": "REELS",
-   "caption": "\"Play games and earn money?!\" 🎮 Not play them… MAKE them 😏\n\n1️⃣ Give Claude your game idea, it writes the code\n2️⃣ Put i",
-   "views": 207,
-   "reach": 178,
-   "saved": 4,
-   "shares": 0,
-   "total_interactions": 8
-  },
   {
    "id": "17925880530448854",
    "permalink": "https://www.instagram.com/reel/DgcuECZBsph/",
@@ -78,8 +68,8 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "Looked away for 5 seconds and the milk exploded? 🥛😭\nWhen milk heats up, its proteins and fat form a thin skin on top. St",
-   "views": 1055,
-   "reach": 914,
+   "views": 1056,
+   "reach": 915,
    "saved": 0,
    "shares": 0,
    "total_interactions": 22
@@ -106,8 +96,8 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "Why does your flight bend like a banana instead of going straight? ✈️🌍\nBecause the Earth is a ball. Pull a string tight ",
-   "views": 717,
-   "reach": 631,
+   "views": 718,
+   "reach": 632,
    "saved": 0,
    "shares": 0,
    "total_interactions": 17
@@ -285,14 +275,14 @@
    "permalink": "https://www.instagram.com/reel/DfjVCpqjcfW/",
    "timestamp": "2026-11-10T07:05:57+0000",
    "like_count": 850,
-   "comments_count": 644,
+   "comments_count": 645,
    "media_product_type": "REELS",
    "caption": "No extra cost, just your Claude.\nComment PROMPT and I'll DM you the prompt file\n\n#claudeai #aianimation #contentcreator ",
-   "views": 25439,
+   "views": 25467,
    "reach": 18672,
-   "saved": 1060,
+   "saved": 1061,
    "shares": 457,
-   "total_interactions": 3036
+   "total_interactions": 3038
   },
   {
    "id": "17955691275316299",
