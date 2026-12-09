@@ -1,0 +1,26 @@
+{
+ "name": "photokb.mp4",
+ "title": "Claude built a form photo resizer (Day 1)",
+ "caption": "Day 1 of Claude building free tools 🛠️\nForm rejected: \"photo size wrong\" 😩\nAbout 4.5 crore candidates sat railway exams in 2024 + 2025 (Ministry of Railways via PIB), and every form wants an exact photo size.\nSo Claude built a free Form Photo Resizer:\n1️⃣ Pick your form's size (bank 200×230 px · 20–50 KB, signature, or custom)\n2️⃣ Choose your photo → drag it to fit the box\n3️⃣ It whitens a plain wall background and finds the quality that lands inside the KB limit → Download\n🔒 Runs on your phone. Nothing is uploaded or saved.\nAlways check the size in your own form's notice.\nComment SIZE and I'll DM you the link 📩",
+ "hashtags": [
+  "exactsizephoto",
+  "onlineforms",
+  "sarkarinaukri",
+  "freetools",
+  "claudeai"
+ ],
+ "first_comment": "",
+ "keywords": [
+  "photo resize for form",
+  "photo 200x230 20kb 50kb",
+  "signature resize 140x60",
+  "IBPS photo size",
+  "exam form photo"
+ ],
+ "audio_name": "Claude built a form photo resizer",
+ "series": "A",
+ "cta": "COMMENT",
+ "tip": "Comment SIZE (or any comment) → DM with https://paisamap.online/photo-kb/ (follow gate on). Keep #exactsizephoto in the caption, the bot uses it. HELD AS DRAFT: the tool isn't live yet (no push access to paisamap from the scheduled run). Publish studio/builds/photo-kb/ to paisamap first, then set \"at\".",
+ "at": null,
+ "created": "2026-12-09T16:30:00+05:30"
+}

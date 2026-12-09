@@ -550,6 +550,32 @@
    "comment_replies_off": [],
    "only_keywords": false,
    "shared_reel": true
+  },
+  {
+   "id": "photokb",
+   "active": true,
+   "reel": "",
+   "reels": [],
+   "caption_has": "#exactsizephoto",
+   "reel_first": true,
+   "keywords": [
+    "size"
+   ],
+   "comment_replies": [],
+   "opening": "Hey {{name}} 📸 Want the free tool Claude built that makes your form photo the exact pixels and KB? Tap below 👇",
+   "opening_button": "Send it 📸",
+   "follow_gate": true,
+   "follow_text": "Almost there {{name}}! 😄 The tool is for followers. Follow @maddiee.makess and tap below 👇",
+   "follow_button": "I followed ✅",
+   "final_text": "Here you go {{name}} 📸 Form Photo Resizer (free): pick your form's size (bank 200×230 px, 20–50 KB, signature, or custom) → choose your photo → drag to fit → Download. It runs on your phone, nothing is uploaded 👇",
+   "link_label": "Open the tool 📸",
+   "link": "https://paisamap.online/photo-kb/",
+   "direct": false,
+   "direct_text": "Hey {{name}} 📸 here's the free form photo resizer (exact px + KB, runs on your phone): https://paisamap.online/photo-kb/",
+   "any_comment": true,
+   "comment_replies_off": [],
+   "only_keywords": false,
+   "shared_reel": true
   }
  ],
  "default": null,
