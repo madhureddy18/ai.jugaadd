@@ -150,8 +150,8 @@ ACT=r"""
       { const q = ez(pr(t, s1mid - 0.6, s1mid + 0.2)); flyP.visible = t >= C.s1 && t < s1mid + 0.25; flyP.position.set(lerp(-0.9, 0, q), lerp(1.7, 0.95, q), lerp(0.3, -0.5, q)); flyP.rotation.set(-0.1, lerp(0.8, 0, q), lerp(-0.6, 0, q) + Math.sin(t * 3) * 0.05 * (1 - q)); flyP.scale.setScalar(Math.max(0.001, 1 - q * 0.6)); }
       // (3) the press during step three
       const inPress = t >= C.s3 && t < C.wow + 0.1; pressG.visible = inPress;
-      if (inPress) { const p0 = C.s3 + 0.5, p1 = B('s3') + (E('s3') - B('s3')) * 0.55; const q = ez(pr(t, p0, p1)); const th = lerp(0.62, 0.035, q);
-        blk.scale.set(1 + q * 0.08, th, 1); blk.position.set(0, 0.16 + th / 2, 0); plate.position.y = 0.16 + th + 0.04 + (1 - ez(pr(t, p0 - 0.4, p0))) * 0.5 + ez(pr(t, p1 + 0.15, p1 + 0.7)) * 0.9; ram.position.y = plate.position.y + 0.5; ram.scale.y = 1;
+      if (inPress) { const p0 = C.s3 + 0.5, p1 = B('s3') + (E('s3') - B('s3')) * 0.42; const q = ez(pr(t, p0, p1)); const th = lerp(0.62, 0.035, q);
+        blk.scale.set(1 + q * 0.08, th, 1); blk.position.set(0, 0.16 + th / 2, 0); plate.position.y = 0.16 + th + 0.04 + (1 - ez(pr(t, p0 - 0.4, p0))) * 0.5 + ez(pr(t, p1 + 0.1, p1 + 0.5)) * 0.9; ram.position.y = plate.position.y + 0.5; ram.scale.y = 1;
         tagBig.position.set(0, 0.16 + th + 0.32, 0.45); tagBig.visible = q < 0.85; tagBig.scale.setScalar(1 - q * 0.4);
         tagOk.position.set(0, 0.42, 0.42); tagOk.visible = q >= 0.85; tagOk.scale.setScalar(eb(pr(t, p1 - 0.1, p1 + 0.3)) + 0.001); }
       // (4) safe
@@ -165,7 +165,7 @@ SHOTS=r"""
       press: [P([NX + 1.85, 1.9, 1.75], [NX + 1.8, 0.5, -0.4], 44), P([NX + 1.8, 1.75, 1.45], [NX + 1.8, 0.4, -0.4], 44)],
       safe: [P([NX + 0.2, 1.45, 2.6], [NX + 0.05, 1.25, -0.5], 46), P([NX + 0.1, 1.4, 2.35], [NX + 0.05, 1.3, -0.5], 46)],
 """
-PLAN="[0, 'two'], [1.6, 'mad'], [C.num, 'tower'], [C.cafe, 'mad'], [C.s1, 'robo'], [B('s1') + (E('s1') - B('s1')) * 0.4, 'lap'], [C.s3, 'press'], [B('s3') + (E('s3') - B('s3')) * 0.7, 'lap'], [C.wow, 'mad'], [C.safe, 'safe'], [C.cta, 'cta']"
+PLAN="[0, 'two'], [1.6, 'mad'], [C.num, 'tower'], [C.cafe, 'mad'], [C.s1, 'robo'], [B('s1') + (E('s1') - B('s1')) * 0.4, 'lap'], [C.s3, 'press'], [B('s3') + (E('s3') - B('s3')) * 0.78, 'lap'], [C.wow, 'mad'], [C.safe, 'safe'], [C.cta, 'cta']"
 FACE="{ hook: 'worried', cafe: 'worried', wow: 'shock' }"
 BEATS=r"""
       label(t, 0.35, C.num, '📸 Photo: under 50 KB only', 'rgba(150,30,40,0.92)');
@@ -183,7 +183,7 @@ BEATS=r"""
 SFX=r"""
     sfx.push(['bass', 0.3, 0.3], ['whoosh', C.num, 0.3]); for (let i = 0; i < 6; i++) sfx.push(['ding', B('num') + 0.3 + i * 0.4, 0.15]);
     sfx.push(['boing', C.cafe, 0.2], ['whoosh', C.s1, 0.25], ['pop', B('s1') + (E('s1') - B('s1')) * 0.55, 0.3], ['whoosh', C.s2, 0.3], ['pop', E('s2') - 0.6, 0.25]);
-    sfx.push(['whoosh', C.s3, 0.3], ['bass', B('s3') + (E('s3') - B('s3')) * 0.5, 0.35], ['chime', B('s3') + (E('s3') - B('s3')) * 0.58, 0.35], ['chime', C.wow + 0.1, 0.35], ['whoosh', C.safe, 0.3], ['whoosh', C.cta, 0.3], ['chime', B('cta') + 0.5, 0.4]);
+    sfx.push(['whoosh', C.s3, 0.3], ['bass', B('s3') + (E('s3') - B('s3')) * 0.4, 0.35], ['chime', B('s3') + (E('s3') - B('s3')) * 0.46, 0.35], ['chime', C.wow + 0.1, 0.35], ['whoosh', C.safe, 0.3], ['whoosh', C.cta, 0.3], ['chime', B('cta') + 0.5, 0.4]);
 """
 CUTS="C.num, C.s1, C.s3, C.wow, C.safe, C.cta"
 build('squoosh',"@maddiee.makess series B — Squoosh (Google, free): shrink a photo under 50 KB for forms. Night net-cafe set; lilac/peach squeeze-studio explainer.","bg: 0x2a2418, fog: [9, 40]","0.82",SET,WORLD,ACT,SHOTS,PLAN,FACE,BEATS,SFX,CUTS,LIGHTS)

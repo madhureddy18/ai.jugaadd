@@ -9,5 +9,5 @@ window.JR_LINES = [
   LN('claude', "Step three: slide the *quality* down, till the size says under *50 KB*. *Download*.", "Step three: slide the quality down, till the size says under fifty K B. Download.", { id: 's3', gap: 0.18 }),
   LN('maddie', "Whoa… under *50*! And it still looks *clear*!", "[surprise-oh] Whoa... under fifty! And it still looks clear!", { id: 'wow', gap: 0.18 }),
   LN('claude', "And your photo never gets *uploaded*. It all happens on your *phone*.", "And your photo never gets uploaded. It all happens on your phone.", { id: 'safe', gap: 0.18 }),
-  LN('claude', "*Send* this reel to my DMs, and I'll send you the *link*.", "Send this reel to my D Ms, and I'll send you the link.", { id: 'cta', gap: 0.18 }),
+  LN('claude', "*Send* this reel to me in a DM, and I'll send you the *link*.", "Send this reel to me, in a D M. And I'll send you the link.", { id: 'cta', gap: 0.18 }),
 ];

@@ -103,3 +103,4 @@ After a caption-only fix, `node render.js <scene> --reuse-frames` re-muxes in se
 
 ## Look log (one line per reel: date · id · set · palette · special prop)
 - 2026-12-08 · ceir · rooftop terrace at dusk (parapet, black water tank, clothesline, string lights, tulsi pot, city skyline) + network control-room explainer · teal sky → coral sunset; navy/teal grid world with signal green/red · blue drum under the bot, wall of 154 phones going red/green, towers with beams, 3D complaint paper + SIM
+- 2026-12-09 · squoosh · small-town net cafe at night (mustard walls over bottle-green dado, NET CAFE sign board, tube lights, boxy old monitors on a wooden counter, printer on a steel stand, red plastic chair, wall fan) + lilac/peach daylight squeeze studio · mustard/green/cool-white → lilac/peach/mint · spiral tower of 220 falling exam forms, laptop with Squoosh UI, hydraulic press squashing a 4 MB photo brick into a thin card, glass dome + crossed-out cloud
