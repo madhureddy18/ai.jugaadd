@@ -523,6 +523,33 @@
    "comment_replies_off": [],
    "only_keywords": false,
    "shared_reel": true
+  },
+  {
+   "id": "squoosh",
+   "active": true,
+   "reel": "",
+   "reels": [],
+   "caption_has": "#photounder50kb",
+   "reel_first": true,
+   "keywords": [
+    "photo",
+    "squoosh"
+   ],
+   "comment_replies": [],
+   "opening": "Hey {{name}} 📸 Want the free Google tool that shrinks a photo under 50 KB for forms? Tap below 👇",
+   "opening_button": "Send it 📸",
+   "follow_gate": true,
+   "follow_text": "Almost there {{name}}! 😄 The guide is for followers. Follow @maddiee.makess and tap below 👇",
+   "follow_button": "I followed ✅",
+   "final_text": "Here you go {{name}} 📸 Squoosh (free, by Google): open squoosh.app → pick MozJPEG + turn on Resize → slide Quality down till it's under the limit → Download. Your photo stays on your device. Steps + link inside 👇",
+   "link_label": "Open the steps 📸",
+   "link": "https://madhureddy18.github.io/ai.jugaadd/p/squoosh/",
+   "direct": false,
+   "direct_text": "Hey {{name}} 📸 here's how to shrink a photo under 50 KB free with Squoosh: https://madhureddy18.github.io/ai.jugaadd/p/squoosh/",
+   "any_comment": true,
+   "comment_replies_off": [],
+   "only_keywords": false,
+   "shared_reel": true
   }
  ],
  "default": null,
