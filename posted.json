@@ -1,5 +1,13 @@
 [
  {
+  "id": "photokb",
+  "name": "photokb.mp4",
+  "title": "Claude built a form photo resizer (Day 1)",
+  "caption": "Day 1 of Claude building free tools 🛠️\nForm rejected: \"photo size wrong\" 😩\nAbout 4.5 crore candidates sat railway exams in 2024 + 2025 (Ministry of Railways via PIB), and every form wants an exact photo size.\nSo Claude built a free Form Photo Resizer:\n1️⃣ Pick your form's size (bank 200×230 px · 20–50 KB, signature, or custom)\n2️⃣ Choose your photo → drag it to fit the box\n3️⃣ It whitens a plain wall background and finds the quality that lands inside the KB limit → Download\n🔒 Runs on your phone. Nothing is uploaded or saved.\nAlways check the size in your own form's notice.\nComment SIZE and I'll DM you the link 📩\n\n#exactsizephoto #onlineforms #sarkarinaukri #freetools #claudeai",
+  "url": "https://www.instagram.com/reel/DguvrOfAU3E/",
+  "posted": "2026-12-09T19:31:48+05:30"
+ },
+ {
   "id": "squoosh",
   "name": "squoosh.mp4",
   "title": "Shrink a photo under 50 KB, free",
