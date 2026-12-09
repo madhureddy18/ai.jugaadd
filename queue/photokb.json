@@ -20,7 +20,7 @@
  "audio_name": "Claude built a form photo resizer",
  "series": "A",
  "cta": "COMMENT",
- "tip": "Comment SIZE (or any comment) → DM with https://paisamap.online/photo-kb/ (follow gate on). Keep #exactsizephoto in the caption, the bot uses it. HELD AS DRAFT: the tool isn't live yet (no push access to paisamap from the scheduled run). Publish studio/builds/photo-kb/ to paisamap first, then set \"at\".",
- "at": null,
+ "tip": "Comment SIZE (or any comment) → DM with https://paisamap.online/photo-kb/ (follow gate on). Keep #exactsizephoto in the caption, the bot uses it. Tool published to paisamap.online/photo-kb/ on 2026-12-09.",
+ "at": "2026-12-09T19:30:00+05:30",
  "created": "2026-12-09T16:30:00+05:30"
 }
