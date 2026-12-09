@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09T10:20+05:30",
+ "updated": "2026-12-10T04:13+05:30",
  "account": {
   "username": "maddiee.makess",
-  "followers_count": 474,
+  "followers_count": 475,
   "follows_count": 2,
-  "media_count": 23,
+  "media_count": 25,
   "id": "28220049247674020"
  },
  "followers_history": [
@@ -19,9 +19,41 @@
   [
    "2026-12-09",
    474
+  ],
+  [
+   "2026-12-10",
+   475
   ]
  ],
  "reels": [
+  {
+   "id": "17924945787549454",
+   "permalink": "https://www.instagram.com/reel/DguvrOfAU3E/",
+   "timestamp": "2026-12-09T14:01:40+0000",
+   "like_count": 2,
+   "comments_count": 0,
+   "media_product_type": "REELS",
+   "caption": "Day 1 of Claude building free tools 🛠️\nForm rejected: \"photo size wrong\" 😩\nAbout 4.5 crore candidates sat railway exams ",
+   "views": 201,
+   "reach": 169,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 2
+  },
+  {
+   "id": "18293903539288774",
+   "permalink": "https://www.instagram.com/reel/Dgt_pWJM1IL/",
+   "timestamp": "2026-12-09T07:01:45+0000",
+   "like_count": 37,
+   "comments_count": 0,
+   "media_product_type": "REELS",
+   "caption": "Form says photo under 50 KB. Mine was 4 MB 😩\nNearly 23 lakh students registered for NEET 2026 alone (Ministry of Educati",
+   "views": 1705,
+   "reach": 1448,
+   "saved": 32,
+   "shares": 15,
+   "total_interactions": 84
+  },
   {
    "id": "18403316338224689",
    "permalink": "https://www.instagram.com/reel/Dgra2CUCxZ0/",
@@ -30,8 +62,8 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "My dad's phone got stolen. Police said \"we'll see\" 📵\nOver 50 lakh lost/stolen phones are already blocked in India, and o",
-   "views": 1383,
-   "reach": 1122,
+   "views": 1388,
+   "reach": 1127,
    "saved": 9,
    "shares": 2,
    "total_interactions": 45
@@ -44,8 +76,8 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "\"Phone off bro, it'll blast!\" ⛽📵\nTwist: experts have never documented a single petrol pump fire caused by a phone.\nThe r",
-   "views": 1229,
-   "reach": 1071,
+   "views": 1233,
+   "reach": 1074,
    "saved": 3,
    "shares": 0,
    "total_interactions": 35
@@ -114,8 +146,8 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "Why does your flight bend like a banana instead of going straight? ✈️🌍\nBecause the Earth is a ball. Pull a string tight ",
-   "views": 718,
-   "reach": 632,
+   "views": 719,
+   "reach": 634,
    "saved": 0,
    "shares": 0,
    "total_interactions": 17
@@ -268,7 +300,7 @@
    "comments_count": 39,
    "media_product_type": "REELS",
    "caption": "13 Free Claude skills for Instagram 📲\nComment SKILL and I'll DM you the link + 2-minute setup 📩\n\n#claudeskills #claudeai",
-   "views": 2517,
+   "views": 2518,
    "reach": 1967,
    "saved": 75,
    "shares": 38,
@@ -293,14 +325,14 @@
    "permalink": "https://www.instagram.com/reel/DfjVCpqjcfW/",
    "timestamp": "2026-11-10T07:05:57+0000",
    "like_count": 851,
-   "comments_count": 646,
+   "comments_count": 647,
    "media_product_type": "REELS",
    "caption": "No extra cost, just your Claude.\nComment PROMPT and I'll DM you the prompt file\n\n#claudeai #aianimation #contentcreator ",
-   "views": 25514,
-   "reach": 18761,
+   "views": 25543,
+   "reach": 18767,
    "saved": 1063,
-   "shares": 460,
-   "total_interactions": 3045
+   "shares": 461,
+   "total_interactions": 3047
   },
   {
    "id": "17955691275316299",
