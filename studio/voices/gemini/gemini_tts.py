@@ -15,7 +15,6 @@ def call(model, key, prompt, voices, lines=None):
         parts = [{"text": prompt}]
     body = {
         "contents": [{"parts": parts}],
-        **({"systemInstruction": {"parts": [{"text": style}]}} if lines and "2.5" not in model else {}),
         "generationConfig": {
             "responseModalities": ["AUDIO"],
             "speechConfig": {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": [

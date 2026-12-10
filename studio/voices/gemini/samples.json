@@ -1,9 +1,6 @@
 {
  "model": "gemini-3.8-flash-tts",
- "fallback_models": [
-  "gemini-2.5-flash-preview-tts",
-  "gemini-2.5-pro-preview-tts"
- ],
+ "fallback_models": [],
  "style": "Voice a short, funny Instagram skit between two friends. Perform it like real voice actors, not narrators. Maddie: an excited 22-year-old guy, American accent, high energy, curious, big genuine reactions - gasps, disbelief, a little laugh. Claude: his robot best friend, a calm, warm, confident young man with a light British accent, a bit smug and playful, like he knows a secret. Conversational pace, not rushed, tiny pauses between lines, lots of emotion and pitch variation.",
  "takes": [
   {
@@ -30,23 +27,23 @@
  "lines": [
   [
    "maddie",
-   "Hey Claude... how are people making these crazy 3D videos with just AI?"
+   "[curious, excited] Hey Claude... how are people making these crazy 3D videos with just AI?"
   ],
   [
    "claude",
-   "[smug, teasing] Hey Maddie. Someone collected all of them. Seven hundred and three videos... with the exact prompts."
+   "[smug, teasing, light British accent] Hey Maddie. Someone collected all of them. Seven hundred and three videos... with the exact prompts."
   ],
   [
    "maddie",
-   "[gasps, disbelief] Wait, WHAT? The prompts too?!"
+   "[gasps, total disbelief] Wait, WHAT? The prompts too?!"
   ],
   [
    "claude",
-   "[calm, proud] Every single one was made by AI writing code. No editing software. No camera."
+   "[calm, proud, light British accent] Every single one was made by AI writing code. No editing software. No camera."
   ],
   [
    "maddie",
-   "[laughs] Bro... that's actually insane."
+   "[laughing] Bro... that's actually insane."
   ]
  ]
 }
