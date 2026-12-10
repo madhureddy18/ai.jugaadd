@@ -40,7 +40,15 @@ def main(cfg_path, out):
                            [("Maddie" if w == "maddie" else "Claude", t) for w, t in cfg["lines"]]); print("ok", take["name"], m); break
             except urllib.error.HTTPError as e:
                 print("fail", take["name"], m, e.code, e.read()[:300])
+                if e.code == 429:
+                    time.sleep(65)
+                    try:
+                        pcm = call(m, key, prompt, {"Maddie": take["maddie"], "Claude": take["claude"]},
+                                   [("Maddie" if w == "maddie" else "Claude", t) for w, t in cfg["lines"]]); print("ok", take["name"], m); break
+                    except urllib.error.HTTPError as e2:
+                        print("fail again", take["name"], m, e2.code, e2.read()[:200])
                 time.sleep(3)
+        time.sleep(25)
         if pcm is None:
             continue
         raw = os.path.join(out, take["name"] + ".pcm"); open(raw, "wb").write(pcm)

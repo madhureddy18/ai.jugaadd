@@ -5,45 +5,40 @@
  "takes": [
   {
    "name": "A",
-   "maddie": "Puck",
-   "claude": "Charon"
+   "maddie": "Achird",
+   "claude": "Schedar"
   },
   {
    "name": "B",
-   "maddie": "Fenrir",
+   "maddie": "Umbriel",
    "claude": "Iapetus"
   },
   {
    "name": "C",
-   "maddie": "Sadachbia",
-   "claude": "Orus"
-  },
-  {
-   "name": "D",
-   "maddie": "Puck",
-   "claude": "Achird"
+   "maddie": "Zubenelgenubi",
+   "claude": "Sadaltager"
   }
  ],
  "lines": [
   [
    "maddie",
-   "[curious, excited] Hey Claude... how are people making these crazy 3D videos with just AI?"
+   "[warm, young, excited] Hey Claude... how are people making these crazy 3D videos with just AI?"
   ],
   [
    "claude",
-   "[smug, teasing, light British accent] Hey Maddie. Someone collected all of them. Seven hundred and three videos... with the exact prompts."
+   "[dry, deadpan, slightly British] Hey Maddie. Someone collected all of them. Seven hundred and three videos... with the exact prompts."
   ],
   [
    "maddie",
-   "[gasps, total disbelief] Wait, WHAT? The prompts too?!"
+   "[gasps, warm disbelief] Wait, WHAT? The prompts too?!"
   ],
   [
    "claude",
-   "[calm, proud, light British accent] Every single one was made by AI writing code. No editing software. No camera."
+   "[dry, deadpan, slightly British] Every single one was made by AI writing code. No editing software. No camera."
   ],
   [
    "maddie",
-   "[laughing] Bro... that's actually insane."
+   "[warm laugh] Bro... that's actually insane."
   ]
  ]
 }
