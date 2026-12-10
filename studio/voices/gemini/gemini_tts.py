@@ -9,13 +9,13 @@ import base64, json, os, subprocess, sys, time, urllib.request, urllib.error
 
 def call(model, key, prompt, voices, lines=None):
     if lines and "2.5" not in model:
-        parts = [{"text": prompt.split("\n\n")[0]}] if False else []
         style = prompt.split("\n\n")[0]
-        parts = [{"text": (style + "\n\n" if i == 0 else "") + t, "speechMetadata": {"speaker": spk}} for i, (spk, t) in enumerate(lines)]
+        parts = [{"text": t, "speechMetadata": {"speaker": spk}} for spk, t in lines]
     else:
         parts = [{"text": prompt}]
     body = {
         "contents": [{"parts": parts}],
+        **({"systemInstruction": {"parts": [{"text": style}]}} if lines and "2.5" not in model else {}),
         "generationConfig": {
             "responseModalities": ["AUDIO"],
             "speechConfig": {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": [
