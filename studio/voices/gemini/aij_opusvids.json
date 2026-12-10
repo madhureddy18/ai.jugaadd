@@ -1,0 +1,52 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.5,
+ "style": "",
+ "takes": [
+  {
+   "name": "opusvids",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "[curious, excited] Hey Claude... how are people making these crazy 3D videos with just AI?"
+  ],
+  [
+   "claude",
+   "[smug, teasing, British accent] Hey Maddie. Someone collected seven hundred and three of them... with the exact prompts."
+  ],
+  [
+   "maddie",
+   "[gasps, total disbelief] Wait, WHAT? The prompts too?!"
+  ],
+  [
+   "claude",
+   "[calm, proud, British accent] Watch. I took one prompt... a Krakatoa volcano. Built it."
+  ],
+  [
+   "claude",
+   "[playful, British accent] Another one: a castle floating above the clouds."
+  ],
+  [
+   "claude",
+   "[dry, British accent] And a Saturn V rocket. Press explode... every part flies out."
+  ],
+  [
+   "maddie",
+   "[laughing, amazed] Bro... no camera, no editing... it's all just code?!"
+  ],
+  [
+   "claude",
+   "[warm, British accent] All code. The repo is free. Pick a video, copy the prompt, paste it into Claude."
+  ],
+  [
+   "claude",
+   "[friendly, British accent] Comment PROMPTS, or send this reel to my DMs... I'll send you the link."
+  ]
+ ],
+ "_help": "THE voices for every @maddiee.makess reel from 2026-12-10: Gemini gemini-3.8-flash-tts multi-speaker, Maddie = Charon, Claude = Schedar, temperature 1.5 (more emotion). Per reel: copy to studio/voices/gemini/<scene>.json, replace 'lines' with the reel's lines (short emotion cue in [brackets] at the start of each line; Claude lines include 'British accent'), run the 'voices (Gemini)' workflow with that config. ONE request per reel (free tier is small). Leave 'style' empty: this model speaks it."
+}
