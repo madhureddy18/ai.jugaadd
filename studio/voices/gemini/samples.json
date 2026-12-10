@@ -1,0 +1,18 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": ["gemini-2.5-flash-preview-tts", "gemini-2.5-pro-preview-tts"],
+ "style": "Voice a short, fun Instagram skit. Maddie is an excited 22-year-old guy with an American accent: curious, expressive, quick reactions, real surprise and laughter where it fits. Claude is his robot friend: a calm, warm, confident young man with a light British accent, slightly playful. Natural conversational pace, not rushed, very short pauses between lines, lots of emotion in the voice.",
+ "takes": [
+  {"name": "A", "maddie": "Puck", "claude": "Charon"},
+  {"name": "B", "maddie": "Fenrir", "claude": "Iapetus"},
+  {"name": "C", "maddie": "Sadachbia", "claude": "Orus"},
+  {"name": "D", "maddie": "Puck", "claude": "Achird"}
+ ],
+ "lines": [
+  ["maddie", "Hey Claude, how are people making these crazy 3D videos with just AI?"],
+  ["claude", "Hey Maddie. Someone collected them all. Seven hundred and three videos, with the exact prompts."],
+  ["maddie", "Wait... the prompts too?!"],
+  ["claude", "Every single one was made by AI writing code. No editing software. No camera."],
+  ["maddie", "Bro. That's insane."]
+ ]
+}

@@ -1,0 +1,23 @@
+name: voices (Gemini)
+on:
+  workflow_dispatch:
+    inputs:
+      config: { description: 'Gemini voice config JSON', default: 'studio/voices/gemini/samples.json' }
+      branch: { description: 'Output branch', default: 'voices-gemini-out' }
+permissions:
+  contents: write
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg
+      - run: python studio/voices/gemini/gemini_tts.py "${{ github.event.inputs.config }}" out
+        env: { GEMINI_API_KEY: '${{ secrets.GEMINI_API_KEY }}' }
+      - name: Push results
+        run: |
+          cd out && git init -q && git checkout -q -b "${{ github.event.inputs.branch }}"
+          git -c user.name=voices-bot -c user.email=bot@users.noreply.github.com add -A
+          git -c user.name=voices-bot -c user.email=bot@users.noreply.github.com commit -qm "gemini voices ${{ github.run_id }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "${{ github.event.inputs.branch }}"
