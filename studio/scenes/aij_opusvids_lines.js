@@ -2,7 +2,7 @@
 const LN = (who, text, say, o = {}) => { const sy = say || text.replace(/\*/g, ''); return { who, text, say: sy.replace(/\[[^\]]+\]\s*/g, ''), omni: o.omni || sy, ...o }; };
 window.JR_LINES = [
   LN('maddie', "Hey Claude… how are people making these *crazy 3D videos* with just *AI*?", "[curious, excited] Hey Claude... how are people making these crazy 3D videos with just AI?", { id: 'hook', gap: 0 }),
-  LN('claude', "Someone collected *703* of them… with the *exact prompts*.", "[smug, teasing, British accent] Hey Maddie. Someone collected seven hundred and three of them... with the exact prompts.", { id: 'num', gap: 0.18 }),
+  LN('claude', "Hey Maddie. Someone collected *703* of them… with the *exact prompts*.", "[smug, teasing, British accent] Hey Maddie. Someone collected seven hundred and three of them... with the exact prompts.", { id: 'num', gap: 0.18 }),
   LN('maddie', "Wait, *what?!* The *prompts* too?!", "[gasps, total disbelief] Wait, WHAT? The prompts too?!", { id: 'shock', gap: 0.18 }),
   LN('claude', "Watch. I took one prompt… a *Krakatoa volcano*. Built it.", "[calm, proud, British accent] Watch. I took one prompt... a Krakatoa volcano. Built it.", { id: 's1', gap: 0.18 }),
   LN('claude', "Another one: a *castle* floating *above the clouds*.", "[playful, British accent] Another one: a castle floating above the clouds.", { id: 's2', gap: 0.18 }),
