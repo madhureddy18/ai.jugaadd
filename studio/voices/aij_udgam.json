@@ -15,49 +15,49 @@
  "jobs": [
   {
    "voice": "maddie_G",
-   "text": "[sigh] Hey Claude... Thatha had old bank accounts. Nobody knows what's in them.",
+   "text": "[sigh] Hey Claude... Thatha had old bank accounts. What's in them?",
    "speed": 0.94,
    "file": "01.wav"
   },
   {
    "voice": "claude_G",
-   "text": "Banks have handed ninety eight thousand crore rupees of unclaimed money to the R B I. Nobody came for it.",
+   "text": "Banks gave ninety eight thousand crore rupees of unclaimed money to the R B I.",
    "speed": 0.98,
    "file": "02.wav"
   },
   {
    "voice": "maddie_G",
-   "text": "[surprise-wa] Ninety eight thousand crore?! How do I even check?",
+   "text": "[surprise-wa] Ninety eight thousand crore?! How do I check?",
    "speed": 0.94,
    "file": "03.wav"
   },
   {
    "voice": "claude_G",
-   "text": "Udgam. Free, from the R B I itself. Step one: open udgam dot R B I dot org dot in, and sign up with your mobile.",
+   "text": "Udgam. Free, from the R B I. Step one: open udgam dot R B I dot org dot in, sign up with your mobile.",
    "speed": 0.98,
    "file": "04.wav"
   },
   {
    "voice": "claude_G",
-   "text": "Step two: type the account holder's name, pick the banks, and add PAN or date of birth.",
+   "text": "Step two: the account holder's name, the banks, and PAN or date of birth.",
    "speed": 0.98,
    "file": "05.wav"
   },
   {
    "voice": "claude_G",
-   "text": "Step three: found a match? Take it to that bank. They pay it back.",
+   "text": "Step three: got a match? Claim it at that bank.",
    "speed": 0.98,
    "file": "06.wav"
   },
   {
    "voice": "maddie_G",
-   "text": "[question-en] Wait... even for Thatha's account?",
+   "text": "[surprise-oh] Even for Thatha?",
    "speed": 0.94,
    "file": "07.wav"
   },
   {
    "voice": "claude_G",
-   "text": "Yes. Family can claim, with the right papers. And never pay anyone to find it.",
+   "text": "Yes, family can claim, with the right papers. Never pay an agent.",
    "speed": 0.98,
    "file": "08.wav"
   },
