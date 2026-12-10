@@ -61,7 +61,7 @@ the 3 steps, a one-line safety note, "Follow @maddiee.makess for one useful thin
   3 steps acted out as **real 3D scenes** (phone screen only when a step truly needs it), then the CTA. End card line: "📤 Send to someone who …".
 - **Every reel looks new**: new set/location, palette and props that fit the topic (Maddyy found the same set every reel boring).
   Never the spiky burst-ray lighting. Log the look in the Look log below.
-- Voices: graduation-reel voices `maddie_G` 0.94x / `claude_G` 0.98x (copy `studio/voices/aij_autopilot.json`), expressive emotion tags,
+- Voices (from 2026-12-10): Gemini 3.8 TTS, Maddie = Charon, Claude = Schedar, temp 1.5 — copy `studio/voices/gemini/maddiee_voices.json`, run `voices-gemini.yml` (one request per reel). Old graduation voices `maddie_G`/`claude_G` retired. Emotion cues in [brackets],
   very short gaps between lines, not too fast.
 - Cover = a strong frame from the reel (`tools/make_cover.py`). 5 hashtags max.
 

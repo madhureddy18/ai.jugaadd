@@ -1,0 +1,36 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.5,
+ "style": "",
+ "takes": [
+  {
+   "name": "reel",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "[warm, curious, excited] Hey Claude... how are people making these crazy 3D videos with just AI?"
+  ],
+  [
+   "claude",
+   "[dry, deadpan, British accent] Hey Maddie. Someone collected all of them. Seven hundred and three videos... with the exact prompts."
+  ],
+  [
+   "maddie",
+   "[gasps, total disbelief] Wait, WHAT? The prompts too?!"
+  ],
+  [
+   "claude",
+   "[dry, unimpressed, British accent] Every single one was made by AI writing code. No editing software. No camera."
+  ],
+  [
+   "maddie",
+   "[laughing] Bro... that's actually insane."
+  ]
+ ],
+ "_help": "THE voices for every @maddiee.makess reel from 2026-12-10: Gemini gemini-3.8-flash-tts multi-speaker, Maddie = Charon, Claude = Schedar, temperature 1.5 (more emotion). Per reel: copy to studio/voices/gemini/<scene>.json, replace 'lines' with the reel's lines (short emotion cue in [brackets] at the start of each line; Claude lines include 'British accent'), run the 'voices (Gemini)' workflow with that config. ONE request per reel (free tier is small). Leave 'style' empty: this model speaks it."
+}
