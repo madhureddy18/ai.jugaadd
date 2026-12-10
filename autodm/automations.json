@@ -576,6 +576,34 @@
    "comment_replies_off": [],
    "only_keywords": false,
    "shared_reel": true
+  },
+  {
+   "id": "udgam",
+   "active": true,
+   "reel": "",
+   "reels": [],
+   "caption_has": "#findoldbankmoney",
+   "reel_first": true,
+   "keywords": [
+    "udgam",
+    "money",
+    "link"
+   ],
+   "comment_replies": [],
+   "opening": "Hey {{name}} 💰 Want the free RBI site that finds money lying in old bank accounts? Tap below 👇",
+   "opening_button": "Send it 💰",
+   "follow_gate": true,
+   "follow_text": "Almost there {{name}}! 😄 The link is for followers. Follow @maddiee.makess and tap below 👇",
+   "follow_button": "I followed ✅",
+   "final_text": "Here you go {{name}} 💰 UDGAM (free, by RBI): open udgam.rbi.org.in → sign up with your mobile → type the account holder's name, pick the banks, add PAN or date of birth → if there's a match, claim it at that bank with KYC. Only use the RBI site, never pay an agent 👇",
+   "link_label": "Open UDGAM 💰",
+   "link": "https://udgam.rbi.org.in/",
+   "direct": false,
+   "direct_text": "Hey {{name}} 💰 here's RBI's free site to find unclaimed money in old bank accounts: https://udgam.rbi.org.in/",
+   "any_comment": true,
+   "comment_replies_off": [],
+   "only_keywords": false,
+   "shared_reel": true
   }
  ],
  "default": null,

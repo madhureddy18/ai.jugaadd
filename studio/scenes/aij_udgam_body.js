@@ -17,7 +17,7 @@ window.SCENE = {
     const sph = (r, m, x, y, z, parent = S) => { const o = new THREE.Mesh(new THREE.SphereGeometry(r, 18, 12), m); o.position.set(x, y, z); o.castShadow = true; parent.add(o); return o; };
     const V = (x, y, z) => new THREE.Vector3(x, y, z);
 
-    const rng = K.rng(244);
+    const rng = K.rng(881);
     const C = {}; window.SCENE.lines.forEach(l => C[l.id] = B(l.id) - 0.1);
     const RY = 0.82; const dummy = new THREE.Object3D();
     // ================= HOME SET =================
