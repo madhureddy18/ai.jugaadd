@@ -1,0 +1,40 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.5,
+ "style": "",
+ "takes": [
+  {
+   "name": "X",
+   "maddie": "Sulafat",
+   "claude": "Schedar"
+  },
+  {
+   "name": "Y",
+   "maddie": "Achird",
+   "claude": "Charon"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "[warm, curious, excited] Hey Claude... how are people making these crazy 3D videos with just AI?"
+  ],
+  [
+   "claude",
+   "[dry, deadpan, British accent] Hey Maddie. Someone collected all of them. Seven hundred and three videos... with the exact prompts."
+  ],
+  [
+   "maddie",
+   "[gasps, total disbelief] Wait, WHAT? The prompts too?!"
+  ],
+  [
+   "claude",
+   "[dry, unimpressed, British accent] Every single one was made by AI writing code. No editing software. No camera."
+  ],
+  [
+   "maddie",
+   "[laughing] Bro... that's actually insane."
+  ]
+ ]
+}

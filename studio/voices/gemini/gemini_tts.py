@@ -7,7 +7,7 @@ Writes out/<name>.wav (24 kHz mono) per take. Free tier is ~15 TTS requests/day,
 """
 import base64, json, os, subprocess, sys, time, urllib.request, urllib.error
 
-def call(model, key, prompt, voices, lines=None):
+def call(model, key, prompt, voices, lines=None, temperature=None):
     if lines and "2.5" not in model:
         style = prompt.split("\n\n")[0]
         parts = [{"text": t, "speechMetadata": {"speaker": spk}} for spk, t in lines]
@@ -17,6 +17,7 @@ def call(model, key, prompt, voices, lines=None):
         "contents": [{"parts": parts}],
         "generationConfig": {
             "responseModalities": ["AUDIO"],
+            **({"temperature": temperature} if temperature is not None else {}),
             "speechConfig": {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": [
                 {"speaker": spk, "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": v}}} for spk, v in voices.items()]}},
         },
@@ -32,19 +33,20 @@ def main(cfg_path, out):
     script = "\n".join(f"{'Maddie' if w == 'maddie' else 'Claude'}: {t}" for w, t in cfg["lines"])
     prompt = cfg["style"] + "\n\n" + script
     models = [cfg["model"]] + cfg.get("fallback_models", [])
-    for take in cfg["takes"]:
+    for n, take in enumerate(cfg["takes"]):
+        if n: time.sleep(35)  # stay under the per-minute limit
         pcm = None
         for m in models:
             try:
                 pcm = call(m, key, prompt, {"Maddie": take["maddie"], "Claude": take["claude"]},
-                           [("Maddie" if w == "maddie" else "Claude", t) for w, t in cfg["lines"]]); print("ok", take["name"], m); break
+                           [("Maddie" if w == "maddie" else "Claude", t) for w, t in cfg["lines"]], cfg.get("temperature")); print("ok", take["name"], m); break
             except urllib.error.HTTPError as e:
                 print("fail", take["name"], m, e.code, e.read()[:300])
                 if e.code == 429:
                     time.sleep(65)
                     try:
                         pcm = call(m, key, prompt, {"Maddie": take["maddie"], "Claude": take["claude"]},
-                                   [("Maddie" if w == "maddie" else "Claude", t) for w, t in cfg["lines"]]); print("ok", take["name"], m); break
+                                   [("Maddie" if w == "maddie" else "Claude", t) for w, t in cfg["lines"]], cfg.get("temperature")); print("ok", take["name"], m); break
                     except urllib.error.HTTPError as e2:
                         print("fail again", take["name"], m, e2.code, e2.read()[:200])
                 time.sleep(3)
