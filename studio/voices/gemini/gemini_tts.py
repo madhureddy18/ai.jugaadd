@@ -7,9 +7,15 @@ Writes out/<name>.wav (24 kHz mono) per take. Free tier is ~15 TTS requests/day,
 """
 import base64, json, os, subprocess, sys, time, urllib.request, urllib.error
 
-def call(model, key, prompt, voices):
+def call(model, key, prompt, voices, lines=None):
+    if lines and "2.5" not in model:
+        parts = [{"text": prompt.split("\n\n")[0]}] if False else []
+        style = prompt.split("\n\n")[0]
+        parts = [{"text": (style + "\n\n" if i == 0 else "") + t, "speechMetadata": {"speaker": spk}} for i, (spk, t) in enumerate(lines)]
+    else:
+        parts = [{"text": prompt}]
     body = {
-        "contents": [{"parts": [{"text": prompt}]}],
+        "contents": [{"parts": parts}],
         "generationConfig": {
             "responseModalities": ["AUDIO"],
             "speechConfig": {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": [
@@ -31,7 +37,8 @@ def main(cfg_path, out):
         pcm = None
         for m in models:
             try:
-                pcm = call(m, key, prompt, {"Maddie": take["maddie"], "Claude": take["claude"]}); print("ok", take["name"], m); break
+                pcm = call(m, key, prompt, {"Maddie": take["maddie"], "Claude": take["claude"]},
+                           [("Maddie" if w == "maddie" else "Claude", t) for w, t in cfg["lines"]]); print("ok", take["name"], m); break
             except urllib.error.HTTPError as e:
                 print("fail", take["name"], m, e.code, e.read()[:300])
                 time.sleep(3)
