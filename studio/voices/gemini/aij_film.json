@@ -1,0 +1,56 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.5,
+ "style": "",
+ "takes": [
+  {
+   "name": "film",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "[curious, excited] Hey Claude... can you make these kind of videos? Is it easy? Is it free? Do I need editing skills?"
+  ],
+  [
+   "claude",
+   "[dry, deadpan, British accent] Yes. Yes. Yes. And... no."
+  ],
+  [
+   "maddie",
+   "[suspicious, half laughing] That's too good. Show me."
+  ],
+  [
+   "claude",
+   "[calm, proud, British accent] One free repo. Lemo Opuscar. Ninety-nine film styles. Give me a topic... and pick a style."
+  ],
+  [
+   "maddie",
+   "[testing, playful] Okay... how a pressure cooker works. Teardown style."
+  ],
+  [
+   "claude",
+   "[smug, British accent] Done."
+  ],
+  [
+   "maddie",
+   "[amazed, laughing] No editing app? No timeline? Nothing?"
+  ],
+  [
+   "claude",
+   "[warm, British accent] Scenes, camera, music. I write all of it in code. You just bring the idea."
+  ],
+  [
+   "maddie",
+   "[friendly, excited] Comment FILM... I'll send you the repo."
+  ],
+  [
+   "claude",
+   "[dry, teasing, British accent] And send this to the friend still editing for hours."
+  ]
+ ],
+ "_help": "THE voices for every @maddiee.makess reel from 2026-12-10: Gemini gemini-3.8-flash-tts multi-speaker, Maddie = Charon, Claude = Schedar, temperature 1.5 (more emotion). Per reel: copy to studio/voices/gemini/<scene>.json, replace 'lines' with the reel's lines (short emotion cue in [brackets] at the start of each line; Claude lines include 'British accent'), run the 'voices (Gemini)' workflow with that config. ONE request per reel (free tier is small). Leave 'style' empty: this model speaks it."
+}
