@@ -1,5 +1,13 @@
 [
  {
+  "id": "film",
+  "name": "film.mp4",
+  "title": "Can Claude make these videos? (Lemo-Opuscar)",
+  "caption": "Can Claude make these 3D videos? Easy? Free? No editing skills? 👀\nLemo-Opuscar is a free, open-source repo with 99 film styles. Pick a style, give a topic, and Claude writes the whole film in code: scenes, camera, music 🎬\n(The repo is free; you run it with Claude Code on a Claude plan.)\n\nComment FILM and I'll DM you the link 📩\n📤 Send this to a friend still editing for hours.\n\nStyle clips: demo films from Lemo-Opuscar by Lemomo (LemoLab), github.com/lemomo-ai/lemo-opuscar, CC BY 4.0 (creativecommons.org/licenses/by/4.0), trimmed and framed. Pressure cooker teardown: made by us.\n\n#claudefilmstyles #claudeai #aianimation #facelesschannel #3danimation",
+  "url": "https://www.instagram.com/reel/Dgz5WZbgOrd/",
+  "posted": "2026-12-11T19:32:43+05:30"
+ },
+ {
   "id": "opus-prompts",
   "name": "opus-prompts.mp4",
   "title": "703 AI videos + their exact prompts",
