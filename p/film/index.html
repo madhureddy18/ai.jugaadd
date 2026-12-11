@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Make short films with Claude, free (Lemo-Opuscar)</title>
+<meta name="description" content="Lemo-Opuscar is a free, open-source library of 99 film styles for Claude. Pick a style, give a topic, and Claude makes the film in code.">
+<style>
+:root{--bg:#0f1e2e;--card:#16304a;--ink:#f6f4ee;--mute:#a9c3d6;--acc:#ffd34a;--grn:#3ddc97;--org:#ff8a3d;--line:rgba(150,210,190,.25)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:680px;margin:0 auto;padding:0 16px 60px}
+.hero{padding:34px 4px 10px}.hero h1{margin:0 0 6px;font-size:clamp(28px,8vw,40px);line-height:1.1;color:var(--acc)}.hero p{margin:0;color:var(--mute)}
+.rule{background:rgba(61,220,151,.12);border:1px solid rgba(61,220,151,.5);border-radius:14px;padding:12px 14px;margin:18px 0}
+.warn{background:rgba(255,138,61,.12);border:1px solid rgba(255,138,61,.55);border-radius:14px;padding:12px 14px;margin:18px 0}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px 12px;margin:12px 0}
+.card h2{margin:0 0 8px;font-size:18px;padding-right:34px}.num{position:absolute;top:12px;right:14px;color:var(--acc);font-weight:800}
+.card ul{margin:6px 0 8px;padding-left:20px}.card li{margin:4px 0}
+pre{white-space:pre-wrap;background:#0a1522;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:14px;margin:6px 0 8px}
+.foot{color:var(--mute);font-size:13px;margin-top:22px}a{color:var(--acc)}
+</style>
+<body><main>
+<div class="hero"><p>🎬 from @maddiee.makess</p><h1>Make short films with Claude: 99 styles, free</h1><p><b>Lemo-Opuscar</b> is a free, open-source library of film styles for Claude: oil painting, ukiyo-e, low-poly 3D, exploded teardown and more. You pick a style and give a topic, and Claude writes the whole film in code: scenes, camera and music.</p></div>
+<div class="rule">✅ <b>The repo:</b> <a href="https://github.com/lemomo-ai/lemo-opuscar">github.com/lemomo-ai/lemo-opuscar</a> · open source · free. Every style has a demo film in the <a href="https://lemomo-ai.github.io/lemo-opuscar/">gallery</a>.</div>
+
+<div class="card"><span class="num">1</span><h2>🎞️ Pick a style</h2>
+<ul><li>Open the <a href="https://lemomo-ai.github.io/lemo-opuscar/">gallery</a> and watch the demo films.</li>
+<li>Note the style's name, e.g. <b>Impasto Oil Painting</b> or <b>Exploded Teardown</b>.</li></ul></div>
+
+<div class="card"><span class="num">2</span><h2>🧩 Add it to Claude Code</h2>
+<ul><li>In your terminal, with Claude Code installed:</li></ul>
+<pre>claude plugin marketplace add lemomo-ai/lemo-opuscar
+claude plugin install lemo-opuscar@lemolab</pre>
+<ul><li>The repo says to set effort to high (type <b>/effort high</b> in Claude Code).</li></ul></div>
+
+<div class="card"><span class="num">3</span><h2>🤖 Ask for your film</h2>
+<pre>Make a 40-second film in the Exploded Teardown style about how a pressure cooker works.</pre>
+<ul><li>Claude asks a few questions, then builds and renders the video.</li></ul></div>
+
+<div class="warn">⚠️ The library is free, but you need Claude Code, which runs on a Claude plan. Films you make are yours. The demo films are by Lemomo (LemoLab), CC BY 4.0: credit them if you reuse a demo.</div>
+<div class="rule">💙 Follow <a href="https://www.instagram.com/maddiee.makess/">@maddiee.makess</a> for one useful thing every day.</div>
+<p class="foot">Checked on 11 Dec 2026 from the repo's README. Not affiliated with Lemomo / LemoLab.</p>
+</main></body></html>

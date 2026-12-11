@@ -631,6 +631,33 @@
    "comment_replies_off": [],
    "only_keywords": false,
    "shared_reel": true
+  },
+  {
+   "id": "film",
+   "active": true,
+   "reel": "",
+   "reels": [],
+   "caption_has": "#claudefilmstyles",
+   "reel_first": true,
+   "keywords": [
+    "film",
+    "films"
+   ],
+   "comment_replies": [],
+   "opening": "Hey {{name}} 🎬 Want the free repo with 99 film styles that Claude turns into short films? Tap below 👇",
+   "opening_button": "Send it 🎬",
+   "follow_gate": true,
+   "follow_text": "Almost there {{name}}! 😄 The link is for followers. Follow @maddiee.makess and tap below 👇",
+   "follow_button": "I followed ✅",
+   "final_text": "Here you go {{name}} 🎬 Lemo-Opuscar (free, open source): pick a style in the gallery → add it to Claude Code → ask \"make a 40-second film in the <style> style about <your topic>\". Claude writes the whole film in code 👇",
+   "link_label": "Open the repo 🎬",
+   "link": "https://madhureddy18.github.io/ai.jugaadd/p/film/",
+   "direct": false,
+   "direct_text": "Hey {{name}} 🎬 here's the free repo with 99 film styles for Claude: https://madhureddy18.github.io/ai.jugaadd/p/film/",
+   "any_comment": true,
+   "comment_replies_off": [],
+   "only_keywords": false,
+   "shared_reel": true
   }
  ],
  "default": null,
