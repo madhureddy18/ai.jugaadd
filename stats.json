@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-10T08:15+05:30",
+ "updated": "2026-12-11T06:06+05:30",
  "account": {
   "username": "maddiee.makess",
-  "followers_count": 475,
+  "followers_count": 473,
   "follows_count": 2,
-  "media_count": 25,
+  "media_count": 26,
   "id": "28220049247674020"
  },
  "followers_history": [
@@ -23,36 +23,54 @@
   [
    "2026-12-10",
    475
+  ],
+  [
+   "2026-12-11",
+   473
   ]
  ],
  "reels": [
   {
+   "id": "18028112303715160",
+   "permalink": "https://www.instagram.com/reel/DgwkW9QhI3h/",
+   "timestamp": "2026-12-10T07:01:01+0000",
+   "like_count": 17,
+   "comments_count": 0,
+   "media_product_type": "REELS",
+   "caption": "How are people making these crazy 3D videos with AI? 🤯\nSomeone collected 703 of them on GitHub, with the exact prompt fo",
+   "views": 1163,
+   "reach": 971,
+   "saved": 14,
+   "shares": 5,
+   "total_interactions": 36
+  },
+  {
    "id": "17924945787549454",
    "permalink": "https://www.instagram.com/reel/DguvrOfAU3E/",
    "timestamp": "2026-12-09T14:01:40+0000",
-   "like_count": 9,
+   "like_count": 23,
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "Day 1 of Claude building free tools 🛠️\nForm rejected: \"photo size wrong\" 😩\nAbout 4.5 crore candidates sat railway exams ",
-   "views": 464,
-   "reach": 321,
-   "saved": 2,
-   "shares": 0,
-   "total_interactions": 12
+   "views": 1333,
+   "reach": 1138,
+   "saved": 5,
+   "shares": 1,
+   "total_interactions": 31
   },
   {
    "id": "18293903539288774",
    "permalink": "https://www.instagram.com/reel/Dgt_pWJM1IL/",
    "timestamp": "2026-12-09T07:01:45+0000",
-   "like_count": 37,
+   "like_count": 38,
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "Form says photo under 50 KB. Mine was 4 MB 😩\nNearly 23 lakh students registered for NEET 2026 alone (Ministry of Educati",
-   "views": 1713,
-   "reach": 1456,
+   "views": 1732,
+   "reach": 1472,
    "saved": 33,
-   "shares": 16,
-   "total_interactions": 86
+   "shares": 17,
+   "total_interactions": 88
   },
   {
    "id": "18403316338224689",
@@ -62,7 +80,7 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "My dad's phone got stolen. Police said \"we'll see\" 📵\nOver 50 lakh lost/stolen phones are already blocked in India, and o",
-   "views": 1388,
+   "views": 1393,
    "reach": 1127,
    "saved": 9,
    "shares": 2,
@@ -90,8 +108,8 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "Close your eyes and touch the edges of a ₹100 note 💵\nThose raised slanted lines are for people who can't see. ₹100 has 4",
-   "views": 1503,
-   "reach": 1247,
+   "views": 1506,
+   "reach": 1249,
    "saved": 2,
    "shares": 0,
    "total_interactions": 34
@@ -104,7 +122,7 @@
    "comments_count": 1,
    "media_product_type": "REELS",
    "caption": "Those tiny holes in your biscuit aren't just design 🍪\nDough has water. In the oven it turns into steam. With no holes, t",
-   "views": 1540,
+   "views": 1541,
    "reach": 1311,
    "saved": 0,
    "shares": 0,
@@ -118,7 +136,7 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "Looked away for 5 seconds and the milk exploded? 🥛😭\nWhen milk heats up, its proteins and fat form a thin skin on top. St",
-   "views": 1056,
+   "views": 1057,
    "reach": 915,
    "saved": 0,
    "shares": 0,
@@ -132,8 +150,8 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "Ever noticed the big yellow X on the last coach of every train? 🚆\nIt's a safety check. When a train passes a station, th",
-   "views": 1590,
-   "reach": 1415,
+   "views": 1592,
+   "reach": 1417,
    "saved": 7,
    "shares": 0,
    "total_interactions": 73
@@ -230,7 +248,7 @@
    "comments_count": 1,
    "media_product_type": "REELS",
    "caption": "37 people asked which app made my money summary 👀\nIt's ours. Wrapped shows where your money went, every month and the wh",
-   "views": 1312,
+   "views": 1313,
    "reach": 1140,
    "saved": 8,
    "shares": 0,
@@ -244,8 +262,8 @@
    "comments_count": 6,
    "media_product_type": "REELS",
    "caption": "Claude went through my whole year of UPI 💀\nNow we're making it for you. Upload your statement, get your year in 7 cards.",
-   "views": 2622,
-   "reach": 2213,
+   "views": 2623,
+   "reach": 2216,
    "saved": 14,
    "shares": 16,
    "total_interactions": 76
@@ -328,11 +346,11 @@
    "comments_count": 647,
    "media_product_type": "REELS",
    "caption": "No extra cost, just your Claude.\nComment PROMPT and I'll DM you the prompt file\n\n#claudeai #aianimation #contentcreator ",
-   "views": 25548,
-   "reach": 18778,
+   "views": 25584,
+   "reach": 18785,
    "saved": 1063,
-   "shares": 461,
-   "total_interactions": 3048
+   "shares": 462,
+   "total_interactions": 3049
   },
   {
    "id": "17955691275316299",
@@ -370,8 +388,8 @@
    "comments_count": 10,
    "media_product_type": "REELS",
    "caption": "300 applications on Naukri. Zero calls. 😩\n\nThe problem isn't you, it's sending the same resume 300 times.\n\nMost companie",
-   "views": 1198,
-   "reach": 1011,
+   "views": 1199,
+   "reach": 1013,
    "saved": 14,
    "shares": 4,
    "total_interactions": 56
