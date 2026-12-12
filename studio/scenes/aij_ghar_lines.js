@@ -1,0 +1,15 @@
+/* reel (series A, Day 2): Claude builds Ghar Kharcha, a house construction cost estimator → paisamap.online/ghar-kharcha/. Hook number: PMAY-Urban 2.0 gives financial assistance to "1 crore urban poor and middle-class families" (Union Cabinet approval, pmindia.gov.in, checked 12 Dec 2026). Tool rates: JK Cement "Construction cost per sq ft in India 2026" (Hyderabad standard ₹1,600–2,500/sq ft; contingency 10–15%, taxes & fees 3–5%), checked 12 Dec 2026. Demo: Hyderabad, 1,200 sq ft per floor, G+1, standard → ₹38.4–60 lakh, plan ₹43.4–72 lakh (the live tool's own output). */
+const LN = (who, text, say, o = {}) => { const sy = say || text.replace(/\*/g, ''); return { who, text, say: sy.replace(/\[[^\]]+\]\s*/g, ''), omni: o.omni || sy, ...o }; };
+window.JR_LINES = [
+  LN('maddie', "Hey Claude… my uncle's *building a house*. Nobody can tell him what it'll *actually cost*!", "[worried, frustrated] Hey Claude... my uncle is building a house. Nobody can tell him what it will actually cost!", { id: 'hook', gap: 0 }),
+  LN('claude', "He's not alone. *PMAY-Urban 2.0* is helping *1 crore families* get a home. They all ask: *how much?*", "[calm, serious, British accent] He's not alone. P M A Y Urban two point oh is helping one crore families get a home. And they all ask the same thing. How much?", { id: 'num', gap: 0.18 }),
+  LN('maddie', "Can't you just… *build something*?", "[hopeful, pleading] Can't you just... build something?", { id: 'ask', gap: 0.18 }),
+  LN('claude', "Give me two minutes. Your *city*, your *size*, your *floors*, your *finish*.", "[confident, British accent] Give me two minutes. Your city, your size, your floors, your finish.", { id: 'b1', gap: 0.18 }),
+  LN('claude', "Real *rates per sq ft*. A split for *every floor*. And the costs *everyone forgets*.", "[focused, quick, British accent] Real rates per square foot. A split for every floor. And the costs everyone forgets.", { id: 'b2', gap: 0.18 }),
+  LN('claude', "Done. It's *live*, and it's *free*.", "[proud, British accent] Done. It's live, and it's free.", { id: 'live', gap: 0.18 }),
+  LN('maddie', "Okay. *Hyderabad*. *1,200 sq ft*. *G+1*. Standard.", "[focused] Okay. Hyderabad. Twelve hundred square feet. G plus one. Standard.", { id: 'use1', gap: 0.18 }),
+  LN('claude', "*₹38–60 lakh* to build. But plan for up to *₹72 lakh*… with the buffer and taxes.", "[clear, British accent] Thirty eight to sixty lakh to build. But plan for up to seventy two... with the buffer and taxes.", { id: 'use2', gap: 0.18 }),
+  LN('maddie', "*Seventy-two?!* Good thing we checked *before signing* anything!", "[shocked, gasping] Seventy two?! Good thing we checked before signing anything!", { id: 'wow', gap: 0.18 }),
+  LN('claude', "And nothing you type *leaves your phone*. It's on *paisamap.online*.", "[warm, reassuring, British accent] And nothing you type leaves your phone. It's on paisa map dot online.", { id: 'safe', gap: 0.18 }),
+  LN('maddie', "Comment *HOUSE*, and I'll send you the *link*.", "[friendly, excited] Comment HOUSE, and I'll send you the link.", { id: 'cta', gap: 0.18 }),
+];

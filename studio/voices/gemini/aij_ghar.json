@@ -1,0 +1,60 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.5,
+ "style": "",
+ "takes": [
+  {
+   "name": "reel",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "[worried, frustrated] Hey Claude... my uncle is building a house. Nobody can tell him what it will actually cost!"
+  ],
+  [
+   "claude",
+   "[calm, serious, British accent] He's not alone. P M A Y Urban two point oh is helping one crore families get a home. And they all ask the same thing. How much?"
+  ],
+  [
+   "maddie",
+   "[hopeful, pleading] Can't you just... build something?"
+  ],
+  [
+   "claude",
+   "[confident, British accent] Give me two minutes. Your city, your size, your floors, your finish."
+  ],
+  [
+   "claude",
+   "[focused, quick, British accent] Real rates per square foot. A split for every floor. And the costs everyone forgets."
+  ],
+  [
+   "claude",
+   "[proud, British accent] Done. It's live, and it's free."
+  ],
+  [
+   "maddie",
+   "[focused] Okay. Hyderabad. Twelve hundred square feet. G plus one. Standard."
+  ],
+  [
+   "claude",
+   "[clear, British accent] Thirty eight to sixty lakh to build. But plan for up to seventy two... with the buffer and taxes."
+  ],
+  [
+   "maddie",
+   "[shocked, gasping] Seventy two?! Good thing we checked before signing anything!"
+  ],
+  [
+   "claude",
+   "[warm, reassuring, British accent] And nothing you type leaves your phone. It's on paisa map dot online."
+  ],
+  [
+   "maddie",
+   "[friendly, excited] Comment HOUSE, and I'll send you the link."
+  ]
+ ],
+ "_help": "THE voices for every @maddiee.makess reel from 2026-12-10: Gemini gemini-3.8-flash-tts multi-speaker, Maddie = Charon, Claude = Schedar, temperature 1.5 (more emotion). Per reel: copy to studio/voices/gemini/<scene>.json, replace 'lines' with the reel's lines (short emotion cue in [brackets] at the start of each line; Claude lines include 'British accent'), run the 'voices (Gemini)' workflow with that config. ONE request per reel (free tier is small). Leave 'style' empty: this model speaks it."
+}
