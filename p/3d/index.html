@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3 free GitHub repos for 3D characters: full setup</title>
+<meta name="description" content="Hunyuan3D-2 (drawing to 3D model), UniRig (auto skeleton) and HY-Motion (text to motion): links, what each does, what you need, and the setup.">
+<style>
+:root{--bg:#120a24;--card:#1f1540;--ink:#f6f4ee;--mute:#b9b0d6;--acc:#ffd34a;--grn:#3ddc97;--org:#ff8a3d;--line:rgba(180,160,255,.25)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:680px;margin:0 auto;padding:0 16px 60px}
+.hero{padding:34px 4px 10px}.hero h1{margin:0 0 6px;font-size:clamp(28px,8vw,40px);line-height:1.1;color:var(--acc)}.hero p{margin:0;color:var(--mute)}
+.rule{background:rgba(61,220,151,.12);border:1px solid rgba(61,220,151,.5);border-radius:14px;padding:12px 14px;margin:18px 0}
+.warn{background:rgba(255,138,61,.12);border:1px solid rgba(255,138,61,.55);border-radius:14px;padding:12px 14px;margin:18px 0}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px 12px;margin:12px 0}
+.card h2{margin:0 0 8px;font-size:18px;padding-right:34px}.num{position:absolute;top:12px;right:14px;color:var(--acc);font-weight:800}
+.card ul{margin:6px 0 8px;padding-left:20px}.card li{margin:4px 0}
+pre{white-space:pre-wrap;background:#0b0618;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:14px;margin:6px 0 8px}
+.foot{color:var(--mute);font-size:13px;margin-top:22px}a{color:var(--acc)}
+</style>
+<body><main>
+<div class="hero"><p>🎮 from @maddiee.makess</p><h1>3 free GitHub repos: drawing → 3D character → it moves</h1><p>One makes the character, one gives it bones, one makes it move. All three are free and open source. Two of them come from Tencent, the company that co-made PUBG Mobile.</p></div>
+
+<div class="card"><span class="num">1</span><h2>🧍 CHARACTER: Hunyuan3D-2 (Tencent)</h2>
+<ul><li><a href="https://github.com/Tencent/Hunyuan3D-2">github.com/Tencent/Hunyuan3D-2</a></li>
+<li>Give it one image or drawing, get a textured 3D model.</li>
+<li><b>Try it without installing:</b> <a href="https://huggingface.co/spaces/tencent/Hunyuan3D-2">Hugging Face demo</a> · <a href="https://3d.hunyuan.tencent.com">3d.hunyuan.tencent.com</a></li>
+<li>On your own PC: about 6 GB of graphics-card memory (VRAM) for the shape, 16 GB for shape + texture. There's also a Blender add-on in the repo.</li></ul></div>
+
+<div class="card"><span class="num">2</span><h2>🦴 BONES: UniRig</h2>
+<ul><li><a href="https://github.com/VAST-AI-Research/UniRig">github.com/VAST-AI-Research/UniRig</a> (Tsinghua University + Tripo)</li>
+<li>Gives your 3D model a skeleton and skin weights automatically, so it can be animated.</li>
+<li>Needs an NVIDIA (CUDA) graphics card with at least 8 GB VRAM, Python 3.11.</li></ul></div>
+
+<div class="card"><span class="num">3</span><h2>🕺 MOVES: HY-Motion 1.0 (Tencent)</h2>
+<ul><li><a href="https://github.com/Tencent-Hunyuan/HY-Motion-1.0">github.com/Tencent-Hunyuan/HY-Motion-1.0</a></li>
+<li>Type a move ("victory dance", "jump and spin") and get a 3D motion for a character. 200+ kinds of motion.</li>
+<li><b>Try it without installing:</b> <a href="https://huggingface.co/spaces/tencent/HY-Motion-1.0">Hugging Face demo</a></li>
+<li>On your own PC: about 24 GB VRAM (Lite model) or 26 GB (full model).</li></ul></div>
+
+<div class="warn">⚠️ <b>What you need:</b> the repos are free, but running them on your own PC needs a strong NVIDIA graphics card (see the numbers above). No big GPU? Start with the free online demos for ① and ③.</div>
+
+<div class="card"><span class="num">🤖</span><h2>Let Claude set them up</h2>
+<ul><li>With Claude Code (needs a Claude plan), open a terminal and ask:</li></ul>
+<pre>Clone github.com/Tencent/Hunyuan3D-2 and set it up on my PC. Check my GPU first and tell me what will run.</pre>
+<ul><li>Do the same for UniRig and HY-Motion, one at a time.</li><li>Flow: image → Hunyuan3D-2 (model) → UniRig (bones) → HY-Motion (moves) → Blender to render.</li></ul></div>
+
+<div class="rule">💙 Follow <a href="https://www.instagram.com/maddiee.makess/">@maddiee.makess</a> for one useful thing every day.</div>
+<p class="foot">Checked on 12 Dec 2026 from each repo's README. Clips in the reel: Big Buck Bunny and Caminandes: Gran Dillama by Blender Studio / Blender Foundation (CC BY). Not affiliated with Tencent, Tripo or Blender.</p>
+</main></body></html>

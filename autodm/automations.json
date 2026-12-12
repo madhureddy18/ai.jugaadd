@@ -712,6 +712,33 @@
    "comment_replies_off": [],
    "only_keywords": false,
    "shared_reel": true
+  },
+  {
+   "id": "rig3d",
+   "active": true,
+   "reel": "",
+   "reels": [],
+   "caption_has": "#3drepostudio",
+   "reel_first": true,
+   "keywords": [
+    "skill",
+    "skills"
+   ],
+   "comment_replies": [],
+   "opening": "Hey {{name}} 🎮 Want the 3 free GitHub repos that turn one drawing into a moving 3D character? Tap below 👇",
+   "opening_button": "Send it 🎮",
+   "follow_gate": true,
+   "follow_text": "Almost there {{name}}! 😄 The links are for followers. Follow @maddiee.makess and tap below 👇",
+   "follow_button": "I followed ✅",
+   "final_text": "Here you go {{name}} 🎮 ① character (drawing → 3D) ② bones (auto skeleton) ③ moves (type a move). All three links + full setup + what you need 👇",
+   "link_label": "Open the 3 repos 🎮",
+   "link": "https://madhureddy18.github.io/ai.jugaadd/p/3d/",
+   "direct": false,
+   "direct_text": "Hey {{name}} 🎮 here are the 3 free GitHub repos + full setup: https://madhureddy18.github.io/ai.jugaadd/p/3d/",
+   "any_comment": true,
+   "comment_replies_off": [],
+   "only_keywords": false,
+   "shared_reel": true
   }
  ],
  "default": null,
