@@ -17,7 +17,7 @@ window.SCENE = {
     const sph = (r, m, x, y, z, parent = S) => { const o = new THREE.Mesh(new THREE.SphereGeometry(r, 18, 12), m); o.position.set(x, y, z); o.castShadow = true; parent.add(o); return o; };
     const V = (x, y, z) => new THREE.Vector3(x, y, z);
 
-    const rng = K.rng(471);
+    const rng = K.rng(632);
     const C = {}; window.SCENE.lines.forEach(l => C[l.id] = B(l.id) - 0.1);
     const RY = 0.82; const dummy = new THREE.Object3D();
     // ================= HOME SET =================
@@ -304,7 +304,7 @@ window.SCENE = {
       dance: [P([XE + 0.7, 1.3, 4.3], [XE, 1.1, 0], 44), P([XE + 0.2, 1.2, 3.8], [XE, 1.1, 0], 44)],
 
     };
-    const PLAN = [[0, 'clip'], [C.who, 'mad'], [C.pubg, 'crate'], [C.one, 'clip'], [C.statue, 'mad'], [C.two, 'bones'], [C.moves, 'mad'], [C.three, 'clip'], [C.cta, 'cta'], [C.send, 'two']];
+    const PLAN = [[0, 'clip'], [C.who, 'mad'], [C.pubg, 'crate'], [C.one, 'clip'], [C.statue, 'mad'], [C.two, 'clip'], [C.moves, 'mad'], [C.three, 'clip'], [C.cta, 'cta'], [C.send, 'two']];
     const plan = PLAN.map((p, i) => [p[0], i + 1 < PLAN.length ? PLAN[i + 1][0] : D + 5, sh[p[1]], p[1]]).filter(p => p[1] > p[0]);
     const smooth = k => k * k * (3 - 2 * k);
     const lift = (p, dy) => ({ pos: [p.pos[0], p.pos[1] + dy, p.pos[2]], look: [p.look[0], p.look[1] + dy, p.look[2]], fov: p.fov });
@@ -345,21 +345,48 @@ window.SCENE = {
         const pl = 1 + 0.05 * Math.sin(t * 7); scaleAt(540, 520, pl, () => { rr(170, 480, 740, 84, 42, '#ffd34a'); ft(btn, 540, 524, 36, '#1a1206', 800, 'center'); }); }); };
     const drawBeats = t => {
 
-      // blurred repo-name chip: "① CHARACTER · ▒▒▒▒ 🔒"
-      const blurChip = (t0, t1, n, lab) => { if (t < t0 || t >= t1) return; const a = fin(t, t0, 0.25) * (1 - pr(t, t1 - 0.2, t1)), sc = pop(t, t0, 0.35);
-        scaleAt(540, 230, sc, () => { h.save(); h.globalAlpha = a; rr(150, 180, 780, 100, 50, DARK); ft(`${n} ${lab} ·`, 200, 231, 40, '#ffd34a', 800, 'left');
+      const DK = '#0a0e28';
+      // blurred repo-name chip: "① CHARACTER · ▒▒▒▒ 🔒" (opaque so the green key never tints it)
+      const blurChip = (t0, t1, n, lab) => { if (t < t0 || t >= t1) return; const a = fin(t, t0, 0.2) * (1 - pr(t, t1 - 0.15, t1)), sc = pop(t, t0, 0.35);
+        scaleAt(540, 230, sc, () => { h.save(); h.globalAlpha = a; rr(150, 180, 780, 100, 50, DK); ft(`${n} ${lab} ·`, 200, 231, 40, '#ffd34a', 800, 'left');
           h.filter = 'blur(11px)'; ft('github.com/xxxxxx', 560, 231, 40, '#ffffff', 800, 'left'); h.filter = 'none'; ft('🔒', 885, 231, 40, '#fff', 800, 'center'); h.restore(); }); };
-      label(t, 0, C.who, '🎮 videos like these → 3 free GitHub repos · ₹0', DARK, '#ffd34a');
-      { const inClip = t < C.who || (t >= C.one && t < C.statue) || (t >= C.three && t < C.cta); if (inClip) { h.save(); h.globalAlpha = 0.8; ft('clips: Big Buck Bunny · Caminandes · Blender Studio (CC BY)', 540, 1500, 24, '#fff', 600, 'center'); h.restore(); } }
-      label(t, C.pubg + 0.1, C.one, '🪂 co-made PUBG Mobile');
-      blurChip(C.one + 0.1, C.statue, '①', 'CHARACTER');
-      blurChip(C.two + 0.1, C.moves, '②', 'BONES');
-      blurChip(C.three + 0.1, C.many, '③', 'MOVES');
-      // typing bubble: "victory dance"
-      if (t >= C.three + 0.2 && t < C.many) { const a = fin(t, C.three + 0.2, 0.25) * (1 - pr(t, C.many - 0.25, C.many)), s0 = 'victory dance', n = Math.floor(cl((t - C.three - 0.5) / 0.9) * s0.length);
+      label(t, 0, C.who, '🎮 videos like these → 3 free GitHub repos · ₹0', DK, '#ffd34a');
+      label(t, C.pubg + 0.1, C.one, '🪂 co-made PUBG Mobile', DK);
+      blurChip(C.one + 0.05, C.statue, '①', 'CHARACTER');
+      blurChip(C.two + 0.05, C.moves, '②', 'BONES');
+      blurChip(C.three + 0.05, C.many, '③', 'MOVES');
+      // ① a hand-drawn sketch card draws itself, then flips away to reveal the 3D character (film clip underneath)
+      { const t0 = C.one + 0.1, tf = B('one') + (E('one') - B('one')) * 0.55; if (t >= t0 && t < tf + 0.45) {
+          const flip = ez(pr(t, tf, tf + 0.4)), a = fin(t, t0, 0.2) * (1 - flip), sx = Math.max(0.02, 1 - flip), dr = ez(pr(t, t0 + 0.15, t0 + 1.0));
+          h.save(); h.globalAlpha = a; h.translate(540, 860); h.scale(sx, 1); h.rotate(-0.04 + flip * 0.25);
+          h.shadowColor = 'rgba(0,0,0,0.45)'; h.shadowBlur = 40; rr(-300, -400, 600, 800, 26, '#fffdf6'); h.shadowBlur = 0;
+          h.strokeStyle = '#2b2b3a'; h.lineWidth = 9; h.lineCap = 'round'; h.lineJoin = 'round';
+          const segs = [[0, -230, 70, 'c'], [[-70, -140], [70, -140], [90, 80], [-90, 80], [-70, -140]], [[-70, -120], [-170, 20]], [[70, -120], [170, 20]], [[-45, 80], [-60, 280]], [[45, 80], [60, 280]]];
+          const n = segs.length, k = dr * n;
+          segs.forEach((sg, i) => { const f = cl(k - i); if (f <= 0) return; h.beginPath();
+            if (sg[3] === 'c') { h.arc(sg[0], sg[1], sg[2], -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * f); }
+            else { const P2 = sg, L = P2.length - 1, upto = f * L; h.moveTo(P2[0][0], P2[0][1]); for (let j = 1; j <= L; j++) { const u = cl(upto - (j - 1)); if (u <= 0) break; h.lineTo(P2[j - 1][0] + (P2[j][0] - P2[j - 1][0]) * u, P2[j - 1][1] + (P2[j][1] - P2[j - 1][1]) * u); } }
+            h.stroke(); });
+          if (dr > 0.95) { h.fillStyle = '#2b2b3a'; h.beginPath(); h.arc(-25, -240, 9, 0, 7); h.arc(25, -240, 9, 0, 7); h.fill(); h.beginPath(); h.arc(0, -215, 26, 0.25, Math.PI - 0.25); h.stroke(); }
+          ft('my drawing ✎', 0, 350, 40, '#ff7a3d', 800, 'center'); h.restore(); }
+        label(t, tf + 0.35, C.statue, '✨ → full 3D model', '#1f9a6a', '#fff', 330); }
+      // ② glowing auto-rig skeleton panel, joints snapping in one by one
+      { const t0 = C.two + 0.1; if (t >= t0 && t < C.moves) { const a = fin(t, t0, 0.25) * (1 - pr(t, C.moves - 0.2, C.moves));
+          h.save(); h.globalAlpha = a; rr(170, 380, 740, 980, 40, '#080a1e'); h.translate(540, 880);
+          const J = { hd: [0, -330], nk: [0, -250], ch: [0, -150], pv: [0, 40], sl: [-120, -210], sr: [120, -210], el: [-190, -60], er: [190, -60], hl: [-230, 80], hr: [230, 80], kl: [-70, 230], kr: [70, 230], fl: [-80, 400], fr: [80, 400], hpl: [-60, 60], hpr: [60, 60] };
+          const BN = [['nk', 'hd', 0], ['nk', 'ch', 0], ['ch', 'pv', 0], ['nk', 'sl', 1], ['nk', 'sr', 1], ['sl', 'el', 2], ['sr', 'er', 2], ['el', 'hl', 3], ['er', 'hr', 3], ['pv', 'hpl', 1], ['pv', 'hpr', 1], ['hpl', 'kl', 2], ['hpr', 'kr', 2], ['kl', 'fl', 3], ['kr', 'fr', 3]];
+          const sway = Math.sin(t * 3) * 8; h.shadowColor = '#6ff6ff'; h.shadowBlur = 24; h.strokeStyle = '#6ff6ff'; h.lineWidth = 10; h.lineCap = 'round';
+          BN.forEach(([p0, p1, ord]) => { const k = ez(pr(t, t0 + 0.2 + ord * 0.35, t0 + 0.5 + ord * 0.35)); if (k <= 0) return; const A = J[p0], Bp = J[p1];
+            h.beginPath(); h.moveTo(A[0] + sway * 0.3, A[1]); h.lineTo(A[0] + (Bp[0] - A[0]) * k + sway * (Bp[1] < 0 ? 0.6 : 0.2), A[1] + (Bp[1] - A[1]) * k); h.stroke();
+            if (k >= 1) { h.fillStyle = '#fff'; h.beginPath(); h.arc(Bp[0] + sway * (Bp[1] < 0 ? 0.6 : 0.2), Bp[1], 16, 0, 7); h.fill(); } });
+          h.shadowBlur = 0; const done = pr(t, t0 + 1.6, t0 + 1.9); if (done > 0) { h.globalAlpha = a * done; ft('🦴 auto skeleton ✓  in seconds', 0, 470, 40, '#7cff9a', 800, 'center'); }
+          h.restore(); } }
+      // ③ typing bubble: "victory dance"
+      if (t >= C.three + 0.15 && t < C.many) { const a = fin(t, C.three + 0.15, 0.2) * (1 - pr(t, C.many - 0.2, C.many)), s0 = 'victory dance', n = Math.floor(cl((t - C.three - 0.35) / 0.8) * s0.length);
         h.save(); h.globalAlpha = a; rr(250, 1130, 580, 110, 30, '#ffffff'); ft('⌨️', 300, 1186, 44, '#111', 700, 'center'); ft(s0.slice(0, n) + ((t * 2) % 1 < 0.5 ? '|' : ''), 350, 1186, 50, '#1a1a2e', 800, 'left'); h.restore(); }
-      label(t, C.many + 0.1, B('many') + (E('many') - B('many')) * 0.55, '🕺 200+ moves from text');
+      label(t, C.many + 0.05, B('many') + (E('many') - B('many')) * 0.55, '🕺 200+ moves from text', DK);
       label(t, B('many') + (E('many') - B('many')) * 0.55, C.cta, '🤖 Claude sets them up for you', '#1f9a6a');
+      { const inClip = t < C.who || (t >= C.one && t < C.statue) || (t >= C.two && t < C.moves) || (t >= C.three && t < C.cta); if (inClip) { h.save(); h.globalAlpha = 0.85; ft('clips: Big Buck Bunny · Caminandes · Blender Studio (CC BY)', 540, 1500, 24, '#fff', 600, 'center'); h.restore(); } }
       endCard(t, '🔒 3 repos · 3D characters', 'Comment SKILL 👇 or send to my DMs', '📤 Share with your squad');
 
     };
