@@ -4,6 +4,10 @@ Set up 2026-12-07. Goal: **476 → 1,000 followers**. Maddyy approved fully auto
 do not wait for his approval. He only reviews series A builds after they post.
 This file overrides older notes ("plan first, build on 'build it'", "no scheduling") for these two series only.
 
+
+## ⛔ Skip days (Maddyy's instruction — check first)
+- **13 Dec 2026: NO scheduled reel.** Maddyy asked on 12 Dec: "don't create any reel tomorrow from schedule". On 13 Dec, don't make or queue a reel (series A or B); just tell him in one line that today was skipped as he asked. The hand-made rig3d reel is already queued for 13 Dec 12:00 IST.
+
 ## What the numbers say (stats.json, refresh it every run)
 - Winners = **useful freebie + comment/DM**: "Claude made this v2" 25.4K views · 457 shares · 1,060 saves · 644 comments;
   "13 free Claude skills" 38 shares · 75 saves; "Replica apps" 53 saves.
