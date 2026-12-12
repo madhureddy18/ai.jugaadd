@@ -739,6 +739,32 @@
    "comment_replies_off": [],
    "only_keywords": false,
    "shared_reel": true
+  },
+  {
+   "id": "freecredits",
+   "active": true,
+   "reel": "",
+   "reels": [],
+   "caption_has": "#freevideosdaily",
+   "reel_first": true,
+   "keywords": [
+    "free"
+   ],
+   "comment_replies": [],
+   "opening": "Hey {{name}} 🎬 Want the 4 AI video tools that give you free credits every day? Tap below 👇",
+   "opening_button": "Send it 🎬",
+   "follow_gate": true,
+   "follow_text": "Almost there {{name}}! 😄 The list is for followers. Follow @maddiee.makess and tap below 👇",
+   "follow_button": "I followed ✅",
+   "final_text": "Here you go {{name}} 🎬 4 AI video tools with free daily credits: how many videos you get + the catches (watermarks, commercial use) 👇",
+   "link_label": "Open the list 🎬",
+   "link": "https://madhureddy18.github.io/ai.jugaadd/p/free/",
+   "direct": false,
+   "direct_text": "Hey {{name}} 🎬 here are the 4 AI video tools with free daily credits: https://madhureddy18.github.io/ai.jugaadd/p/free/",
+   "any_comment": true,
+   "comment_replies_off": [],
+   "only_keywords": false,
+   "shared_reel": true
   }
  ],
  "default": null,
