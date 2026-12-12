@@ -18,7 +18,8 @@
   "free text to video"
  ],
  "audio_name": "free AI videos every day",
- "tip": "TRIAL REEL variant C — post manually in the Instagram app as a Trial (auto-share off). COMMENT FREE / any comment / shared reel → automation 'freecredits' (#freevideosdaily, follow gate) DMs p/free/.",
+ "tip": "TRIAL REEL variant C (trial: true → posts as a Trial reel to non-followers, MANUAL share). Post A, B and C together with 'Post now'; after 24 h share the winner to followers from the app. COMMENT FREE / any comment / shared reel → automation 'freecredits' (#freevideosdaily, follow gate) DMs p/free/.",
  "at": null,
- "created": "2026-12-12T23:30:00+05:30"
+ "created": "2026-12-12T23:30:00+05:30",
+ "trial": true
 }

@@ -1,7 +1,7 @@
 """Post Reels to Instagram (@maddiee.makess). Runs on GitHub Actions, driven by the website (index.html).
 
 queue/<id>.mp4 + queue/<id>.json + optional queue/<id>.jpg (cover)
-  json: {"title", "caption", "hashtags": [max 5], "first_comment", "keywords", "audio_name", "thumb_offset" (ms),
+  json: {"title", "caption", "hashtags": [max 5], "first_comment", "keywords", "audio_name", "thumb_offset" (ms), "trial" (true = post as a Trial reel, MANUAL graduation),
          "at": "2026-10-31T08:00:00+05:30" | null, "name"}
   - at = null      -> draft, never posted automatically
   - at = a time    -> posted by the scheduled check once that time has passed
@@ -151,6 +151,8 @@ def post_one(token, video, meta):
         extra["thumb_offset"] = int(meta["thumb_offset"])
     if meta.get("audio_name"):
         extra["audio_name"] = meta["audio_name"][:100]
+    if meta.get("trial"):   # trial reel: shown to non-followers only; MANUAL = Maddyy shares the winner from the app
+        extra["trial_params"] = {"graduation_strategy": "MANUAL"}
     try:
         mid, link = publish(token, public_url(video), full_caption(meta), extra)
     except Exception as e:
