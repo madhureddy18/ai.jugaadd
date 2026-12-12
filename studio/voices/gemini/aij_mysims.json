@@ -1,0 +1,56 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.5,
+ "style": "",
+ "takes": [
+  {
+   "name": "mysims",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "[worried, whispering, urgent] Hey Claude... can someone get a SIM card in MY name? Without me even knowing?"
+  ],
+  [
+   "claude",
+   "[calm, serious, British accent] They can. That's why over four crore requests to check this... have already been resolved."
+  ],
+  [
+   "maddie",
+   "[shocked] Four crore?! Okay, how do I check mine?"
+  ],
+  [
+   "claude",
+   "[clear, helpful, British accent] Free government site. Sanchar Saathi. Tap: Know mobile connections in your name."
+  ],
+  [
+   "maddie",
+   "[focused, quick] Number... OTP... in."
+  ],
+  [
+   "claude",
+   "[steady, British accent] Every number taken on your ID. Every network. One list."
+  ],
+  [
+   "maddie",
+   "[alarmed, suspicious] Wait... I've never seen this number."
+  ],
+  [
+   "claude",
+   "[firm, reassuring, British accent] Tap: Not my number. Report. They re-verify it, and if it's fake, it gets cut."
+  ],
+  [
+   "maddie",
+   "[friendly, excited] Send this reel to my DMs... I'll send you the link."
+  ],
+  [
+   "claude",
+   "[warm, teasing, British accent] And send it to your family group. It takes one minute."
+  ]
+ ],
+ "_help": "THE voices for every @maddiee.makess reel from 2026-12-10: Gemini gemini-3.8-flash-tts multi-speaker, Maddie = Charon, Claude = Schedar, temperature 1.5 (more emotion). Per reel: copy to studio/voices/gemini/<scene>.json, replace 'lines' with the reel's lines (short emotion cue in [brackets] at the start of each line; Claude lines include 'British accent'), run the 'voices (Gemini)' workflow with that config. ONE request per reel (free tier is small). Leave 'style' empty: this model speaks it."
+}
