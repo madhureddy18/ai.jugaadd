@@ -1,0 +1,60 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.5,
+ "style": "",
+ "takes": [
+  {
+   "name": "free",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "[frustrated, fed up] Hey Claude, I'm done paying for AI videos."
+  ],
+  [
+   "maddie",
+   "[curious, intrigued] Hey Claude... how are people making AI videos for zero rupees?"
+  ],
+  [
+   "maddie",
+   "[shocked, excited] Hey Claude... four AI video tools are giving free videos every day?"
+  ],
+  [
+   "claude",
+   "[calm, smug, British accent] Easy. Free credits. Every single day."
+  ],
+  [
+   "claude",
+   "[excited, British accent] The first one gives you fifty credits a day. That's about five videos."
+  ],
+  [
+   "claude",
+   "[British accent] The second one? Fresh credits every twenty-four hours."
+  ],
+  [
+   "claude",
+   "[British accent] The third one refills daily too. And the fourth... daily bonus credits."
+  ],
+  [
+   "maddie",
+   "[amazed, laughing] Wait... so I get free AI videos every single day?!"
+  ],
+  [
+   "claude",
+   "[dry, British accent] Every day. Use them or lose them, they reset."
+  ],
+  [
+   "maddie",
+   "[leaning in, excited] Want the names? Comment FREE... or send this reel to my DMs."
+  ],
+  [
+   "claude",
+   "[dry, teasing, British accent] And send it to your friend who's still paying."
+  ]
+ ],
+ "_help": "THE voices for every @maddiee.makess reel from 2026-12-10: Gemini gemini-3.8-flash-tts multi-speaker, Maddie = Charon, Claude = Schedar, temperature 1.5 (more emotion). Per reel: copy to studio/voices/gemini/<scene>.json, replace 'lines' with the reel's lines (short emotion cue in [brackets] at the start of each line; Claude lines include 'British accent'), run the 'voices (Gemini)' workflow with that config. ONE request per reel (free tier is small). Leave 'style' empty: this model speaks it."
+}
