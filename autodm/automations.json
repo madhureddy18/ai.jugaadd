@@ -685,6 +685,33 @@
    "comment_replies_off": [],
    "only_keywords": false,
    "shared_reel": true
+  },
+  {
+   "id": "ghar",
+   "active": true,
+   "reel": "",
+   "reels": [],
+   "caption_has": "#gharkharcha",
+   "reel_first": true,
+   "keywords": [
+    "house",
+    "ghar"
+   ],
+   "comment_replies": [],
+   "opening": "Hey {{name}} 🏠 Want the free tool Claude built that tells you what your house will really cost? Tap below 👇",
+   "opening_button": "Send it 🏠",
+   "follow_gate": true,
+   "follow_text": "Almost there {{name}}! 😄 The tool is for followers. Follow @maddiee.makess and tap below 👇",
+   "follow_button": "I followed ✅",
+   "final_text": "Here you go {{name}} 🏠 Ghar Kharcha (free): pick your city → built-up sq ft per floor → floors → finish. You get the cost range, a per-floor split and the costs people forget (buffer, taxes). Runs on your phone, nothing is saved 👇",
+   "link_label": "Open the tool 🏠",
+   "link": "https://paisamap.online/ghar-kharcha/",
+   "direct": false,
+   "direct_text": "Hey {{name}} 🏠 here's the free house construction cost estimator (runs on your phone): https://paisamap.online/ghar-kharcha/",
+   "any_comment": true,
+   "comment_replies_off": [],
+   "only_keywords": false,
+   "shared_reel": true
   }
  ],
  "default": null,
