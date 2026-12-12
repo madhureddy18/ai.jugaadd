@@ -7,7 +7,7 @@ js = open(linesjs, encoding='utf8').read()
 texts = re.findall(r"LN\('(?:\w+)', \"((?:[^\"\\]|\\.)*)\"", js)
 words = {}
 for ln in open(wordsf, encoding='utf8'):
-    m = re.match(r'rig3d_line(\d\d)\.wav (.*)', ln.strip())
+    m = re.match(r'\w+_line(\d\d)\.wav (.*)', ln.strip())
     if m: words[int(m.group(1)) - 1] = [float(x) for x in re.findall(r'@([0-9.]+)', m.group(2))]
 def ts(s):
     s = max(0, s); h = int(s // 3600); m = int(s % 3600 // 60); return f"{h}:{m:02d}:{s % 60:05.2f}"
