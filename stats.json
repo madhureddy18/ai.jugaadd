@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-12T10:20+05:30",
+ "updated": "2026-12-13T04:50+05:30",
  "account": {
   "username": "maddiee.makess",
-  "followers_count": 476,
+  "followers_count": 475,
   "follows_count": 2,
-  "media_count": 27,
+  "media_count": 29,
   "id": "28220049247674020"
  },
  "followers_history": [
@@ -31,22 +31,54 @@
   [
    "2026-12-12",
    476
+  ],
+  [
+   "2026-12-13",
+   475
   ]
  ],
  "reels": [
   {
+   "id": "18115454744175828",
+   "permalink": "https://www.instagram.com/reel/Dg2eDi0BZw3/",
+   "timestamp": "2026-12-12T14:01:49+0000",
+   "like_count": 4,
+   "comments_count": 0,
+   "media_product_type": "REELS",
+   "caption": "Building a house? Nobody tells you what it'll REALLY cost 😳\nPMAY-Urban 2.0 plans to help 1 crore urban families with a h",
+   "views": 236,
+   "reach": 214,
+   "saved": 2,
+   "shares": 0,
+   "total_interactions": 6
+  },
+  {
+   "id": "18103123835096421",
+   "permalink": "https://www.instagram.com/reel/Dg1t9w0Moli/",
+   "timestamp": "2026-12-12T07:01:25+0000",
+   "like_count": 22,
+   "comments_count": 1,
+   "media_product_type": "REELS",
+   "caption": "Can someone get a SIM in YOUR name without you knowing? 😳\nOver 4 crore requests to check SIMs in people's names have alr",
+   "views": 1301,
+   "reach": 1110,
+   "saved": 10,
+   "shares": 4,
+   "total_interactions": 38
+  },
+  {
    "id": "17880549090583267",
    "permalink": "https://www.instagram.com/reel/Dgz5WZbgOrd/",
    "timestamp": "2026-12-11T14:02:34+0000",
-   "like_count": 44,
+   "like_count": 45,
    "comments_count": 5,
    "media_product_type": "REELS",
    "caption": "Can Claude make these 3D videos? Easy? Free? No editing skills? 👀\nLemo-Opuscar is a free, open-source repo with 99 film ",
-   "views": 1363,
-   "reach": 1117,
-   "saved": 32,
+   "views": 1413,
+   "reach": 1148,
+   "saved": 33,
    "shares": 13,
-   "total_interactions": 94
+   "total_interactions": 96
   },
   {
    "id": "18028112303715160",
@@ -56,7 +88,7 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "How are people making these crazy 3D videos with AI? 🤯\nSomeone collected 703 of them on GitHub, with the exact prompt fo",
-   "views": 1195,
+   "views": 1201,
    "reach": 993,
    "saved": 15,
    "shares": 5,
@@ -66,15 +98,15 @@
    "id": "17924945787549454",
    "permalink": "https://www.instagram.com/reel/DguvrOfAU3E/",
    "timestamp": "2026-12-09T14:01:40+0000",
-   "like_count": 24,
+   "like_count": 26,
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "Day 1 of Claude building free tools 🛠️\nForm rejected: \"photo size wrong\" 😩\nAbout 4.5 crore candidates sat railway exams ",
-   "views": 1336,
-   "reach": 1143,
+   "views": 1342,
+   "reach": 1147,
    "saved": 5,
    "shares": 1,
-   "total_interactions": 32
+   "total_interactions": 34
   },
   {
    "id": "18293903539288774",
@@ -84,11 +116,11 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "Form says photo under 50 KB. Mine was 4 MB 😩\nNearly 23 lakh students registered for NEET 2026 alone (Ministry of Educati",
-   "views": 1742,
-   "reach": 1480,
-   "saved": 33,
-   "shares": 17,
-   "total_interactions": 89
+   "views": 1746,
+   "reach": 1482,
+   "saved": 32,
+   "shares": 19,
+   "total_interactions": 90
   },
   {
    "id": "18403316338224689",
@@ -98,8 +130,8 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "My dad's phone got stolen. Police said \"we'll see\" 📵\nOver 50 lakh lost/stolen phones are already blocked in India, and o",
-   "views": 1400,
-   "reach": 1131,
+   "views": 1404,
+   "reach": 1133,
    "saved": 9,
    "shares": 2,
    "total_interactions": 46
@@ -112,8 +144,8 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "\"Phone off bro, it'll blast!\" ⛽📵\nTwist: experts have never documented a single petrol pump fire caused by a phone.\nThe r",
-   "views": 1235,
-   "reach": 1078,
+   "views": 1238,
+   "reach": 1079,
    "saved": 3,
    "shares": 0,
    "total_interactions": 36
@@ -126,8 +158,8 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "Close your eyes and touch the edges of a ₹100 note 💵\nThose raised slanted lines are for people who can't see. ₹100 has 4",
-   "views": 1509,
-   "reach": 1254,
+   "views": 1511,
+   "reach": 1256,
    "saved": 2,
    "shares": 0,
    "total_interactions": 35
@@ -140,7 +172,7 @@
    "comments_count": 1,
    "media_product_type": "REELS",
    "caption": "Those tiny holes in your biscuit aren't just design 🍪\nDough has water. In the oven it turns into steam. With no holes, t",
-   "views": 1543,
+   "views": 1544,
    "reach": 1312,
    "saved": 0,
    "shares": 0,
@@ -154,8 +186,8 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "Looked away for 5 seconds and the milk exploded? 🥛😭\nWhen milk heats up, its proteins and fat form a thin skin on top. St",
-   "views": 1059,
-   "reach": 918,
+   "views": 1060,
+   "reach": 920,
    "saved": 0,
    "shares": 0,
    "total_interactions": 22
@@ -168,8 +200,8 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "Ever noticed the big yellow X on the last coach of every train? 🚆\nIt's a safety check. When a train passes a station, th",
-   "views": 1594,
-   "reach": 1419,
+   "views": 1595,
+   "reach": 1420,
    "saved": 7,
    "shares": 0,
    "total_interactions": 74
@@ -224,8 +256,8 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "AI did 3 crazy things this week 🤯\n1️⃣ Gemini now calls the shop, waits on hold and books your appointment for you (free ",
-   "views": 1718,
-   "reach": 1424,
+   "views": 1719,
+   "reach": 1426,
    "saved": 11,
    "shares": 9,
    "total_interactions": 67
@@ -336,8 +368,8 @@
    "comments_count": 39,
    "media_product_type": "REELS",
    "caption": "13 Free Claude skills for Instagram 📲\nComment SKILL and I'll DM you the link + 2-minute setup 📩\n\n#claudeskills #claudeai",
-   "views": 2519,
-   "reach": 1969,
+   "views": 2520,
+   "reach": 1972,
    "saved": 75,
    "shares": 38,
    "total_interactions": 220
@@ -360,15 +392,15 @@
    "id": "18149511385575565",
    "permalink": "https://www.instagram.com/reel/DfjVCpqjcfW/",
    "timestamp": "2026-11-10T07:05:57+0000",
-   "like_count": 853,
-   "comments_count": 648,
+   "like_count": 855,
+   "comments_count": 651,
    "media_product_type": "REELS",
    "caption": "No extra cost, just your Claude.\nComment PROMPT and I'll DM you the prompt file\n\n#claudeai #aianimation #contentcreator ",
-   "views": 25612,
-   "reach": 18797,
-   "saved": 1064,
-   "shares": 462,
-   "total_interactions": 3052
+   "views": 25660,
+   "reach": 18826,
+   "saved": 1066,
+   "shares": 463,
+   "total_interactions": 3060
   },
   {
    "id": "17955691275316299",
