@@ -1,0 +1,64 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.5,
+ "style": "",
+ "takes": [
+  {
+   "name": "rig3d",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "claude",
+   "[smug, British accent] Hey Maddie... these three free GitHub repos turn your PC into a 3D motion studio. For zero rupees."
+  ],
+  [
+   "maddie",
+   "[shocked] WAIT. Who made these?"
+  ],
+  [
+   "claude",
+   "[proud, British accent] Two of them came from the company that co-made PUBG Mobile."
+  ],
+  [
+   "claude",
+   "[excited, British accent] The first one... drop in one drawing, and it becomes a full 3D model."
+  ],
+  [
+   "maddie",
+   "[unimpressed] Cool... but it's a statue. It can't move."
+  ],
+  [
+   "claude",
+   "[smug, British accent] The second one gives it a skeleton. In seconds."
+  ],
+  [
+   "maddie",
+   "[curious] Okay... and the moves?"
+  ],
+  [
+   "claude",
+   "[smug, British accent] The third one? Just type victory dance..."
+  ],
+  [
+   "maddie",
+   "[laughing] From typing?!"
+  ],
+  [
+   "claude",
+   "[proud, British accent] Over two hundred kinds of moves. And I can set them all up for you."
+  ],
+  [
+   "maddie",
+   "[leaning in, excited] Want the names? Comment SKILL... or send this reel to my DMs. I'll send you all three."
+  ],
+  [
+   "claude",
+   "[dry, teasing, British accent] And share it with your squad. They'll ask you anyway."
+  ]
+ ],
+ "_help": "THE voices for every @maddiee.makess reel from 2026-12-10: Gemini gemini-3.8-flash-tts multi-speaker, Maddie = Charon, Claude = Schedar, temperature 1.5 (more emotion). Per reel: copy to studio/voices/gemini/<scene>.json, replace 'lines' with the reel's lines (short emotion cue in [brackets] at the start of each line; Claude lines include 'British accent'), run the 'voices (Gemini)' workflow with that config. ONE request per reel (free tier is small). Leave 'style' empty: this model speaks it."
+}
