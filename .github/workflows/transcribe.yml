@@ -1,11 +1,14 @@
 name: transcribe voices (check)
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      branch: { description: 'Optional: one voices branch to transcribe (e.g. voices-gemini-<key>); empty = voices-out-0..5', default: '' }
 jobs:
   t:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          for i in 0 1 2 3 4 5; do git clone -q --depth 1 -b voices-out-$i https://github.com/${{ github.repository }}.git s$i || true; done
+          if [ -n "${{ github.event.inputs.branch }}" ]; then git clone -q --depth 1 -b "${{ github.event.inputs.branch }}" https://github.com/${{ github.repository }}.git s0; else for i in 0 1 2 3 4 5; do git clone -q --depth 1 -b voices-out-$i https://github.com/${{ github.repository }}.git s$i || true; done; fi
           pip install -q faster-whisper soundfile
           python - <<'P'
           import glob, subprocess, soundfile as sf
