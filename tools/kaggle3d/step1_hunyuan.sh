@@ -33,10 +33,12 @@ if [ ! -d blender ]; then
   say "get Blender"; wget -q https://download.blender.org/release/Blender4.2/blender-4.2.3-linux-x64.tar.xz && tar xf blender-4.2.3-linux-x64.tar.xz && mv blender-4.2.3-linux-x64 blender && rm -f blender-4.2.3-linux-x64.tar.xz
   apt-get -qq install -y libxi6 libxkbcommon0 libsm6 libxrender1 libxfixes3 libgl1 >/dev/null 2>&1
 fi
+for v in out/*.mp4; do [ -f "${v%.mp4}_sheet.png" ] || rm -f "$v"; done
 for f in out/*.glb out/*.fbx; do
   [ -f "$f" ] || continue; v="${f%.*}.mp4"; [ -f "$v" ] && continue
   case "$f" in *.fbx|*_rigged_anim.glb) S=animrender.py;; *) S=turntable.py;; esac
-  say "render $f"; ./blender/blender -b -P $K/$S -- "$f" "$v" 2>&1 | grep -E "DEVICES|Saved|Error|rror" | tail -3
+  say "render $f"; rm -f /tmp/r.mp4; ./blender/blender -b -P $K/$S -- "$f" /tmp/r.mp4 2>&1 | grep -E "DEVICES|Saved|Error|rror" | tail -3
+  [ -s /tmp/r.mp4 ] && mv /tmp/r.mp4 "$v"
   [ -f "$v" ] && ffmpeg -v error -y -i "$v" -vf "fps=1.5,scale=240:-1,tile=4x2" -frames:v 1 "${f%.*}_sheet.png"
 done
 
