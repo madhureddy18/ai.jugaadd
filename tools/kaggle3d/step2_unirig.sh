@@ -7,7 +7,9 @@ if [ ! -f $W/.unirig_ok ]; then
   [ -d UniRig ] || git clone -q --depth 1 https://github.com/VAST-AI-Research/UniRig.git
   # UniRig needs Python 3.11 (for bpy 4.2) -> its own env, so Kaggle's Python stays untouched
   pip install -q uv >/dev/null 2>&1
-  uv venv -q -p 3.11 $W/urenv && export VIRTUAL_ENV=$W/urenv PATH=$W/urenv/bin:$PATH
+  uv python install 3.11 2>&1 | tail -2; rm -rf $W/urenv
+  uv venv --python 3.11 $W/urenv 2>&1 | tail -2; export VIRTUAL_ENV=$W/urenv PATH=$W/urenv/bin:$PATH
+  python -V; [ "$(python -c 'import sys;print(sys.version_info[1])')" = 11 ] || { echo 'NO PY311 ENV'; exit 1; }
   uv pip install -q torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu124 2>&1 | tail -2
   cd UniRig; grep -v -E "^(flash_attn|bpy)" requirements.txt > /tmp/req.txt
   uv pip install -q -r /tmp/req.txt "bpy==4.2.0" "numpy==1.26.4" spconv-cu124 2>&1 | tail -3
