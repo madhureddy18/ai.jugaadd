@@ -27,6 +27,9 @@ fi
 # ---------- Repo 3: HY-Motion (text -> moves) via Tencent's online demo ----------
 if ! ls $W/out/motion_*.fbx >/dev/null 2>&1; then say "HY-Motion via online demo"; python $K/step3_motion.py 2>&1 | tail -6; fi
 
+# ---------- Repo 2: UniRig (auto skeleton) ----------
+say "UniRig"; bash $K/step2_unirig.sh 2>&1 | tail -40
+
 # ---------- Blender renders ----------
 cd $W
 if [ ! -d blender ]; then
@@ -36,13 +39,10 @@ fi
 for v in out/*.mp4; do [ -f "${v%.mp4}_sheet.png" ] || rm -f "$v"; done
 for f in out/*.glb out/*.fbx; do
   [ -f "$f" ] || continue; v="${f%.*}.mp4"; [ -f "$v" ] && continue
-  case "$f" in *.fbx|*_rigged_anim.glb) S=animrender.py;; *) S=turntable.py;; esac
+  case "$f" in *_skeleton.fbx|*_skin.fbx) continue;; *.fbx) S=animrender.py;; *_rigged.glb) S=rigtest.py;; *) S=turntable.py;; esac
   say "render $f"; rm -f /tmp/r.mp4; ./blender/blender -b -P $K/$S -- "$f" /tmp/r.mp4 2>&1 | grep -E "DEVICES|Saved|Error|rror" | tail -3
   [ -s /tmp/r.mp4 ] && mv /tmp/r.mp4 "$v"
   [ -f "$v" ] && ffmpeg -v error -y -i "$v" -vf "select=not(mod(n\,12)),scale=240:-1,tile=4x3" -frames:v 1 "${f%.*}_sheet.png"
 done
-
-# ---------- Repo 2: UniRig (auto skeleton) ----------
-if [ ! -f $W/.unirig_tried ]; then say "UniRig install"; bash $K/step2_unirig.sh 2>&1 | tail -30; touch $W/.unirig_tried; fi
 
 say "DONE"; ls -la out

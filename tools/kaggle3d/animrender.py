@@ -5,15 +5,15 @@ if src.endswith('.fbx'): bpy.ops.import_scene.fbx(filepath=src)
 else: bpy.ops.import_scene.gltf(filepath=src)
 sc = bpy.context.scene
 acts = [o.animation_data.action for o in sc.objects if o.animation_data and o.animation_data.action]
-end = int(max([ac.frame_range[1] for ac in acts] + [sc.frame_end])); sc.frame_start, sc.frame_end = 1, min(end, 150)
+end = int(max(int(x) for x in [ac.frame_range[1] for ac in acts] + [sc.frame_end])); sc.frame_start, sc.frame_end = 1, min(end, 150)
 mn = mathutils.Vector((1e9,)*3); mx = -mn
 for f in range(sc.frame_start, sc.frame_end + 1, 10):
     sc.frame_set(f); dg = bpy.context.evaluated_depsgraph_get()
     for o in sc.objects:
         if o.type != 'MESH': continue
         e = o.evaluated_get(dg); m = e.to_mesh()
-        for v in m.vertices[::50]:
-            w = o.matrix_world @ v.co; mn = mathutils.Vector(map(min, mn, w)); mx = mathutils.Vector(map(max, mx, w))
+        for i in range(0, len(m.vertices), 50):
+            w = o.matrix_world @ m.vertices[i].co; mn = mathutils.Vector(map(min, mn, w)); mx = mathutils.Vector(map(max, mx, w))
         e.to_mesh_clear()
 ctr = (mn+mx)/2; size = max(mx-mn)
 bpy.ops.mesh.primitive_plane_add(size=size*8, location=(ctr.x, ctr.y, mn.z))
