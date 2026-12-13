@@ -36,7 +36,7 @@ fi
 for f in out/*.glb out/*.fbx; do
   [ -f "$f" ] || continue; v="${f%.*}.mp4"; [ -f "$v" ] && continue
   case "$f" in *.fbx|*_rigged_anim.glb) S=animrender.py;; *) S=turntable.py;; esac
-  say "render $f"; ./blender/blender -b -P $K/$S -- "$f" "$v" 2>&1 | grep -E "Saved|Error|rror" | tail -2
+  say "render $f"; ./blender/blender -b -P $K/$S -- "$f" "$v" 2>&1 | grep -E "DEVICES|Saved|Error|rror" | tail -3
   [ -f "$v" ] && ffmpeg -v error -y -i "$v" -vf "fps=1.5,scale=240:-1,tile=4x2" -frames:v 1 "${f%.*}_sheet.png"
 done
 
