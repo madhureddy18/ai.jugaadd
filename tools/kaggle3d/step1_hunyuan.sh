@@ -45,5 +45,5 @@ for f in out/*.glb out/*.fbx; do
   [ -f "$v" ] && ffmpeg -v error -y -i "$v" -vf "select=not(mod(n\,12)),scale=240:-1,tile=4x3" -frames:v 1 "${f%.*}_sheet.png"
 done
 
-cd $W && rm -f results.zip && zip -qr results.zip out -x "out/*_skeleton/*" "out/*_skin/*" && ls -la results.zip
+cd $W && rm -f results.zip && python -c "import shutil; shutil.make_archive('results', 'zip', 'out')" && ls -la results.zip
 say "DONE"; ls -la out
