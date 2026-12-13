@@ -39,7 +39,7 @@ for f in out/*.glb out/*.fbx; do
   case "$f" in *.fbx|*_rigged_anim.glb) S=animrender.py;; *) S=turntable.py;; esac
   say "render $f"; rm -f /tmp/r.mp4; ./blender/blender -b -P $K/$S -- "$f" /tmp/r.mp4 2>&1 | grep -E "DEVICES|Saved|Error|rror" | tail -3
   [ -s /tmp/r.mp4 ] && mv /tmp/r.mp4 "$v"
-  [ -f "$v" ] && ffmpeg -v error -y -i "$v" -vf "fps=1.5,scale=240:-1,tile=4x2" -frames:v 1 "${f%.*}_sheet.png"
+  [ -f "$v" ] && ffmpeg -v error -y -i "$v" -vf "select=not(mod(n\,12)),scale=240:-1,tile=4x3" -frames:v 1 "${f%.*}_sheet.png"
 done
 
 # ---------- Repo 2: UniRig (auto skeleton) ----------
