@@ -6,14 +6,14 @@ python -V; python -c "import torch;print('torch', torch.__version__, torch.versi
 if [ ! -f $W/.unirig_ok ]; then
   [ -d UniRig ] || git clone -q --depth 1 https://github.com/VAST-AI-Research/UniRig.git
   # UniRig needs Python 3.11 (for bpy 4.2) -> its own env, so Kaggle's Python stays untouched
-  pip install -q uv >/dev/null 2>&1
+  pip install -q uv >/dev/null 2>&1; unset UV_SYSTEM_PYTHON UV_PYTHON
   uv python install 3.11 2>&1 | tail -2; rm -rf $W/urenv
   uv venv --python 3.11 $W/urenv 2>&1 | tail -2; export VIRTUAL_ENV=$W/urenv PATH=$W/urenv/bin:$PATH
   python -V; [ "$(python -c 'import sys;print(sys.version_info[1])')" = 11 ] || { echo 'NO PY311 ENV'; exit 1; }
-  uv pip install -q torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu124 2>&1 | tail -2
+  uv pip install --python $W/urenv/bin/python -q torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu124 2>&1 | tail -2
   cd UniRig; grep -v -E "^(flash_attn|bpy)" requirements.txt > /tmp/req.txt
-  uv pip install -q -r /tmp/req.txt "bpy==4.2.0" "numpy==1.26.4" spconv-cu124 2>&1 | tail -3
-  uv pip install -q torch_scatter torch_cluster -f https://data.pyg.org/whl/torch-2.5.1+cu124.html 2>&1 | tail -2
+  uv pip install --python $W/urenv/bin/python -q -r /tmp/req.txt "bpy==4.2.0" "numpy==1.26.4" spconv-cu124 2>&1 | tail -3
+  uv pip install --python $W/urenv/bin/python -q torch_scatter torch_cluster -f https://data.pyg.org/whl/torch-2.5.1+cu124.html 2>&1 | tail -2
   cp -r $K/shim/flash_attn ./flash_attn
   sed -i 's/enable_flash=True/enable_flash=False/g' src/model/pointcept/models/PTv3Object.py
   sed -i 's/_attn_implementation: flash_attention_2/_attn_implementation: sdpa/' configs/model/*.yaml
