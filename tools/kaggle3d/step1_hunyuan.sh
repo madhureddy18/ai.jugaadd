@@ -1,16 +1,46 @@
 #!/bin/bash
-# Repo 1 — Hunyuan3D-2: one picture -> textured 3D model. Kaggle GPU T4/P100 (16 GB).
-set -x
-cd /kaggle/working
-nvidia-smi --query-gpu=name,memory.total --format=csv
-[ -d Hunyuan3D-2 ] || git clone -q --depth 1 https://github.com/Tencent-Hunyuan/Hunyuan3D-2.git
-cd Hunyuan3D-2
-cp assets/demo.png /kaggle/working/kaggle3d/inputs/demo.png 2>/dev/null
-pip install -q -r requirements.txt 2>&1 | tail -3
-pip install -q -e . 2>&1 | tail -2
-pip install -q "transformers==4.51.3" "diffusers==0.33.1" 2>&1 | tail -1   # newer transformers renamed the DINOv2 weights -> load error
+# MASTER (cell 1 runs this). Each stage is skipped once done, so re-running continues where it stopped.
+# Full log: /kaggle/working/log.txt   Results: /kaggle/working/out  (+ *_sheet.png previews)
+W=/kaggle/working; K=$W/kaggle3d; LOG=$W/log.txt; mkdir -p $W/out
+exec > >(tee -a $LOG) 2>&1
+say(){ echo "=== $(date +%H:%M:%S) $*"; }
 export CUDA_HOME=${CUDA_HOME:-/usr/local/cuda}
-# texture extensions (CUDA builds; take a few minutes)
-(cd hy3dgen/texgen/custom_rasterizer && python setup.py install >/tmp/rast.log 2>&1; tail -2 /tmp/rast.log)
-(cd hy3dgen/texgen/differentiable_renderer && python setup.py install >/tmp/dr.log 2>&1; tail -2 /tmp/dr.log)
-python /kaggle/working/kaggle3d/step1_run.py
+nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
+
+# ---------- Repo 1: Hunyuan3D-2 (picture -> textured 3D) ----------
+cd $W
+if [ ! -f $W/.h3d_ok ]; then
+  say "install Hunyuan3D-2"
+  [ -d Hunyuan3D-2 ] || git clone -q --depth 1 https://github.com/Tencent-Hunyuan/Hunyuan3D-2.git
+  cd Hunyuan3D-2; cp assets/demo.png $K/inputs/demo.png 2>/dev/null
+  pip install -q -r requirements.txt >/dev/null 2>&1; pip install -q -e . >/dev/null 2>&1
+  pip install -q "transformers==4.51.3" "diffusers==0.33.1" "huggingface_hub<1.0" >/dev/null 2>&1
+  (cd hy3dgen/texgen/custom_rasterizer && python setup.py install >/tmp/rast.log 2>&1; tail -1 /tmp/rast.log)
+  (cd hy3dgen/texgen/differentiable_renderer && python setup.py install >/tmp/dr.log 2>&1; tail -1 /tmp/dr.log)
+  python -c "import diffusers, transformers, huggingface_hub as h; print('versions', diffusers.__version__, transformers.__version__, h.__version__)"
+  touch $W/.h3d_ok
+fi
+if ! ls $W/out/*_shape.glb >/dev/null 2>&1; then
+  say "run Hunyuan3D-2"; cd $W/Hunyuan3D-2 && python $K/step1_run.py 2>&1 | grep -vi warn | tail -25
+fi
+
+# ---------- Repo 3: HY-Motion (text -> moves) via Tencent's online demo ----------
+if ! ls $W/out/motion_*.fbx >/dev/null 2>&1; then say "HY-Motion via online demo"; python $K/step3_motion.py 2>&1 | tail -6; fi
+
+# ---------- Blender renders ----------
+cd $W
+if [ ! -d blender ]; then
+  say "get Blender"; wget -q https://download.blender.org/release/Blender4.2/blender-4.2.3-linux-x64.tar.xz && tar xf blender-4.2.3-linux-x64.tar.xz && mv blender-4.2.3-linux-x64 blender && rm -f blender-4.2.3-linux-x64.tar.xz
+  apt-get -qq install -y libxi6 libxkbcommon0 libsm6 libxrender1 libxfixes3 libgl1 >/dev/null 2>&1
+fi
+for f in out/*.glb out/*.fbx; do
+  [ -f "$f" ] || continue; v="${f%.*}.mp4"; [ -f "$v" ] && continue
+  case "$f" in *.fbx|*_rigged_anim.glb) S=animrender.py;; *) S=turntable.py;; esac
+  say "render $f"; ./blender/blender -b -P $K/$S -- "$f" "$v" 2>&1 | grep -E "Saved|Error|rror" | tail -2
+  [ -f "$v" ] && ffmpeg -v error -y -i "$v" -vf "fps=1.5,scale=240:-1,tile=4x2" -frames:v 1 "${f%.*}_sheet.png"
+done
+
+# ---------- Repo 2: UniRig (auto skeleton) ----------
+if [ ! -f $W/.unirig_tried ]; then say "UniRig install"; bash $K/step2_unirig.sh 2>&1 | tail -30; touch $W/.unirig_tried; fi
+
+say "DONE"; ls -la out
