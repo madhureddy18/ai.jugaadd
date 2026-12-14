@@ -1,0 +1,52 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.5,
+ "style": "",
+ "takes": [
+  {
+   "name": "grow",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "[confused, a bit lost] Hey Claude... I posted my first YouTube video. Now I just wait?"
+  ],
+  [
+   "claude",
+   "[calm, dry, British accent] Never just wait. The first hour has a job list."
+  ],
+  [
+   "claude",
+   "[British accent] One. Pin a comment with a question. Give people a reason to reply."
+  ],
+  [
+   "claude",
+   "[British accent] Two. Reply to every comment in that first hour."
+  ],
+  [
+   "claude",
+   "[British accent, building up] Three. Test your title and thumbnail. YouTube lets you try up to three... and shows everyone the one people watched longest."
+  ],
+  [
+   "maddie",
+   "[shocked, amazed] Wait... YouTube picks the winner for me?"
+  ],
+  [
+   "claude",
+   "[smug, British accent] Yes. Then open your retention graph. Where people leave... is what you fix next time."
+  ],
+  [
+   "maddie",
+   "[excited, leaning in] Want the full after-posting checklist? Comment GROW."
+  ],
+  [
+   "claude",
+   "[dry, teasing, British accent] And send it to your friend who posts and prays."
+  ]
+ ],
+ "_help": "THE voices for every @maddiee.makess reel from 2026-12-10: Gemini gemini-3.8-flash-tts multi-speaker, Maddie = Charon, Claude = Schedar, temperature 1.5 (more emotion). Per reel: copy to studio/voices/gemini/<scene>.json, replace 'lines' with the reel's lines (short emotion cue in [brackets] at the start of each line; Claude lines include 'British accent'), run the 'voices (Gemini)' workflow with that config. ONE request per reel (free tier is small). Leave 'style' empty: this model speaks it."
+}
