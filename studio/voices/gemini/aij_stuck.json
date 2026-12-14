@@ -1,0 +1,52 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.5,
+ "style": "",
+ "takes": [
+  {
+   "name": "stuck",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "[frustrated, fed up] Hey Claude... every reel I post is stuck at two hundred views. Is my account dead?"
+  ],
+  [
+   "claude",
+   "[calm, reassuring, British accent] Not dead. First, check one real setting."
+  ],
+  [
+   "claude",
+   "[British accent] Settings... Account Status. If it says some of your posts can't be recommended, that's your answer. Fix or remove those first."
+  ],
+  [
+   "claude",
+   "[British accent] All green? Then the problem isn't your account. It's the reel."
+  ],
+  [
+   "claude",
+   "[British accent, building up] Instagram's boss said it himself. Watch time, likes and sends decide your reach. And sends matter most for reaching new people."
+  ],
+  [
+   "maddie",
+   "[shocked, amazed] Wait... so people have to send my reel to their friends?"
+  ],
+  [
+   "claude",
+   "[smug, British accent] Exactly. And test before you post. Trial reels show it to strangers first. We tried it. The winner got our most comments in weeks."
+  ],
+  [
+   "maddie",
+   "[excited, leaning in] Want the full stuck-at-two-hundred checklist? Comment STUCK."
+  ],
+  [
+   "claude",
+   "[dry, teasing, British accent] And send this to your friend who's stuck too."
+  ]
+ ],
+ "_help": "THE voices for every @maddiee.makess reel from 2026-12-10: Gemini gemini-3.8-flash-tts multi-speaker, Maddie = Charon, Claude = Schedar, temperature 1.5 (more emotion). Per reel: copy to studio/voices/gemini/<scene>.json, replace 'lines' with the reel's lines (short emotion cue in [brackets] at the start of each line; Claude lines include 'British accent'), run the 'voices (Gemini)' workflow with that config. ONE request per reel (free tier is small). Leave 'style' empty: this model speaks it."
+}
