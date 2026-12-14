@@ -765,6 +765,33 @@
    "comment_replies_off": [],
    "only_keywords": false,
    "shared_reel": true
+  },
+  {
+   "id": "lsend",
+   "active": true,
+   "reel": "",
+   "reels": [],
+   "caption_has": "#androidtoiphone",
+   "reel_first": true,
+   "keywords": [
+    "send",
+    "localsend"
+   ],
+   "comment_replies": [],
+   "opening": "Hey {{name}} 📲 Want the free app that sends photos Android ⇄ iPhone with no cable? Tap below 👇",
+   "opening_button": "Send it 📲",
+   "follow_gate": true,
+   "follow_text": "Almost there {{name}}! 😄 The link is for followers. Follow @maddiee.makess and tap below 👇",
+   "follow_button": "I followed ✅",
+   "final_text": "Here you go {{name}} 📲 LocalSend (free, open source): install it on both devices → same Wi-Fi → Send → pick photos → tap the other device. Works offline, full quality, no account 👇",
+   "link_label": "Get LocalSend 📲",
+   "link": "https://localsend.org/",
+   "direct": false,
+   "direct_text": "Hey {{name}} 📲 here's LocalSend, free Android ⇄ iPhone sharing: https://localsend.org/",
+   "any_comment": true,
+   "comment_replies_off": [],
+   "only_keywords": false,
+   "shared_reel": true
   }
  ],
  "default": null,
