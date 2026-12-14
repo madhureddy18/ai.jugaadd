@@ -1,0 +1,56 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.5,
+ "style": "",
+ "takes": [
+  {
+   "name": "lsend",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "[frustrated, sighing] Hey Claude... two hundred photos. My Android to my friend's iPhone. No cable. Help."
+  ],
+  [
+   "claude",
+   "[dry, confident, British accent] Easy. LocalSend. Thirty-five million downloads... and it's free."
+  ],
+  [
+   "maddie",
+   "[surprised] Thirty-five million?! How have I never heard of it?"
+  ],
+  [
+   "claude",
+   "[helpful, British accent] Step one: install LocalSend on both phones. Laptops too."
+  ],
+  [
+   "claude",
+   "[calm, British accent] Step two: same Wi-Fi. It doesn't even need the internet."
+  ],
+  [
+   "maddie",
+   "[curious, quick] Okay... both open."
+  ],
+  [
+   "claude",
+   "[clear, British accent] Step three: tap Send, pick the photos, tap your friend's phone."
+  ],
+  [
+   "maddie",
+   "[amazed, laughing] Whoa! Two hundred photos... full quality. Done!"
+  ],
+  [
+   "claude",
+   "[warm, proud, British accent] Open source. No ads. No account."
+  ],
+  [
+   "maddie",
+   "[friendly, excited] Link's in the first comment. Send this to that friend with an iPhone."
+  ]
+ ],
+ "_help": "THE voices for every @maddiee.makess reel from 2026-12-10: Gemini gemini-3.8-flash-tts multi-speaker, Maddie = Charon, Claude = Schedar, temperature 1.5 (more emotion). Per reel: copy to studio/voices/gemini/<scene>.json, replace 'lines' with the reel's lines (short emotion cue in [brackets] at the start of each line; Claude lines include 'British accent'), run the 'voices (Gemini)' workflow with that config. ONE request per reel (free tier is small). Leave 'style' empty: this model speaks it."
+}
