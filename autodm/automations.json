@@ -899,6 +899,32 @@
    "comment_replies_off": [],
    "only_keywords": false,
    "shared_reel": true
+  },
+  {
+   "id": "system",
+   "active": true,
+   "reel": "",
+   "reels": [],
+   "caption_has": "#editingsystem",
+   "reel_first": true,
+   "keywords": [
+    "system"
+   ],
+   "comment_replies": [],
+   "opening": "Hey {{name}} 🎬 Want my full AI editing system (all the prompts + workflow)? Tap below 👇",
+   "opening_button": "Send it 🎬",
+   "follow_gate": true,
+   "follow_text": "Almost there {{name}}! 😄 The system is for followers. Follow @maddiee.makess and tap below 👇",
+   "follow_button": "I followed ✅",
+   "final_text": "Here you go {{name}} 🎬 My full editing system: master prompt, hook prompt, caption styles, fix-it prompts + workflow 👇",
+   "link_label": "Open the system 🎬",
+   "link": "https://madhureddy18.github.io/ai.jugaadd/p/system/",
+   "direct": false,
+   "direct_text": "Hey {{name}} 🎬 here's my full editing system: https://madhureddy18.github.io/ai.jugaadd/p/system/",
+   "any_comment": true,
+   "comment_replies_off": [],
+   "only_keywords": false,
+   "shared_reel": true
   }
  ],
  "default": null,
