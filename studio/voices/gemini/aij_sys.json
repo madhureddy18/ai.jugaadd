@@ -1,0 +1,43 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.5,
+ "style": "",
+ "takes": [
+  {
+   "name": "sys",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "[hyped, leaning in] Creators... thank me later. I made ChatGPT and Claude edit the same video."
+  ],
+  [
+   "maddie",
+   "[disappointed, funny] First try, with a normal prompt... they just added subtitles. Boring."
+  ],
+  [
+   "maddie",
+   "[excited, building up] Then I gave them my editing system. Scenes, motion graphics, sound effects, transitions... all in one message."
+  ],
+  [
+   "maddie",
+   "[amazed] Same AI. Just look at the difference."
+  ],
+  [
+   "maddie",
+   "[curious, competitive] Now, ChatGPT versus Claude. Same system. Who won?"
+  ],
+  [
+   "maddie",
+   "[warm, fast] Want my full editing system? Comment SYSTEM... or send this reel to my DMs."
+  ],
+  [
+   "maddie",
+   "[friendly] And follow for part two."
+  ]
+ ]
+}
