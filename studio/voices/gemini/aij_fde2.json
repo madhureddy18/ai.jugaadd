@@ -1,0 +1,60 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.5,
+ "style": "",
+ "takes": [
+  {
+   "name": "fde2",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "[hyped, leaning in, fast] Anthropic just released eleven free courses... for a job that pays two to three hundred thousand dollars a year."
+  ],
+  [
+   "maddie",
+   "[surprised] But most people don't even know this job's name."
+  ],
+  [
+   "maddie",
+   "[clear, punchy] It's called Forward Deployed Engineer. F. D. E."
+  ],
+  [
+   "maddie",
+   "[explaining, simple] Simple meaning: a company buys Claude... but doesn't know how to use it. You go to their office and make it work."
+  ],
+  [
+   "maddie",
+   "[explaining, energetic] For example, a bank wants Claude to answer customers' loan questions. You connect Claude to their systems, test it, and launch it."
+  ],
+  [
+   "maddie",
+   "[serious] And people with this skill? Very hard to find."
+  ],
+  [
+   "maddie",
+   "[impressed] That's why Anthropic is putting one hundred million dollars into it... to train ten thousand engineers by the end of twenty twenty-seven."
+  ],
+  [
+   "maddie",
+   "[building up] Those eleven courses start simple: what Claude is good at, and where it makes mistakes... then Claude Code, MCP, and AI agents."
+  ],
+  [
+   "maddie",
+   "[confident, pointing] And the real point? They get you ready for the Claude Certified Developer exam, which tests exactly these. Building with Claude, tools, and agents."
+  ],
+  [
+   "maddie",
+   "[excited, leaning in] Want all eleven course links and the exam details? Comment F. D. E.... or send this reel to my DMs."
+  ],
+  [
+   "maddie",
+   "[friendly] And follow for more free AI courses like this."
+  ]
+ ],
+ "_help": "THE voices for every @maddiee.makess reel from 2026-12-10: Gemini gemini-3.8-flash-tts multi-speaker, Maddie = Charon, Claude = Schedar, temperature 1.5 (more emotion). Per reel: copy to studio/voices/gemini/<scene>.json, replace 'lines' with the reel's lines (short emotion cue in [brackets] at the start of each line; Claude lines include 'British accent'), run the 'voices (Gemini)' workflow with that config. ONE request per reel (free tier is small). Leave 'style' empty: this model speaks it."
+}
