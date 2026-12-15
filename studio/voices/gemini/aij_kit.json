@@ -1,0 +1,39 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.3,
+ "style": "Natural, relaxed creator talking to camera. Normal pace, natural pauses.",
+ "takes": [
+  {
+   "name": "kit",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "[excited, news] ChatGPT's new 6.3 Astra just dropped... and people are saying it edits better than Claude."
+  ],
+  [
+   "maddie",
+   "[explaining, natural] So I gave both of them this exact video, with the same prompt and the same style kit. 3D glass cards, glowing text, and big words flying past my face."
+  ],
+  [
+   "maddie",
+   "[firm, playful] One try each. No fixing allowed."
+  ],
+  [
+   "maddie",
+   "[thoughtful, honest] And honestly? A good edit isn't about how many effects you use. It's about knowing which ones to use... and when."
+  ],
+  [
+   "maddie",
+   "[warm] Comment SYSTEM, and I'll send you the exact prompt and style kit for both ChatGPT and Claude, with setup steps."
+  ],
+  [
+   "maddie",
+   "[friendly] Follow... tomorrow I'm testing the next one."
+  ]
+ ]
+}
