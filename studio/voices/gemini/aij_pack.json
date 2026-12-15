@@ -5,7 +5,7 @@
  "style": "Natural, confident creator talking to camera. Normal pace, natural pauses, no rushing.",
  "takes": [
   {
-   "name": "pack",
+   "name": "pack2",
    "maddie": "Charon",
    "claude": "Schedar"
   }
@@ -17,11 +17,15 @@
   ],
   [
    "maddie",
-   "[excited] I made ChatGPT's new six point three and Claude fight over one raw video."
+   "[excited] I made ChatGPT's new six point three Astra and Claude fight over one raw video."
   ],
   [
    "maddie",
-   "[firm, counting] Rules: same clip, same brief, same style pack. One shot each. Zero fixes."
+   "[firm, counting] Rules: same clip, same brief, same style pack."
+  ],
+  [
+   "maddie",
+   "[firm] One shot each. Zero fixes."
   ],
   [
    "maddie",
@@ -33,11 +37,15 @@
   ],
   [
    "maddie",
-   "[secretive, slower] And here's what nobody tells you: the AI isn't the secret. The brief is."
+   "[secretive, slower] And here's what nobody tells you... the AI isn't the secret. The brief is."
   ],
   [
    "maddie",
-   "[warm, excited] So I packed my whole brief into one universal edit pack. It works with ChatGPT, Claude and Gemini. Comment PACK, and it's yours."
+   "[warm, excited] So I packed my whole brief into one universal edit pack, for ChatGPT and Claude."
+  ],
+  [
+   "maddie",
+   "[warm] Comment PACK, and it's yours."
   ],
   [
    "maddie",
