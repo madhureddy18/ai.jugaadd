@@ -1,0 +1,52 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.5,
+ "style": "",
+ "takes": [
+  {
+   "name": "fde",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "[hyped, leaning in, fast] Anthropic just released a free course path... for a job that pays two to three hundred thousand dollars a year."
+  ],
+  [
+   "maddie",
+   "[surprised] Most people don't even know this job exists. Forward Deployed Engineer. F. D. E."
+  ],
+  [
+   "maddie",
+   "[explaining, energetic] You walk into a company... and make Claude work in their real business. Banks. Hospitals. Shops."
+  ],
+  [
+   "maddie",
+   "[serious, impressed] Very few people have this skill. That's why Anthropic is putting one hundred million dollars into it... to train ten thousand engineers by the end of twenty twenty-seven."
+  ],
+  [
+   "maddie",
+   "[excited] The F. D. E. path has eleven courses. Free."
+  ],
+  [
+   "maddie",
+   "[building up] From the basics... all the way to building your own AI agents."
+  ],
+  [
+   "maddie",
+   "[confident, pointing] And the real point? This path gets you ready for the Claude Certified Developer exam."
+  ],
+  [
+   "maddie",
+   "[excited, leaning in] Want all the free course links and the exam details? Comment F. D. E.... or send this reel to my DMs."
+  ],
+  [
+   "maddie",
+   "[friendly] And follow for more free AI courses like this."
+  ]
+ ],
+ "_help": "THE voices for every @maddiee.makess reel from 2026-12-10: Gemini gemini-3.8-flash-tts multi-speaker, Maddie = Charon, Claude = Schedar, temperature 1.5 (more emotion). Per reel: copy to studio/voices/gemini/<scene>.json, replace 'lines' with the reel's lines (short emotion cue in [brackets] at the start of each line; Claude lines include 'British accent'), run the 'voices (Gemini)' workflow with that config. ONE request per reel (free tier is small). Leave 'style' empty: this model speaks it."
+}
