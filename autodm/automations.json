@@ -951,6 +951,33 @@
    "comment_replies_off": [],
    "only_keywords": false,
    "shared_reel": true
+  },
+  {
+   "id": "plugins",
+   "active": true,
+   "reel": "",
+   "reels": [],
+   "caption_has": "#claudeplugins",
+   "reel_first": true,
+   "keywords": [
+    "plugin",
+    "plugins"
+   ],
+   "comment_replies": [],
+   "opening": "Hey {{name}} 🔌 Want all 5 Claude Code plugins with the exact install commands? Tap below 👇",
+   "opening_button": "Send them 🔌",
+   "follow_gate": true,
+   "follow_text": "Almost there {{name}}! 😄 The list is for followers. Follow @maddiee.makess and tap below 👇",
+   "follow_button": "I followed ✅",
+   "final_text": "Here you go {{name}} 🔌 All 5 plugins, what each does, and the copy-paste install commands 👇",
+   "link_label": "Open the plugins 🔌",
+   "link": "https://madhureddy18.github.io/ai.jugaadd/p/plugins/",
+   "direct": false,
+   "direct_text": "Hey {{name}} 🔌 here are the 5 free Claude Code plugins: https://madhureddy18.github.io/ai.jugaadd/p/plugins/",
+   "any_comment": true,
+   "comment_replies_off": [],
+   "only_keywords": false,
+   "shared_reel": true
   }
  ],
  "default": null,

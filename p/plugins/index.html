@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5 free Claude Code plugins (checked) — install commands | maddiee.makess</title>
+<meta name="description" content="Claude Mem, Headroom, Claude Code Setup, CLAUDE.md Management and Task Observer: what each does, exact install commands, and honest notes.">
+<link rel="stylesheet" href="../pack/_style.css"></head><body><main>
+<div class="crumb">@maddiee.makess / PLUGIN</div>
+<h1>5 free <em>Claude Code</em> plugins</h1>
+<p class="lead">Every one checked before I put it in the reel. Two are official from Anthropic; three are popular open-source projects. Copy the command, paste it inside Claude Code.</p>
+<div class="note"><b>Before you start:</b> run these inside <b>Claude Code</b> (terminal or desktop app). After installing a plugin, restart Claude Code or run <code>/reload-plugins</code>.</div>
+
+<h2>1 · Claude Mem <span class="stat" style="font-size:12px">open source</span></h2>
+<div class="card"><p>Claude forgets everything when a session ends. Claude Mem watches what happens in a session, compresses it into short notes, saves them on your computer, and brings the relevant ones back next time.</p>
+<pre id="c1">/plugin marketplace add thedotmack/claude-mem
+/plugin install claude-mem</pre><button class="copy" onclick="navigator.clipboard.writeText(document.getElementById('c1').innerText);this.textContent='Copied ✓'">Copy</button>
+<p style="color:var(--mute);font-size:14px">Needs Node.js 20+. Memory is stored locally in <code>~/.claude-mem</code>. Repo: <a href="https://github.com/thedotmack/claude-mem">github.com/thedotmack/claude-mem</a></p></div>
+
+<h2>2 · Headroom <span class="stat" style="font-size:12px">open source</span></h2>
+<div class="card"><p>Sits between Claude and the model and compresses what Claude reads (tool outputs, logs, files) before it's sent, so the same work uses fewer tokens. Biggest savings on logs and JSON; smaller on normal coding.</p>
+<pre id="c2">pip install "headroom-ai[all]"
+headroom wrap claude</pre><button class="copy" onclick="navigator.clipboard.writeText(document.getElementById('c2').innerText);this.textContent='Copied ✓'">Copy</button>
+<p style="color:var(--mute);font-size:14px">Undo any time with <code>headroom unwrap claude</code>. It runs a local proxy on your machine. Repo: <a href="https://github.com/chopratejas/headroom">github.com/chopratejas/headroom</a></p></div>
+
+<h2>3 · Claude Code Setup <span class="stat" style="font-size:12px;color:#36e27a">official · Anthropic</span></h2>
+<div class="card"><p>Reads your project and recommends the best automations for it: skills, hooks, MCP servers, subagents. Read-only; it suggests, you decide.</p>
+<pre id="c3">/plugin install claude-code-setup@claude-plugins-official</pre><button class="copy" onclick="navigator.clipboard.writeText(document.getElementById('c3').innerText);this.textContent='Copied ✓'">Copy</button>
+<p style="color:var(--mute);font-size:14px">Then just ask: <i>"recommend automations for this project"</i>. Anthropic's official marketplace is already added in Claude Code.</p></div>
+
+<h2>4 · CLAUDE.md Management <span class="stat" style="font-size:12px;color:#36e27a">official · Anthropic</span></h2>
+<div class="card"><p>CLAUDE.md is the file Claude reads first in every session. This plugin helps you write it, clean it and keep it up to date as your project changes.</p>
+<pre id="c4">/plugin install claude-md-management@claude-plugins-official</pre><button class="copy" onclick="navigator.clipboard.writeText(document.getElementById('c4').innerText);this.textContent='Copied ✓'">Copy</button></div>
+
+<h2>5 · Task Observer <span class="stat" style="font-size:12px">open source</span></h2>
+<div class="card"><p>A "meta-skill" that runs alongside your work, notices when you correct Claude or repeat the same thing, and suggests new or better skills. You approve every change.</p>
+<pre id="c5">/plugin marketplace add rebelytics/one-skill-to-rule-them-all
+/plugin install task-observer@one-skill-to-rule-them-all</pre><button class="copy" onclick="navigator.clipboard.writeText(document.getElementById('c5').innerText);this.textContent='Copied ✓'">Copy</button>
+<p style="color:var(--mute);font-size:14px">Tip from its author: add a line to your CLAUDE.md telling Claude to load the task observer at the start of each session. It saves its notes (from your sessions) to a local folder. Using the Claude app instead? Upload the .skill file from its releases in Settings → Customize.</p></div>
+
+<h2>Why not OmniRoute?</h2>
+<div class="card"><p>It was in the viral version of this list. It routes Claude Code through 100+ other providers for "free" usage. I left it out: your code and chats pass through a gateway and many third-party providers, security researchers have raised concerns, and free-tier routing can break those providers' terms. If you try it, read the code and the fine print first.</p></div>
+
+<div class="note"><b>Honest notes.</b> Open-source plugins are maintained by their authors, not Anthropic. Check the repo before installing, and don't install anything you don't understand on a work machine. Plugins need Claude Code (paid Claude plan or API).</div>
+<p>More free AI tools every week → <a href="https://instagram.com/maddiee.makess">follow @maddiee.makess</a></p>
+<p class="foot">Not affiliated with Anthropic or the plugin authors.</p>
+</main></body></html>
