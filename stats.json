@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-15T09:30+05:30",
+ "updated": "2026-12-15T14:25+05:30",
  "account": {
   "username": "maddiee.makess",
-  "followers_count": 491,
+  "followers_count": 528,
   "follows_count": 2,
   "media_count": 29,
   "id": "28220049247674020"
@@ -42,23 +42,37 @@
   ],
   [
    "2026-12-15",
-   491
+   528
   ]
  ],
  "reels": [
   {
+   "id": "18119224061140038",
+   "permalink": "https://www.instagram.com/reel/Dg9Y66ZNMdp/",
+   "timestamp": "2026-12-15T06:31:26+0000",
+   "like_count": 72,
+   "comments_count": 98,
+   "media_product_type": "REELS",
+   "caption": "Anthropic just released 11 free courses for a job that pays $200K–$300K a year 👀\nThe job: Forward Deployed Engineer (FDE",
+   "views": 4034,
+   "reach": 2276,
+   "saved": 164,
+   "shares": 49,
+   "total_interactions": 388
+  },
+  {
    "id": "17930225979200350",
    "permalink": "https://www.instagram.com/reel/Dg5C-Iczh6v/",
    "timestamp": "2026-12-13T14:02:30+0000",
-   "like_count": 31,
-   "comments_count": 34,
+   "like_count": 32,
+   "comments_count": 36,
    "media_product_type": "REELS",
    "caption": "4 tools give you FREE AI videos every day 🎬\n4 AI video tools hand out free credits every single day:\n① 50 credits a day ",
-   "views": 1781,
+   "views": 1784,
    "reach": 1462,
    "saved": 56,
    "shares": 18,
-   "total_interactions": 141
+   "total_interactions": 144
   },
   {
    "id": "18103123835096421",
@@ -68,8 +82,8 @@
    "comments_count": 1,
    "media_product_type": "REELS",
    "caption": "Can someone get a SIM in YOUR name without you knowing? 😳\nOver 4 crore requests to check SIMs in people's names have alr",
-   "views": 1321,
-   "reach": 1117,
+   "views": 1322,
+   "reach": 1119,
    "saved": 10,
    "shares": 4,
    "total_interactions": 39
@@ -82,8 +96,8 @@
    "comments_count": 5,
    "media_product_type": "REELS",
    "caption": "Can Claude make these 3D videos? Easy? Free? No editing skills? 👀\nLemo-Opuscar is a free, open-source repo with 99 film ",
-   "views": 1449,
-   "reach": 1168,
+   "views": 1453,
+   "reach": 1173,
    "saved": 33,
    "shares": 13,
    "total_interactions": 96
@@ -96,8 +110,8 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "How are people making these crazy 3D videos with AI? 🤯\nSomeone collected 703 of them on GitHub, with the exact prompt fo",
-   "views": 1212,
-   "reach": 1001,
+   "views": 1213,
+   "reach": 1003,
    "saved": 15,
    "shares": 5,
    "total_interactions": 39
@@ -138,7 +152,7 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "My dad's phone got stolen. Police said \"we'll see\" 📵\nOver 50 lakh lost/stolen phones are already blocked in India, and o",
-   "views": 1414,
+   "views": 1415,
    "reach": 1140,
    "saved": 9,
    "shares": 2,
@@ -404,8 +418,8 @@
    "comments_count": 653,
    "media_product_type": "REELS",
    "caption": "No extra cost, just your Claude.\nComment PROMPT and I'll DM you the prompt file\n\n#claudeai #aianimation #contentcreator ",
-   "views": 25744,
-   "reach": 18902,
+   "views": 25752,
+   "reach": 18917,
    "saved": 1067,
    "shares": 463,
    "total_interactions": 3067
