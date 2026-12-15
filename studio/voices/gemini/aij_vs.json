@@ -1,0 +1,43 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.5,
+ "style": "",
+ "takes": [
+  {
+   "name": "vs",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "[hyped, leaning in] Creators and editors... thank me later."
+  ],
+  [
+   "maddie",
+   "[explaining, excited] I gave the same raw video, and the same prompt, to ChatGPT's new six point three Astra... and to Claude."
+  ],
+  [
+   "maddie",
+   "[punchy] One prompt. One try. No editing app."
+  ],
+  [
+   "maddie",
+   "[curious] So... who edited it better? ChatGPT, or Claude?"
+  ],
+  [
+   "maddie",
+   "[honest, impressed] Honestly? Both did things that would take me hours."
+  ],
+  [
+   "maddie",
+   "[warm, fast] Tell me who won in the comments... and comment PROMPT, I'll send you the exact prompt I used."
+  ],
+  [
+   "maddie",
+   "[friendly] And follow for more AI tools like this."
+  ]
+ ]
+}
