@@ -818,6 +818,35 @@
    "comment_replies_off": [],
    "only_keywords": false,
    "shared_reel": true
+  },
+  {
+   "id": "digidl",
+   "active": true,
+   "reel": "",
+   "reels": [],
+   "caption_has": "#licenceonphone",
+   "reel_first": true,
+   "keywords": [
+    "digi",
+    "digilocker",
+    "licence",
+    "license"
+   ],
+   "comment_replies": [],
+   "opening": "Hey {{name}} 🪪 Want the steps to get your driving licence + RC on your phone (free, DigiLocker)? Tap below 👇",
+   "opening_button": "Send it 🪪",
+   "follow_gate": true,
+   "follow_text": "Almost there {{name}}! 😄 The steps are for followers. Follow @maddiee.makess and tap below 👇",
+   "follow_button": "I followed ✅",
+   "final_text": "Here you go {{name}} 🪪 DigiLocker (free, Govt of India): sign in with mobile → search Driving Licence → your DL number → Get Document. Then Registration of Vehicles for your RC. Show the ISSUED copy, not a photo. Steps inside 👇",
+   "link_label": "Open the steps 🪪",
+   "link": "https://madhureddy18.github.io/ai.jugaadd/p/digidl/",
+   "direct": false,
+   "direct_text": "Hey {{name}} 🪪 here's how to get your licence + RC on your phone: https://madhureddy18.github.io/ai.jugaadd/p/digidl/",
+   "any_comment": true,
+   "comment_replies_off": [],
+   "only_keywords": false,
+   "shared_reel": true
   }
  ],
  "default": null,
