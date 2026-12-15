@@ -1,0 +1,56 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.5,
+ "style": "",
+ "takes": [
+  {
+   "name": "digidl",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "[panicked, out of breath, fast] Hey Claude... traffic police stopped me. My licence is at home!"
+  ],
+  [
+   "claude",
+   "[calm, dry, quick, British accent] It's in your pocket. Seventy-two crore users are already on DigiLocker."
+  ],
+  [
+   "maddie",
+   "[surprised, fast] Seventy-two crore?! Wait... my licence is on my phone?"
+  ],
+  [
+   "claude",
+   "[helpful, brisk, British accent] Step one: open DigiLocker. Sign in with your mobile number."
+  ],
+  [
+   "claude",
+   "[clear, brisk, British accent] Step two: search Driving Licence. Enter your licence number. Get it."
+  ],
+  [
+   "claude",
+   "[steady, brisk, British accent] Step three: search Registration. Add your bike's RC too."
+  ],
+  [
+   "maddie",
+   "[doubtful, quick] And the police accept that?"
+  ],
+  [
+   "claude",
+   "[firm, reassuring, British accent] The transport ministry says: treat them like the originals. Just show the issued copy, not a photo."
+  ],
+  [
+   "maddie",
+   "[friendly, excited] Comment DIGI... I'll send you the steps."
+  ],
+  [
+   "claude",
+   "[warm, teasing, British accent] And send this to your friend who rides every day."
+  ]
+ ],
+ "_help": "THE voices for every @maddiee.makess reel from 2026-12-10: Gemini gemini-3.8-flash-tts multi-speaker, Maddie = Charon, Claude = Schedar, temperature 1.5 (more emotion). Per reel: copy to studio/voices/gemini/<scene>.json, replace 'lines' with the reel's lines (short emotion cue in [brackets] at the start of each line; Claude lines include 'British accent'), run the 'voices (Gemini)' workflow with that config. ONE request per reel (free tier is small). Leave 'style' empty: this model speaks it."
+}
