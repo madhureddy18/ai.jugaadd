@@ -1,0 +1,47 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.3,
+ "style": "Natural, confident creator talking to camera. Normal pace, natural pauses, no rushing.",
+ "takes": [
+  {
+   "name": "pack",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "[intrigued, low, leaning in] Editors... you might want to sit down for this."
+  ],
+  [
+   "maddie",
+   "[excited] I made ChatGPT's new six point three and Claude fight over one raw video."
+  ],
+  [
+   "maddie",
+   "[firm, counting] Rules: same clip, same brief, same style pack. One shot each. Zero fixes."
+  ],
+  [
+   "maddie",
+   "[explaining, pointing] Left is ChatGPT. Right is Claude. Bottom is what I actually recorded."
+  ],
+  [
+   "maddie",
+   "[amazed] The 3D, the glass, the flying words... I didn't touch a single keyframe."
+  ],
+  [
+   "maddie",
+   "[secretive, slower] And here's what nobody tells you: the AI isn't the secret. The brief is."
+  ],
+  [
+   "maddie",
+   "[warm, excited] So I packed my whole brief into one universal edit pack. It works with ChatGPT, Claude and Gemini. Comment PACK, and it's yours."
+  ],
+  [
+   "maddie",
+   "[playful] Now be honest... left, or right?"
+  ]
+ ]
+}
