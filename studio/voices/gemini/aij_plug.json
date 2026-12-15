@@ -1,0 +1,47 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.3,
+ "style": "Natural, confident creator talking to camera. Normal pace.",
+ "takes": [
+  {
+   "name": "plug",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "[confident, leaning in] If you use Claude Code without these five free plugins... you're doing double the work."
+  ],
+  [
+   "maddie",
+   "[explaining] Number one: Claude Mem. Claude forgets everything when you close it. This gives it memory across every session."
+  ],
+  [
+   "maddie",
+   "[explaining] Number two: Headroom. It squeezes what Claude reads before it's sent... so the same work uses fewer tokens."
+  ],
+  [
+   "maddie",
+   "[impressed] Number three: Claude Code Setup. This one's official, from Anthropic. It scans your project and tells you exactly which skills, hooks and tools to add."
+  ],
+  [
+   "maddie",
+   "[explaining] Number four: CLAUDE dot md Management. Also official. It keeps the file Claude reads first clean and up to date."
+  ],
+  [
+   "maddie",
+   "[intrigued] And number five: Task Observer. It watches how you work... and suggests better skills over time."
+  ],
+  [
+   "maddie",
+   "[warm, fast] Want all five with the exact install commands? Comment PLUGIN... or send this reel to my DMs."
+  ],
+  [
+   "maddie",
+   "[friendly] And follow for more free AI tools."
+  ]
+ ]
+}
