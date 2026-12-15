@@ -925,6 +925,32 @@
    "comment_replies_off": [],
    "only_keywords": false,
    "shared_reel": true
+  },
+  {
+   "id": "pack",
+   "active": true,
+   "reel": "",
+   "reels": [],
+   "caption_has": "#editpack",
+   "reel_first": true,
+   "keywords": [
+    "pack"
+   ],
+   "comment_replies": [],
+   "opening": "Hey {{name}} 🎬 Want the Universal AI Edit Pack (the exact brief, 5 style packs, prompts + setup for ChatGPT & Claude)? Tap below 👇",
+   "opening_button": "Send it 🎬",
+   "follow_gate": true,
+   "follow_text": "Almost there {{name}}! 😄 The pack is for followers. Follow @maddiee.makess and tap below 👇",
+   "follow_button": "I followed ✅",
+   "final_text": "Here you go {{name}} 🎬 Both edits, how ChatGPT 6.3 Astra and Claude made them, and the free Universal AI Edit Pack 👇",
+   "link_label": "Open the PACK 🎬",
+   "link": "https://madhureddy18.github.io/ai.jugaadd/p/pack/",
+   "direct": false,
+   "direct_text": "Hey {{name}} 🎬 here's the Universal AI Edit Pack: https://madhureddy18.github.io/ai.jugaadd/p/pack/",
+   "any_comment": true,
+   "comment_replies_off": [],
+   "only_keywords": false,
+   "shared_reel": true
   }
  ],
  "default": null,

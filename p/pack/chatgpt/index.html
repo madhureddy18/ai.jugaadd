@@ -1,0 +1,206 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How ChatGPT 6.3 Astra edited my reel — setup prompt + pipeline | maddiee.makess</title>
+<meta name="description" content="ChatGPT 6.3 Astra's side of the edit test: its own staged setup prompt, tools, steps, what broke, and time.">
+<link rel="stylesheet" href="../_style.css"></head><body><main>
+<div class="crumb"><a href="../">PACK</a> / ChatGPT 6.3 Astra</div>
+<h1>How <em>ChatGPT 6.3 Astra</em> edited my reel</h1>
+<p class="lead">Same raw take, same brief, same style pack as Claude. The setup prompt below was written by GPT-6.3 Astra itself, about its own edit.</p>
+<span class="stat">Worked for 7m 15s · 1 prompt · Medium effort</span>
+<div class="card toc"><b>On this page</b><a href="#paste">Paste this into ChatGPT</a><a href="#need">What you need</a><a href="#steps">The steps</a><a href="#broke">What broke</a></div>
+<h2 id="paste">Paste this into ChatGPT</h2>
+<p>Use the <b>Work</b> tab with <b>GPT-6.3 Astra</b>. Attach your raw video, a matte if you have one, the brief, and the style pack. It stops after every stage until you say APPROVED.</p>
+<pre id="p1">You are my professional motion-graphics editor, 3D artist,
+sound designer and video production engineer.
+
+Your job is to EDIT my actual video and deliver a finished
+downloadable MP4 using executable code, Blender, Python,
+FFmpeg and any available rendering tools.
+
+Do not simply give me editing instructions.
+
+WORKFLOW RULES
+
+Complete the following stages individually.
+STOP after every stage and wait for my approval.
+Do not proceed until I say APPROVED.
+Remember all approved decisions throughout the project.
+
+STAGE 1 — INPUT ANALYSIS
+
+- Download and inspect every supplied file.
+- Read the complete editing brief and style guide.
+- Examine all reference images.
+- Check video resolution, duration, FPS and audio.
+- Check available rendering tools and dependencies.
+- Identify missing assets or conflicting instructions.
+
+Present your findings and wait for approval.
+
+STAGE 2 — TRANSCRIPTION AND SCENE MAP
+
+- Extract the original audio.
+- Transcribe it with word-level timestamps.
+- Verify the transcription against my script.
+- Divide the video into meaningful scenes.
+- Specify the exact trigger word, timing, graphic,
+  animation, transition and sound effect for every scene.
+- Make visuals demonstrate what I am saying.
+
+Present the complete timestamped scene map and wait.
+
+STAGE 3 — VISUAL DIRECTION
+
+Build a consistent visual identity.
+
+Default style unless my references specify otherwise:
+
+Yellow: #FFD34A
+Violet: #7A4DFF
+White: #FFFFFF
+Background: #0A0814
+
+Fonts:
+Anton — giant hero typography
+Lora Italic — elegant accent words
+Poppins SemiBold — captions and UI
+
+Include:
+- Cinematic colour grading
+- Frosted glass cards
+- Real 3D glass objects
+- Soft glows and realistic reflections
+- Kinetic typography
+- Selective black-and-white moments
+- Foreground and background separation
+
+Generate actual preview frames from my footage.
+Show me the previews and wait for approval.
+
+STAGE 4 — 3D ASSET CREATION
+
+Use Blender where available.
+
+Create original 3D objects relevant to my script.
+Use bevelled geometry, glass materials, studio lighting,
+reflections, rotation and transparent backgrounds.
+
+Render the required animation frames.
+Show me representative renders and wait for approval.
+
+STAGE 5 — MOTION GRAPHICS
+
+Build the complete visual edit using code.
+
+- Use the foreground matte to place graphics behind me.
+- Keep my face unobstructed.
+- Synchronize every graphic with its spoken trigger word.
+- Use smooth easing, overshoot and motion blur.
+- Add subtle camera push-ins and punch-ins.
+- Use light sweeps and motivated transitions.
+- Highlight the current spoken caption word in yellow.
+- Keep captions to 2–3 words.
+- Introduce meaningful movement every 1–2 seconds.
+- Avoid unnecessary effects and visual clutter.
+
+Render a low-resolution preview of the entire edit.
+Wait for approval.
+
+STAGE 6 — SOUND DESIGN
+
+Preserve my original voice.
+
+Add:
+- Whooshes for flying typography
+- Glass clicks for cards
+- Bass impacts for major reveals
+- Risers before important moments
+- Appropriate object sound effects
+- Original or properly licensed background music
+- Automatic music ducking under speech
+
+Target approximately -16 LUFS integrated loudness
+and a maximum true peak of -1.5 dBTP.
+
+Present the audio preview and wait for approval.
+
+STAGE 7 — QUALITY CONTROL
+
+Review every scene and check for:
+- Incorrect word timings
+- Text collisions
+- Graphics covering my face
+- Clipped 3D objects
+- Caption mistakes
+- Audio synchronization issues
+- Missing or corrupted frames
+- Incorrect duration
+- Instagram interface safe areas
+
+Fix technical issues and show the final preview.
+Wait for approval.
+
+STAGE 8 — FINAL EXPORT
+
+Export the finished video.
+
+Resolution: 1080x1920
+Aspect ratio: 9:16
+Frame rate: 30 FPS, unless otherwise specified
+Codec: H.264
+Pixel format: yuv420p
+Audio: AAC, 48 kHz
+Duration: Identical to the original
+Quality: CRF 16–18
+Enable faststart.
+
+Verify the exported file using FFprobe and decode-test it.
+
+Deliver a downloadable final MP4.
+
+IMPORTANT:
+
+Use actual executable rendering tools.
+Never claim that an asset has been rendered unless it
+has actually been generated.
+If a tool is unavailable, explain the limitation and
+offer a practical alternative.
+
+Start with STAGE 1 ONLY.
+</pre>
+<button class="copy" onclick="navigator.clipboard.writeText(document.getElementById('p1').innerText);this.textContent='Copied ✓'">Copy setup prompt</button>
+<p>The test edit itself was one try with no approvals. Astra added the stages afterwards for anyone who wants more control.</p>
+<h2 id="need">What you need</h2>
+<div class="card"><ul>
+<li><b>The AI:</b> ChatGPT Plus or higher, Work tab, GPT-6.3 Astra (it ran everything in its own code environment).</li>
+<li><b>Tools it used:</b> Python 3.12, Blender 4.3 (3D, Cycles renderer), FFmpeg 7.1, OpenCV, NumPy, SciPy (music + sound effects), Pillow (type, icons, cards), ONNX Runtime with a Wav2Vec2 model (speech timings), ImageMagick (preview sheets).</li>
+<li><b>Fonts:</b> Anton, Lora Italic, Poppins SemiBold.</li></ul>
+<pre>winget install Python.Python.3.12
+winget install BlenderFoundation.Blender
+winget install Gyan.FFmpeg
+python -m venv reel-env
+.\reel-env\Scripts\Activate.ps1
+python -m pip install numpy scipy pillow opencv-python-headless onnxruntime</pre>
+<p>You only need these if you want to run it on your own computer. Inside ChatGPT it installs what it needs.</p></div>
+<h2 id="steps">The steps (what Astra actually did)</h2>
+<div class="card"><ol>
+<li><b>Read the pack:</b> raw video, matte, brief, style guide and 5 reference frames.</li>
+<li><b>Timed every word:</b> transcribed the voice and checked it against the script (e.g. "Editors" 0.48s, "fight" 7.05s, the three "same" cards at 10.75 / 11.64 / 12.46s, "PACK" 38.63s).</li>
+<li><b>Real 3D in Blender:</b> violet and gold spheres, bevelled cubes, extruded "6.3 ASTRA" type and an opening glass box. 82 transparent PNG frames rendered with Cycles.</li>
+<li><b>Depth with the matte:</b> type and objects composited between the background and me, then cards and captions on top.</li>
+<li><b>Animated every frame:</b> back-out pops, kinetic type, frosted glass panels, camera zooms, particle dissolves, light sweeps, word-by-word captions, grade and film grain. 1,354 frames.</li>
+<li><b>Sound:</b> original music and effects made in code (bass hits, glass tones, whooshes, risers), music ducked automatically under the voice, -16 LUFS.</li>
+<li><b>Render:</b> 6 sections in parallel, joined, H.264 CRF 16.</li></ol></div>
+<h2 id="broke">What broke (in Astra's words)</h2>
+<table><tr><th>Problem</th><th>Fix</th></tr>
+<tr><td>OpenCV was missing</td><td>Installed the required Python packages</td></tr>
+<tr><td>Blender denoising failed</td><td>Disabled the unsupported denoiser and raised render samples</td></tr>
+<tr><td>The 3D box lid was cropped</td><td>Moved the camera and reframed</td></tr>
+<tr><td>Speech recognition misheard brand names</td><td>Corrected the transcript against the script</td></tr>
+<tr><td>Generated audio ran longer than the video</td><td>Added boundary checks</td></tr>
+<tr><td>A typography function crashed</td><td>Renamed conflicting parameters</td></tr>
+<tr><td>Document text overlapped</td><td>Moved it after checking preview frames</td></tr>
+<tr><td>Style guide said SYSTEM, script said PACK</td><td>Followed the scene map: PACK</td></tr></table>
+<div class="note"><b>Astra's biggest lesson:</b> don't ask AI for "a viral edit". Tell it what appears, when, how it moves, where it sits and what it sounds like. That's the scene map, and it's in the pack.</div>
+<p><a class="btn" href="../files/UniversalAIEditPack.zip">Download the Universal AI Edit Pack</a><a class="btn ghost" href="../claude/">Read Claude's guide →</a></p>
+<p class="foot">By @maddiee.makess · not affiliated with OpenAI or Anthropic.</p>
+</main></body></html>

@@ -1,0 +1,19 @@
+:root{--bg:#0b0814;--card:#151020;--ink:#f4f2fa;--mute:#a7a2bb;--y:#ffd34a;--v:#7a4dff;--g:#36e27a;--o:#ff7a45;--line:rgba(255,211,74,.25)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:720px;margin:0 auto;padding:0 16px 70px}a{color:var(--y)}
+.crumb{color:var(--mute);font-size:13px;padding-top:22px}.crumb a{color:var(--mute)}
+h1{font-size:clamp(30px,8vw,44px);line-height:1.08;margin:10px 0 10px}h1 em{color:var(--y);font-style:normal}
+h2{margin:34px 0 10px;font-size:22px}.lead{color:var(--mute);margin:0 0 18px}
+.stat{font:14px ui-monospace,Menlo,monospace;color:var(--g);background:#0f0c18;border:1px solid rgba(255,255,255,.08);border-radius:10px;padding:8px 12px;display:inline-block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin:14px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:560px){.grid{grid-template-columns:1fr}}
+video{width:100%;border-radius:14px;background:#000;display:block}
+.tag{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:14px}.dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+.btn{display:inline-block;background:var(--y);color:#120d00;font-weight:800;text-decoration:none;border-radius:12px;padding:12px 18px;margin:6px 6px 6px 0}
+.btn.ghost{background:transparent;color:var(--y);border:1.5px solid var(--y)}
+pre{white-space:pre-wrap;background:#0f0c18;border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:14px;font:13.5px/1.55 ui-monospace,Menlo,monospace;color:#e9e6f5}
+.copy{background:var(--v);color:#fff;border:0;border-radius:10px;padding:9px 14px;font-weight:800;cursor:pointer}
+table{width:100%;border-collapse:collapse;font-size:14.5px}td,th{border-bottom:1px solid rgba(255,255,255,.08);padding:9px 6px;text-align:left;vertical-align:top}th{color:var(--mute)}
+.note{background:rgba(122,77,255,.12);border:1px solid rgba(122,77,255,.5);border-radius:14px;padding:14px}
+.toc a{display:block;color:var(--mute);text-decoration:none;padding:2px 0}.toc a:hover{color:var(--y)}
+.foot{color:var(--mute);font-size:13px;margin-top:30px}
