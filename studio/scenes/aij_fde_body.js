@@ -17,7 +17,7 @@ window.SCENE = {
     const sph = (r, m, x, y, z, parent = S) => { const o = new THREE.Mesh(new THREE.SphereGeometry(r, 18, 12), m); o.position.set(x, y, z); o.castShadow = true; parent.add(o); return o; };
     const V = (x, y, z) => new THREE.Vector3(x, y, z);
 
-    const rng = K.rng(258);
+    const rng = K.rng(478);
     const C = {}; window.SCENE.lines.forEach(l => C[l.id] = B(l.id) - 0.1);
     const RY = 0.82; const dummy = new THREE.Object3D();
     // ================= HOME SET =================
@@ -160,7 +160,7 @@ window.SCENE = {
       solo2: [P([-0.5, 1.48, 2.6], [-0.2, 2.0, -0.95], 34), P([-0.45, 1.48, 2.35], [-0.2, 2.0, -0.95], 34)],
 
     };
-    const PLAN = [[0, 'solo'], [C.title, 'solo2'], [C.what, 'solo'], [C.money, 'solo2'], [C.courses, 'solo'], [C.path, 'solo2'], [C.exam, 'solo'], [C.cta, 'solo2'], [C.send, 'solo']];
+    const PLAN = [[0, 'solo'], [C.name, 'solo2'], [C.what, 'solo'], [C.bank, 'solo2'], [C.hard, 'solo'], [C.money, 'solo2'], [C.path, 'solo'], [C.exam, 'solo2'], [C.cta, 'solo'], [C.send, 'solo2']];
     const plan = PLAN.map((p, i) => [p[0], i + 1 < PLAN.length ? PLAN[i + 1][0] : D + 5, sh[p[1]], p[1]]).filter(p => p[1] > p[0]);
     const smooth = k => k * k * (3 - 2 * k);
     const lift = (p, dy) => ({ pos: [p.pos[0], p.pos[1] + dy, p.pos[2]], look: [p.look[0], p.look[1] + dy, p.look[2]], fov: p.fov });
@@ -201,91 +201,102 @@ window.SCENE = {
         const pl = 1 + 0.05 * Math.sin(t * 7); scaleAt(540, 520, pl, () => { rr(170, 480, 740, 84, 42, '#ffd34a'); ft(btn, 540, 524, 36, '#1a1206', 800, 'center'); }); }); };
     const drawBeats = t => {
 
-      const W = '#ffffff', RED = '#ff3b4f', GRN = '#36e27a', Y = '#ffd34a', MUTE = '#9a9aae', PANEL = 'rgba(16,16,24,0.94)';
+      const W = '#ffffff', RED = '#ff3b4f', GRN = '#36e27a', Y = '#ffd34a', MUTE = '#9a9aae', ORG = '#ff7a45', PANEL = 'rgba(16,16,24,0.94)';
       const lt = (id, f) => B(id) + (E(id) - B(id)) * f;
       const win = (a, b, fade = 0.18) => (t < a || t >= b) ? 0 : fin(t, a, 0.22) * (1 - pr(t, b - fade, b));
       const glowT = (s, x, y, size, col, w = 900, blur = 30) => { h.save(); h.shadowColor = col; h.shadowBlur = blur; ft(s, x, y, size, col, w, 'center'); h.restore(); };
       const panel = (x, y, w, hh, r = 30, stroke = 'rgba(255,59,79,0.55)') => { h.save(); h.shadowColor = 'rgba(0,0,0,0.6)'; h.shadowBlur = 40; rr(x, y, w, hh, r, PANEL); h.restore(); h.save(); h.lineWidth = 3; h.strokeStyle = stroke; h.beginPath(); h.roundRect(x, y, w, hh, r); h.stroke(); h.restore(); };
       const blurBar = (x, y, w, hh = 22) => { h.save(); h.filter = 'blur(6px)'; rr(x, y, w, hh, 10, 'rgba(220,220,235,0.55)'); h.restore(); };
-      const stamp = (s, x, y, size, col, t0, rot = -0.12) => { if (t < t0) return; const k = pr(t, t0, t0 + 0.22), sc = 2.2 - 1.2 * eo(k); h.save(); h.translate(x, y); h.rotate(rot); h.scale(sc, sc); h.globalAlpha *= Math.min(1, k * 2); h.lineWidth = 8; h.strokeStyle = col; const tw = (h.font = F(size, 900, FR), h.measureText(s).width); h.beginPath(); h.roundRect(-tw / 2 - 30, -size * 0.75, tw + 60, size * 1.5, 18); h.stroke(); ft(s, 0, 4, size, col, 900, 'center'); h.restore(); };
+      const stamp = (s, x, y, size, col, t0, rot = -0.12) => { if (t < t0) return; const k = pr(t, t0, t0 + 0.22), sc = 2.2 - 1.2 * eo(k); h.save(); h.translate(x, y); h.rotate(rot); h.scale(sc, sc); h.globalAlpha *= Math.min(1, k * 2); h.lineWidth = 8; h.strokeStyle = col; h.font = F(size, 900, FR); const tw = h.measureText(s).width; h.beginPath(); h.roundRect(-tw / 2 - 30, -size * 0.75, tw + 60, size * 1.5, 18); h.stroke(); ft(s, 0, 4, size, col, 900, 'center'); h.restore(); };
+      const person = (x, y, s, col) => { h.fillStyle = col; h.beginPath(); h.arc(x, y - s * 1.1, s * 0.55, 0, 7); h.fill(); rr(x - s * 0.6, y - s * 0.45, s * 1.2, s * 1.2, s * 0.4, col); };
+      const grid = i => [215 + (i % 3) * 325, 600 + Math.floor(i / 3) * 135];
+      const courseCard = (i, t0, freeAt) => { const [x, y] = grid(i); if (t < t0) return; scaleAt(x, y, pop(t, t0, 0.3), () => { panel(x - 150, y - 52, 300, 104, 20, 'rgba(255,255,255,0.18)'); h.fillStyle = RED; h.beginPath(); h.arc(x - 112, y, 22, 0, 7); h.fill(); ft(String(i + 1), x - 112, y + 2, 26, W, 900, 'center');
+        blurBar(x - 78, y - 22, 150); blurBar(x - 78, y + 8, 100, 16); ft('🔒', x + 118, y - 18, 30, W, 700, 'center'); if (t > freeAt) chip('FREE', x + 108, y + 28, 20, GRN, '#06210f', 1, pop(t, freeAt, 0.25), 900); }); };
 
-      // 1 — HOOK: falling cash + $200,000 to $300,000 counter
-      { const a = win(C.hook, C.title); if (a > 0) { h.save(); h.globalAlpha = a;
-        for (let i = 0; i < 24; i++) { const sx = (i * 197) % 1080, sp = 260 + (i * 53) % 220, y = -120 + ((t - C.hook) * sp + i * 137) % 1500, rot = Math.sin(t * 2 + i) * 0.6 + i;
-          h.save(); h.translate(sx, y); h.rotate(rot); h.globalAlpha *= 0.85; rr(-55, -26, 110, 52, 6, '#2f9e5a'); rr(-47, -18, 94, 36, 4, '#56c47f'); ft('$', 0, 2, 30, '#1d6b3b', 900, 'center'); h.restore(); }
-        const k1 = ez(pr(t, C.hook + 0.15, lt('hook', 0.75))), v1 = Math.round(200000 * k1 / 1000) * 1000;
-        scaleAt(540, 640, pop(t, C.hook + 0.1, 0.35), () => glowT('$' + v1.toLocaleString('en-US'), 540, 640, 150, GRN, 900, 40));
-        if (t > lt('hook', 0.55)) { ft('to', 540, 760, 50, W, 800, 'center'); scaleAt(540, 880, pop(t, lt('hook', 0.6), 0.35), () => glowT('$' + (Math.round(300000 * ez(pr(t, lt('hook', 0.6), lt('hook', 0.9))) / 1000) * 1000).toLocaleString('en-US'), 540, 880, 150, GRN, 900, 40)); }
-        if (t > lt('hook', 0.8)) ft('per year', 540, 990, 44, MUTE, 800, 'center');
-        if (t > lt('hook', 0.1)) chip('🎓 free course path', 540, 1090, 40, RED, W, 1, pop(t, lt('hook', 0.1), 0.35), 900);
+      // 1 — HOOK: 11 FREE courses fan in, then the $200K–$300K counter with cash rain
+      { const a = win(C.hook, C.name), sw = lt('hook', 0.42); if (a > 0) { h.save(); h.globalAlpha = a;
+        if (t < sw + 0.25) { const fa = 1 - pr(t, sw, sw + 0.25); h.save(); h.globalAlpha *= fa;
+          scaleAt(540, 470, pop(t, C.hook + 0.05, 0.35), () => { glowT('11 courses', 400, 470, 76, W, 900, 20); chip('FREE', 770, 470, 58, GRN, '#06210f', 1, 1, 900); });
+          for (let i = 0; i < 11; i++) courseCard(i, C.hook + 0.1 + i * 0.06, C.hook + 0.5 + i * 0.03); h.restore(); }
+        if (t >= sw) { const fb = fin(t, sw, 0.25); h.save(); h.globalAlpha *= fb;
+          for (let i = 0; i < 24; i++) { const sx = (i * 197) % 1080, sp = 260 + (i * 53) % 220, y = -120 + ((t - sw) * sp + i * 137) % 1500, rot = Math.sin(t * 2 + i) * 0.6 + i;
+            h.save(); h.translate(sx, y); h.rotate(rot); h.globalAlpha *= 0.85; rr(-55, -26, 110, 52, 6, '#2f9e5a'); rr(-47, -18, 94, 36, 4, '#56c47f'); ft('$', 0, 2, 30, '#1d6b3b', 900, 'center'); h.restore(); }
+          const k1 = ez(pr(t, sw, lt('hook', 0.7))); scaleAt(540, 640, pop(t, sw, 0.35), () => glowT('$' + (Math.round(200000 * k1 / 1000) * 1000).toLocaleString('en-US'), 540, 640, 150, GRN, 900, 40));
+          if (t > lt('hook', 0.68)) { ft('to', 540, 760, 50, W, 800, 'center'); const k2 = ez(pr(t, lt('hook', 0.7), lt('hook', 0.92))); scaleAt(540, 880, pop(t, lt('hook', 0.7), 0.35), () => glowT('$' + (Math.round(300000 * k2 / 1000) * 1000).toLocaleString('en-US'), 540, 880, 150, GRN, 900, 40)); }
+          if (t > lt('hook', 0.9)) ft('per year', 540, 990, 44, MUTE, 800, 'center');
+          chip('🎓 11 free courses', 540, 1090, 40, RED, W, 1, pop(t, sw + 0.1, 0.35), 900); h.restore(); }
         h.restore(); } }
 
-      // 2 — JOB TITLE card, words slam in
-      { const a = win(C.title, C.what); if (a > 0) { h.save(); h.globalAlpha = a; scaleAt(540, 800, pop(t, C.title, 0.4), () => { panel(170, 520, 740, 620, 34);
+      // 2+3 — JOB TITLE card: ??? then FORWARD / DEPLOYED / ENGINEER slam in, = FDE
+      { const a = win(C.name, C.what); if (a > 0) { h.save(); h.globalAlpha = a; scaleAt(540, 800, pop(t, C.name, 0.4), () => { panel(170, 520, 740, 620, 34);
         ft('J O B   T I T L E', 540, 600, 34, MUTE, 800, 'center');
-        if (t < lt('title', 0.45)) { ft('?  ?  ?', 540, 820, 110, RED, 900, 'center'); }
-        ['FORWARD', 'DEPLOYED', 'ENGINEER'].forEach((w, i) => { const t0 = lt('title', 0.45 + i * 0.09); if (t < t0) return; const k = pr(t, t0, t0 + 0.18), sc = 2 - eo(k);
+        if (t < lt('title', 0.25)) ft('?  ?  ?', 540, 830, 120, RED, 900, 'center');
+        ['FORWARD', 'DEPLOYED', 'ENGINEER'].forEach((w, i) => { const t0 = lt('title', 0.25 + i * 0.13); if (t < t0) return; const k = pr(t, t0, t0 + 0.18), sc = 2 - eo(k);
           scaleAt(540, 720 + i * 120, sc, () => { h.save(); h.globalAlpha *= Math.min(1, k * 2.5); h.font = F(104, 900, FR); const tw = h.measureText(w).width, x0 = 540 - tw / 2; ft(w[0], x0, 720 + i * 120, 104, RED, 900, 'left'); ft(w.slice(1), x0 + h.measureText(w[0]).width, 720 + i * 120, 104, W, 900, 'left'); h.restore(); }); });
-        if (t > lt('title', 0.82)) chip('= FDE', 540, 1080, 56, RED, W, 1, pop(t, lt('title', 0.82), 0.35), 900); }); h.restore(); } }
+        if (t > lt('title', 0.78)) chip('= FDE', 540, 1080, 56, RED, W, 1, pop(t, lt('title', 0.78), 0.35), 900); }); h.restore(); } }
 
-      // 3 — WHAT: you → company, laptop with a spinning spark, Bank / Hospital / Shop dashboards
-      { const a = win(C.what, C.money); if (a > 0) { h.save(); h.globalAlpha = a;
-        chip('🚶 you  →  🏢 a company', 540, 500, 40, PANEL, W, 1, pop(t, C.what, 0.35), 800);
-        const lx = 540, ly = 860; scaleAt(lx, ly, pop(t, lt('what', 0.15), 0.4), () => { rr(lx - 170, ly - 110, 340, 210, 18, '#22222c'); rr(lx - 155, ly - 96, 310, 182, 10, '#0c0c12'); rr(lx - 200, ly + 100, 400, 22, 10, '#2c2c36');
-          h.save(); h.translate(lx, ly - 5); h.rotate(t * 1.2); h.strokeStyle = '#ff7a45'; h.lineWidth = 14; h.lineCap = 'round'; for (let i = 0; i < 6; i++) { h.rotate(Math.PI / 3); h.beginPath(); h.moveTo(0, 12); h.lineTo(0, 62); h.stroke(); } h.restore(); });
-        [['🏦', 'Bank', 210, 640, 0.55], ['🏥', 'Hospital', 870, 640, 0.68], ['🛒', 'Shop', 540, 1130, 0.8]].forEach(([ic, s, x, y, f]) => { const t0 = lt('what', f); if (t < t0) return; const k = pr(t, t0, t0 + 0.5);
-          h.save(); h.setLineDash([12, 12]); h.lineDashOffset = -t * 60; h.strokeStyle = 'rgba(255,122,69,0.8)'; h.lineWidth = 4; h.beginPath(); h.moveTo(lx, ly); h.lineTo(lx + (x - lx) * ez(k), ly + (y - ly) * ez(k)); h.stroke(); h.restore();
-          scaleAt(x, y, pop(t, t0 + 0.1, 0.35), () => { panel(x - 150, y - 85, 300, 170, 24, 'rgba(255,122,69,0.6)'); ft(ic + ' ' + s, x - 125, y - 45, 36, W, 800, 'left');
-            for (let b = 0; b < 5; b++) { const bh = (20 + ((b * 37 + s.length * 11) % 50)) * ez(pr(t, t0 + 0.2 + b * 0.06, t0 + 0.6 + b * 0.06)); rr(x - 120 + b * 50, y + 65 - bh, 34, bh, 6, b === 4 ? GRN : '#ff7a45'); } }); });
-        h.restore(); } }
+      // 4 — WHAT: company bought Claude, team confused (?), then YOU walk in → it works
+      { const a = win(C.what, C.bank); if (a > 0) { h.save(); h.globalAlpha = a;
+        scaleAt(540, 760, pop(t, C.what, 0.4), () => { panel(150, 470, 780, 620, 34, 'rgba(255,122,69,0.55)'); ft('🏢 A COMPANY', 540, 545, 40, W, 900, 'center');
+          rr(390, 600, 300, 190, 16, '#22222c'); rr(404, 614, 272, 162, 10, '#0c0c12'); h.save(); h.translate(540, 695); h.rotate(t * 1.2); h.strokeStyle = ORG; h.lineWidth = 12; h.lineCap = 'round'; for (let i = 0; i < 6; i++) { h.rotate(Math.PI / 3); h.beginPath(); h.moveTo(0, 10); h.lineTo(0, 52); h.stroke(); } h.restore();
+          chip('Claude ✅ bought', 540, 830, 30, '#2a2a36', W, 1, 1, 800);
+          const fixed = t > lt('what', 0.62);
+          [300, 420, 660, 780].forEach((x, i) => { person(x, 980, 30, fixed ? '#7fd0a0' : '#8a8aa0'); ft(fixed ? '🙂' : '?', x, 920 - 40 * Math.abs(Math.sin(t * 3 + i)) * (fixed ? 0 : 0.4), fixed ? 34 : 48, fixed ? GRN : RED, 900, 'center'); });
+          if (fixed) { const k = eo(pr(t, lt('what', 0.62), lt('what', 0.62) + 0.6)), x = 1000 - 460 * k; person(x, 980, 40, '#2f3e5c'); ft('YOU', x, 1050, 30, Y, 900, 'center');
+            if (t > lt('what', 0.82)) chip('✅ it works', 540, 1060, 40, GRN, '#06210f', 1, pop(t, lt('what', 0.82), 0.3), 900); } }); h.restore(); } }
 
-      // 4 — MONEY: very few have the skill → $100M stamp → 10,000 engineers crowd → by 2027
-      { const a = win(C.money, C.courses); if (a > 0) { h.save(); h.globalAlpha = a;
-        if (t < lt('money', 0.33)) chip('🧠 very few people have this skill', 540, 520, 40, PANEL, Y, 1, pop(t, C.money, 0.35), 800);
-        const s0 = lt('money', 0.33); if (t >= s0) { const k = pr(t, s0, s0 + 0.25), sc = 2.4 - 1.4 * eo(k), sh = t < s0 + 0.5 ? Math.sin(t * 90) * 8 * (1 - pr(t, s0 + 0.25, s0 + 0.5)) : 0;
+      // 5 — BANK example: chat answers a loan question, then connect → test → launch → LIVE
+      { const a = win(C.bank, C.hard); if (a > 0) { h.save(); h.globalAlpha = a;
+        scaleAt(540, 740, pop(t, C.bank, 0.4), () => { panel(170, 470, 740, 560, 34, 'rgba(111,216,255,0.5)'); ft('🏦 BANK · customer chat', 540, 540, 38, W, 900, 'center');
+          if (t > lt('bank', 0.25)) { const k = pop(t, lt('bank', 0.25), 0.3); scaleAt(770, 640, k, () => { rr(560, 600, 320, 80, 30, '#2b6cff'); ft('Loan status? 🤔', 720, 642, 32, W, 800, 'center'); }); }
+          if (t > lt('bank', 0.4)) { const k = pop(t, lt('bank', 0.4), 0.3); scaleAt(400, 770, k, () => { rr(200, 710, 460, 130, 30, '#2a2a36'); ft('✳ Claude', 230, 745, 26, ORG, 900, 'left'); ft('Approved ✅ 1 document', 230, 790, 30, W, 800, 'left'); ft('still needed: salary slip', 230, 825, 26, MUTE, 700, 'left'); }); }
+          [['🔌 connect', 0.5], ['🧪 test', 0.68], ['🚀 launch', 0.84]].forEach(([s, f], i) => { const on = t > lt('bank', f); chip(s, 300 + i * 240, 930, 34, on ? RED : '#2a2a36', W, 1, on ? pop(t, lt('bank', f), 0.3) : 1, 900); }); });
+        stamp('LIVE ✅', 540, 1110, 70, GRN, lt('bank', 0.92), -0.08); h.restore(); } }
+
+      // 6 — HARD TO FIND: a grey crowd, one glowing person, magnifier
+      { const a = win(C.hard, C.money); if (a > 0) { h.save(); h.globalAlpha = a; const k = ez(pr(t, C.hard, C.hard + 0.6));
+        for (let i = 0; i < 60; i++) { const x = 150 + (i % 12) * 70, y = 700 + Math.floor(i / 12) * 90; if (i / 60 > k) continue; person(x, y, 18, i === 29 ? RED : 'rgba(140,140,160,0.7)'); }
+        const gx = 150 + (29 % 12) * 70, gy = 700 + Math.floor(29 / 12) * 90; if (t > lt('hard', 0.5)) { const kk = pr(t, lt('hard', 0.5), lt('hard', 0.5) + 0.4); h.save(); h.shadowColor = RED; h.shadowBlur = 30; h.strokeStyle = W; h.lineWidth = 8; h.beginPath(); h.arc(gx, gy - 12, 46 * eb(kk), 0, 7); h.stroke(); h.beginPath(); h.moveTo(gx + 33, gy + 21); h.lineTo(gx + 33 + 50 * kk, gy + 21 + 50 * kk); h.stroke(); h.restore(); }
+        chip('🔎 very hard to find', 540, 560, 48, PANEL, Y, 1, pop(t, C.hard + 0.1, 0.35), 900); h.restore(); } }
+
+      // 7 — MONEY: $100M stamp → 10,000 engineers crowd → by 2027
+      { const a = win(C.money, C.path); if (a > 0) { h.save(); h.globalAlpha = a;
+        const s0 = lt('money', 0.28); if (t >= s0) { const k = pr(t, s0, s0 + 0.25), sc = 2.4 - 1.4 * eo(k), sh = t < s0 + 0.5 ? Math.sin(t * 90) * 8 * (1 - pr(t, s0 + 0.25, s0 + 0.5)) : 0;
           scaleAt(540 + sh, 600, sc, () => { h.save(); h.globalAlpha *= Math.min(1, k * 2); h.shadowColor = RED; h.shadowBlur = 40; rr(290, 510, 500, 180, 22, RED); h.restore(); ft('$100M', 540 + sh, 605, 130, W, 900, 'center'); }); }
-        const c0 = lt('money', 0.6); if (t >= c0) { const k = ez(pr(t, c0, c0 + 1.4)), n = Math.floor(400 * k);
-          for (let i = 0; i < n; i++) { const cx = 130 + (i % 25) * 34, cy = 790 + Math.floor(i / 25) * 22; h.fillStyle = i % 9 === 0 ? RED : 'rgba(210,210,225,0.85)'; h.beginPath(); h.arc(cx, cy - 7, 5, 0, 7); h.fill(); rr(cx - 6, cy - 1, 12, 12, 4, h.fillStyle); }
+        const c0 = lt('money', 0.55); if (t >= c0) { const k = ez(pr(t, c0, c0 + 1.4)), n = Math.floor(240 * k);
+          for (let i = 0; i < n; i++) person(150 + (i % 20) * 41, 820 + Math.floor(i / 20) * 28, 9, i % 9 === 0 ? RED : 'rgba(210,210,225,0.85)');
           ft(Math.round(10000 * k).toLocaleString('en-US') + ' engineers', 540, 1180, 64, W, 900, 'center'); }
         if (t > lt('money', 0.85)) chip('🗓 by end of 2027', 540, 1260, 40, RED, W, 1, pop(t, lt('money', 0.85), 0.35), 900);
         h.restore(); } }
 
-      // 5 — 11 COURSES, FREE (titles blurred + locked: names only in the DM)
-      const grid = i => [215 + (i % 3) * 325, 640 + Math.floor(i / 3) * 140];
-      { const a = win(C.courses, C.path); if (a > 0) { h.save(); h.globalAlpha = a;
-        scaleAt(540, 520, pop(t, C.courses, 0.35), () => { glowT('11 courses', 400, 520, 70, W, 900, 20); chip('FREE', 760, 520, 54, GRN, '#06210f', 1, t > lt('courses', 0.55) ? pop(t, lt('courses', 0.55), 0.35) : 0.001, 900); });
-        for (let i = 0; i < 11; i++) { const [x, y] = grid(i), t0 = C.courses + 0.15 + i * 0.07; if (t < t0) continue;
-          scaleAt(x, y, pop(t, t0, 0.3), () => { panel(x - 150, y - 55, 300, 110, 20, 'rgba(255,255,255,0.18)'); h.fillStyle = RED; h.beginPath(); h.arc(x - 112, y, 22, 0, 7); h.fill(); ft(String(i + 1), x - 112, y + 2, 26, W, 900, 'center');
-            blurBar(x - 78, y - 22, 150); blurBar(x - 78, y + 8, 100, 16); ft('🔒', x + 118, y - 18, 30, W, 700, 'center');
-            if (t > lt('courses', 0.55) + i * 0.04) chip('FREE', x + 108, y + 28, 20, GRN, '#06210f', 1, pop(t, lt('courses', 0.55) + i * 0.04, 0.25), 900); }); }
-        h.restore(); } }
-
-      // 6 — PATH: basics → … → your own AI agents (line draws through nodes)
+      // 8 — PATH: from "good at / mistakes" to Claude Code, MCP, AI agents (line draws through checkpoints)
       { const a = win(C.path, C.exam); if (a > 0) { h.save(); h.globalAlpha = a;
-        const pts = [[200, 1120], [380, 1010], [300, 860], [560, 820], [760, 900], [820, 720], [640, 600], [860, 500]], k = ez(pr(t, C.path + 0.2, lt('path', 0.85)));
-        const segs = pts.length - 1, upto = k * segs; h.save(); h.strokeStyle = RED; h.lineWidth = 10; h.lineCap = 'round'; h.shadowColor = RED; h.shadowBlur = 20; h.beginPath(); h.moveTo(...pts[0]);
+        chip('🎓 the 11 courses, step by step', 540, 470, 38, PANEL, W, 1, pop(t, C.path, 0.35), 800);
+        const pts = [[210, 1180], [430, 1080], [300, 930], [560, 860], [780, 960], [820, 760], [600, 660], [860, 580]], st = [[0, '✅ good at', 0.18], [2, '⚠️ mistakes', 0.36], [4, 'Claude Code', 0.62], [5, 'MCP', 0.74], [7, '🤖 AI agents', 0.88]];
+        const k = pr(t, C.path + 0.2, lt('path', 0.9)), segs = pts.length - 1, upto = ez(k) * segs;
+        h.save(); h.strokeStyle = RED; h.lineWidth = 10; h.lineCap = 'round'; h.shadowColor = RED; h.shadowBlur = 20; h.beginPath(); h.moveTo(...pts[0]);
         for (let i = 0; i < segs; i++) { if (i + 1 <= upto) h.lineTo(...pts[i + 1]); else if (i < upto) { const f = upto - i; h.lineTo(pts[i][0] + (pts[i + 1][0] - pts[i][0]) * f, pts[i][1] + (pts[i + 1][1] - pts[i][1]) * f); } } h.stroke(); h.restore();
-        pts.forEach(([x, y], i) => { const on = upto >= i; h.fillStyle = on ? RED : '#3a3a48'; h.beginPath(); h.arc(x, y, on ? 20 : 14, 0, 7); h.fill(); if (on) ft('✓', x, y + 2, 22, W, 900, 'center'); });
-        chip('📘 basics', 200, 1200, 36, PANEL, W, 1, pop(t, C.path + 0.1, 0.3), 800);
-        if (upto >= segs - 0.05) scaleAt(860, 420, pop(t, lt('path', 0.8), 0.4), () => { h.save(); h.shadowColor = Y; h.shadowBlur = 30; chip('🤖 your own AI agents', 760, 420, 44, Y, '#1a1400', 1, 1, 900); h.restore(); });
+        pts.forEach(([x, y], i) => { const on = upto >= i; h.fillStyle = on ? RED : '#3a3a48'; h.beginPath(); h.arc(x, y, on ? 18 : 12, 0, 7); h.fill(); });
+        st.forEach(([i, s, f]) => { if (t < lt('path', f)) return; const [x, y] = pts[i], big = i === 7; scaleAt(x, y - 52, pop(t, lt('path', f), 0.3), () => { if (big) { h.save(); h.shadowColor = Y; h.shadowBlur = 30; chip(s, Math.min(x, 840), y - 52, 42, Y, '#1a1400', 1, 1, 900); h.restore(); } else chip(s, x, y - 52, 32, PANEL, W, 1, 1, 800); }); });
         h.restore(); } }
 
-      // 7 — EXAM: certificate card + EXAM READY stamp
+      // 9 — EXAM: certificate + EXAM READY + what it tests
       { const a = win(C.exam, C.cta); if (a > 0) { h.save(); h.globalAlpha = a;
-        scaleAt(540, 800, pop(t, C.exam, 0.4), () => { panel(160, 520, 760, 560, 30, 'rgba(255,211,74,0.6)');
-          ft('🏅', 540, 620, 80, W, 700, 'center'); ft('CLAUDE CERTIFIED', 540, 720, 54, Y, 900, 'center'); ft('Developer · Foundations', 540, 790, 40, W, 800, 'center');
-          blurBar(300, 850, 480); blurBar(340, 895, 400); blurBar(380, 940, 320); h.strokeStyle = 'rgba(255,211,74,0.5)'; h.lineWidth = 3; h.beginPath(); h.moveTo(300, 1010); h.lineTo(780, 1010); h.stroke(); });
-        stamp('EXAM READY', 560, 960, 96, RED, lt('exam', 0.55));
+        scaleAt(540, 780, pop(t, C.exam, 0.4), () => { panel(160, 500, 760, 540, 30, 'rgba(255,211,74,0.6)');
+          ft('🏅', 540, 590, 80, W, 700, 'center'); ft('CLAUDE CERTIFIED', 540, 690, 54, Y, 900, 'center'); ft('Developer', 540, 755, 44, W, 800, 'center');
+          blurBar(300, 815, 480); blurBar(340, 860, 400); blurBar(380, 905, 320); });
+        stamp('EXAM READY', 560, 930, 96, RED, lt('exam', 0.38));
+        [['🛠 building with Claude', 0.66], ['🔧 tools', 0.82], ['🤖 agents', 0.9]].forEach(([s, f], i) => { if (t > lt('exam', f)) chip(s, [330, 650, 830][i], 1110, 34, PANEL, W, 1, pop(t, lt('exam', f), 0.3), 800); });
         h.restore(); } }
 
-      // 8 — CTA: comment FDE  or  send this reel to my DMs
+      // 10 — CTA
       { const a = win(C.cta, C.send); if (a > 0) { h.save(); h.globalAlpha = a;
         scaleAt(540, 600, pop(t, C.cta + 0.05, 0.4), () => { h.save(); h.shadowColor = RED; h.shadowBlur = 40; rr(150, 500, 780, 200, 40, RED); h.restore(); ft('💬 Comment', 540, 565, 56, W, 900, 'center'); ft('FDE', 540, 650, 90, W, 900, 'center'); });
         if (t > lt('cta', 0.55)) { ft('or', 540, 780, 44, MUTE, 800, 'center'); scaleAt(540, 900, pop(t, lt('cta', 0.58), 0.4), () => { panel(150, 820, 780, 170, 40, 'rgba(255,255,255,0.4)'); ft('📤 send this reel to my DMs', 540, 905, 50, W, 900, 'center'); }); }
-        if (t > lt('cta', 0.85)) chip('🔒 all links + exam details → DM', 540, 1080, 36, PANEL, GRN, 1, pop(t, lt('cta', 0.85), 0.3), 800);
+        if (t > lt('cta', 0.85)) chip('🔒 all 11 links + exam details → DM', 540, 1080, 36, PANEL, GRN, 1, pop(t, lt('cta', 0.85), 0.3), 800);
         h.restore(); } }
 
-      // 9 — FOLLOW card
+      // 11 — FOLLOW card
       { if (t >= C.send) { const a = fin(t, C.send, 0.25); h.save(); h.globalAlpha = a; scaleAt(540, 760, pop(t, C.send + 0.05, 0.4), () => { panel(130, 560, 820, 400, 36, 'rgba(255,255,255,0.25)');
           h.fillStyle = '#2f3e5c'; h.beginPath(); h.arc(250, 680, 70, 0, 7); h.fill(); ft('🧑🏻', 250, 685, 80, W, 700, 'center');
           ft('maddiee.makess', 350, 655, 54, W, 900, 'left'); ft('Free AI courses · tools · tips', 350, 715, 34, MUTE, 700, 'left');
@@ -294,7 +305,7 @@ window.SCENE = {
 
     };
     const vig = document.createElement('canvas'); vig.width = HW; vig.height = HH; { const x = vig.getContext('2d'), gr = x.createRadialGradient(HW / 2, HH * 0.5, HH * 0.3, HW / 2, HH * 0.5, HH * 0.75); gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(1, 'rgba(0,0,10,0.32)'); x.fillStyle = gr; x.fillRect(0, 0, HW, HH); }
-    const cuts = [C.title, C.what, C.money, C.courses, C.path, C.exam, C.cta, C.send];
+    const cuts = [C.name, C.what, C.bank, C.hard, C.money, C.path, C.exam, C.cta, C.send];
     const flash = t => { let a = 0; cuts.forEach(c => { const d = t - c; if (d >= 0 && d < 0.15) a = Math.max(a, 1 - d / 0.15); }); return a; };
     const hudDraw = t => {
       h.clearRect(0, 0, HW, HH); h.globalAlpha = 1; h.drawImage(vig, 0, 0);
@@ -307,11 +318,11 @@ window.SCENE = {
     const update = t => { K.shoot(t, shots); K.cam.updateMatrixWorld(true); acting(t); placeHud(t); hudDraw(t); };
     const sfx = [];
 
-    sfx.push(['whoosh', C.hook + 0.1, 0.3], ['chime', B('hook') + (E('hook') - B('hook')) * 0.6, 0.3], ['whoosh', C.title, 0.3], ['boing', B('title') + (E('title') - B('title')) * 0.45, 0.25], ['ding', B('title') + (E('title') - B('title')) * 0.82, 0.25],
-      ['whoosh', C.what, 0.3], ['ding', B('what') + (E('what') - B('what')) * 0.55, 0.2], ['ding', B('what') + (E('what') - B('what')) * 0.68, 0.2], ['ding', B('what') + (E('what') - B('what')) * 0.8, 0.2],
-      ['whoosh', C.money, 0.3], ['boing', B('money') + (E('money') - B('money')) * 0.33, 0.35], ['chime', B('money') + (E('money') - B('money')) * 0.6, 0.25],
-      ['whoosh', C.courses, 0.3], ['chime', B('courses') + (E('courses') - B('courses')) * 0.55, 0.3], ['whoosh', C.path, 0.25], ['chime', B('path') + (E('path') - B('path')) * 0.8, 0.3],
-      ['whoosh', C.exam, 0.3], ['boing', B('exam') + (E('exam') - B('exam')) * 0.55, 0.35], ['whoosh', C.cta, 0.3], ['chime', B('cta') + 0.4, 0.35], ['ding', B('send') + (E('send') - B('send')) * 0.5, 0.3]);
+    const at = (id, f) => B(id) + (E(id) - B(id)) * f;
+    sfx.push(['whoosh', C.hook + 0.05, 0.3], ['chime', at('hook', 0.45), 0.3], ['whoosh', C.name, 0.3], ['boing', at('title', 0.25), 0.25], ['ding', at('title', 0.78), 0.25],
+      ['whoosh', C.what, 0.3], ['chime', at('what', 0.82), 0.25], ['whoosh', C.bank, 0.3], ['ding', at('bank', 0.5), 0.2], ['ding', at('bank', 0.68), 0.2], ['ding', at('bank', 0.84), 0.2], ['chime', at('bank', 0.92), 0.3],
+      ['whoosh', C.hard, 0.3], ['ding', at('hard', 0.5), 0.25], ['whoosh', C.money, 0.3], ['boing', at('money', 0.28), 0.35], ['chime', at('money', 0.55), 0.25],
+      ['whoosh', C.path, 0.25], ['chime', at('path', 0.88), 0.3], ['whoosh', C.exam, 0.3], ['boing', at('exam', 0.38), 0.35], ['whoosh', C.cta, 0.3], ['chime', B('cta') + 0.4, 0.35], ['ding', at('send', 0.5), 0.3]);
 
     return { duration: D, update, shots, sfx, watermark: false, endCard: false, capFont: 'Fredoka Light', capMarginV: 1530, capSize: 66 };
   },
