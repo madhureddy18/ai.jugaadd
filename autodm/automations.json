@@ -873,6 +873,32 @@
    "comment_replies_off": [],
    "only_keywords": false,
    "shared_reel": true
+  },
+  {
+   "id": "vsprompt",
+   "active": true,
+   "reel": "",
+   "reels": [],
+   "caption_has": "#chatgptvsclaude",
+   "reel_first": true,
+   "keywords": [
+    "prompt"
+   ],
+   "comment_replies": [],
+   "opening": "Hey {{name}} 🎬 Want the exact prompt I gave ChatGPT 6.3 and Claude? Tap below 👇",
+   "opening_button": "Send it 🎬",
+   "follow_gate": true,
+   "follow_text": "Almost there {{name}}! 😄 The prompt is for followers. Follow @maddiee.makess and tap below 👇",
+   "follow_button": "I followed ✅",
+   "final_text": "Here you go {{name}} 🎬 The exact editing prompt + how to run it in ChatGPT and Claude 👇",
+   "link_label": "Open the prompt 🎬",
+   "link": "https://madhureddy18.github.io/ai.jugaadd/p/vs/",
+   "direct": false,
+   "direct_text": "Hey {{name}} 🎬 here's the exact editing prompt: https://madhureddy18.github.io/ai.jugaadd/p/vs/",
+   "any_comment": true,
+   "comment_replies_off": [],
+   "only_keywords": false,
+   "shared_reel": true
   }
  ],
  "default": null,

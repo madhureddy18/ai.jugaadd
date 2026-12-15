@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The exact prompt: ChatGPT vs Claude video edit</title>
+<meta name="description" content="The exact prompt used in the ChatGPT 6.3 Astra vs Claude video-editing test, how to run it in each, and the fine print.">
+<style>
+:root{--bg:#0c0c12;--card:#16161f;--ink:#f3f3f8;--mute:#a4a4ba;--red:#ff3b4f;--grn:#36e27a;--y:#ffd34a;--org:#ff8a3d;--line:rgba(255,59,79,.28)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:680px;margin:0 auto;padding:0 16px 60px}
+.hero{padding:34px 4px 10px}.hero h1{margin:0 0 6px;font-size:clamp(28px,8vw,40px);line-height:1.1;color:var(--red)}.hero p{margin:0;color:var(--mute)}
+.rule{background:rgba(54,226,122,.1);border:1px solid rgba(54,226,122,.5);border-radius:14px;padding:12px 14px;margin:18px 0}
+.warn{background:rgba(255,138,61,.1);border:1px solid rgba(255,138,61,.55);border-radius:14px;padding:12px 14px;margin:18px 0}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px 12px;margin:12px 0}
+.card h2{margin:0 0 8px;font-size:18px;padding-right:34px}.num{position:absolute;top:12px;right:14px;color:var(--y);font-weight:800}
+.card ul,.card ol{margin:6px 0 8px;padding-left:20px}.card li{margin:5px 0}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid rgba(255,255,255,.08);padding:7px 4px;text-align:left;vertical-align:top}th{color:var(--mute);font-weight:600}
+.free{color:var(--grn);font-weight:700}.part{color:var(--org);font-weight:700}
+.foot{color:var(--mute);font-size:13px;margin-top:22px}a{color:var(--y)}
+</style>
+<body><main>
+<div class="hero"><p>🎬 from @maddiee.makess</p><h1>The exact prompt (ChatGPT vs Claude edit)</h1><p>Same raw video, same prompt, one try each. Here's the prompt and how to run it yourself.</p></div>
+
+<div class="card"><span class="num">1</span><h2>The prompt (copy this)</h2>
+<pre id="p" style="white-space:pre-wrap;background:#0f0f16;border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:12px;font:14px/1.5 ui-monospace,monospace">Edit this raw talking-head video into a viral Instagram Reel. Keep it 9:16 (1080x1920), keep the original voice and the same length. Add punchy animated captions synced to the speech, kinetic text for the key words ([YOUR KEY WORDS]), zoom punch-ins on emphasis, a strong hook in the first second, subtle background music under the voice, and clean transitions. Make it look like a top creator's edit. Export the final MP4 for me to download.</pre>
+<button onclick="navigator.clipboard.writeText(document.getElementById('p').innerText);this.textContent='Copied ✓'" style="background:var(--red);color:#fff;border:0;border-radius:10px;padding:10px 16px;font-weight:800">Copy prompt</button>
+<p>Swap <b>[YOUR KEY WORDS]</b> for 4–6 words from your own video (in capitals), e.g. THANK ME LATER, ONE PROMPT, WHO WON?</p></div>
+
+<div class="card"><span class="num">2</span><h2>Run it in ChatGPT (6.3 Astra)</h2>
+<ol><li>Open ChatGPT and switch to the <b>Work</b> tab at the top.</li>
+<li>Check the model picker says <b>GPT-6.3 Astra</b>.</li>
+<li>Attach your raw video (or paste a direct link to the MP4).</li>
+<li>Paste the prompt, send, wait 2–4 minutes.</li>
+<li>Click <b>Download</b> on the file it gives you.</li></ol></div>
+
+<div class="card"><span class="num">3</span><h2>Run it with Claude</h2>
+<ol><li>Use Claude with code running turned on (Claude on the web/app, or Claude Code).</li>
+<li>Attach your raw video, paste the same prompt.</li>
+<li>Claude edits it with code (captions, zooms, text, music) and hands you the MP4.</li></ol></div>
+
+<div class="card"><span class="num">4</span><h2>Make the first version better</h2>
+<ul><li>Say what already works: "keep the captions, they're good".</li>
+<li>Fix one thing at a time: "make the first 2 seconds faster", "captions higher, away from the face".</li>
+<li>Always watch the full export before posting: check spelling in captions and that the voice is in sync.</li></ul></div>
+
+<div class="warn"><b>Fine print</b><ul style="margin:6px 0 0;padding-left:20px">
+<li><b>GPT-6.3 Astra is not on ChatGPT Free or Go.</b> It's on Plus (₹1,999/month in India) and higher plans. Video features are rolling out in stages.</li>
+<li>Claude's editing needs code running, which works best on a paid Claude plan.</li>
+<li>Results change each run. This was one try each, not a scientific test.</li>
+<li>Only edit videos you own or have rights to.</li></ul></div>
+<p class="foot">Made by @maddiee.makess · not affiliated with OpenAI or Anthropic.</p>
+</main></body></html>
