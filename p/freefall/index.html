@@ -14,12 +14,20 @@
 <li>Works with <b>OpenAI, Claude (Anthropic), Gemini, OpenRouter</b>, or a model running free on your own Mac (Ollama, LM Studio).</li>
 </ul></div>
 
-<h2>Install (Mac, macOS 14+)</h2>
+<h2>Install on Mac (macOS 14+, Apple silicon)</h2>
 <div class="card"><p><b>Option 1: one line in Terminal</b> (it checks the download before installing):</p>
 <pre id="c1">curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh</pre><button class="copy" onclick="navigator.clipboard.writeText(document.getElementById('c1').innerText);this.textContent='Copied ✓'">Copy</button>
 <p><b>Option 2: the app download.</b> Get <a href="https://github.com/walidboulanouar/freefall/releases/latest/download/Freefall-macOS.dmg">Freefall-macOS.dmg</a> and drag it to Applications. The first time, macOS blocks it because it isn't signed yet. Go to <b>System Settings → Privacy &amp; Security → Open Anyway</b>. You only do this once.</p>
 <p><b>Then:</b> the app asks for 3 permissions, lets you pick a model and paste its key, and does a <b>dry run</b> that shows where it would click without clicking anything.</p>
 <p>No key yet? Pick <b>Demo</b> to try it, with no key and no internet needed.</p></div>
+
+<h2>Install on Windows (preview)</h2>
+<div class="card"><p>Freefall's Windows version is a <b>preview</b>: it works, but expect rough edges.</p>
+<p><b>1.</b> Open the <a href="https://github.com/walidboulanouar/freefall/releases">releases page</a> and download the <b>.msi</b> file under the latest release (Assets).</p>
+<p><b>2.</b> Double-click it. Windows shows a blue "Windows protected your PC" box because the app isn't signed yet. Click <b>More info → Run anyway</b>. You only do this once.</p>
+<p><b>3.</b> Finish the installer and open Freefall. It asks for permissions, lets you pick a model (or <b>Demo</b> to try it with no key), then does a <b>dry run</b> that shows where it would click without clicking anything.</p>
+<p><b>4.</b> Hold the talk shortcut, say what you want, and watch it work. Press <b>Esc twice</b> to stop it anytime.</p>
+<p style="color:var(--mute);font-size:14px">Want something already signed for Windows? <b>Opensky</b> is another free, open-source (MIT) alternative with a signed Windows download.</p></div>
 
 <h2>Which AI to pick</h2>
 <div class="card"><ul>
@@ -35,7 +43,7 @@
 <li>Password fields are never read or sent. There's no telemetry.</li>
 </ul></div>
 
-<div class="note"><b>Honest notes.</b> The app itself is free. Cloud AIs (OpenAI, Claude, Gemini) charge for usage on your own key. A local model is fully free. While it runs, your screen goes to the AI you pick (a local model keeps it all on your Mac). It's Mac-first: Windows and Linux are in preview. It's a brand-new project (MIT license), so expect rough edges. Freefall is an independent project, not made by OpenAI.</div>
+<div class="note"><b>Honest notes.</b> The app itself is free. Cloud AIs (OpenAI, Claude, Gemini) charge for usage on your own key. A local model is fully free. While it runs, your screen goes to the AI you pick (a local model keeps it all on your Mac). It's Mac-first (Apple silicon; Intel Macs aren't supported yet). Windows and Linux are in preview and unsigned, so you'll see a one-time security prompt. It's a brand-new project (MIT license), so expect rough edges. Freefall is an independent project, not made by OpenAI.</div>
 <p>More free AI tools → <a href="https://instagram.com/maddiee.makess">follow @maddiee.makess</a></p>
 <p class="foot">Not affiliated with OpenAI or the Freefall authors.</p>
 </main></body></html>
