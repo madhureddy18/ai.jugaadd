@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T10:21+05:30",
+ "updated": "2026-12-16T12:31+05:30",
  "account": {
   "username": "maddiee.makess",
-  "followers_count": 941,
+  "followers_count": 967,
   "follows_count": 3,
   "media_count": 30,
   "id": "28220049247674020"
@@ -46,23 +46,37 @@
   ],
   [
    "2026-12-16",
-   941
+   967
   ]
  ],
  "reels": [
   {
+   "id": "18091107614708738",
+   "permalink": "https://www.instagram.com/reel/Dg_9wnbBlDw/",
+   "timestamp": "2026-12-16T06:31:50+0000",
+   "like_count": 1,
+   "comments_count": 0,
+   "media_product_type": "REELS",
+   "caption": "I made ChatGPT 6.3 Astra and Claude fight over one raw video 🎬\nSame clip. Same brief. Same style pack. One shot each, ze",
+   "views": 60,
+   "reach": 1,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 2
+  },
+  {
    "id": "18119224061140038",
    "permalink": "https://www.instagram.com/reel/Dg9Y66ZNMdp/",
    "timestamp": "2026-12-15T06:31:26+0000",
-   "like_count": 1282,
-   "comments_count": 751,
+   "like_count": 1378,
+   "comments_count": 801,
    "media_product_type": "REELS",
    "caption": "Anthropic just released 11 free courses for a job that pays $200K–$300K a year 👀\nThe job: Forward Deployed Engineer (FDE",
-   "views": 54191,
-   "reach": 44380,
-   "saved": 3235,
-   "shares": 597,
-   "total_interactions": 5889
+   "views": 56795,
+   "reach": 46663,
+   "saved": 3440,
+   "shares": 650,
+   "total_interactions": 6294
   },
   {
    "id": "17930225979200350",
@@ -72,8 +86,8 @@
    "comments_count": 37,
    "media_product_type": "REELS",
    "caption": "4 tools give you FREE AI videos every day 🎬\n4 AI video tools hand out free credits every single day:\n① 50 credits a day ",
-   "views": 1925,
-   "reach": 1550,
+   "views": 1935,
+   "reach": 1556,
    "saved": 59,
    "shares": 18,
    "total_interactions": 148
@@ -86,8 +100,8 @@
    "comments_count": 1,
    "media_product_type": "REELS",
    "caption": "Can someone get a SIM in YOUR name without you knowing? 😳\nOver 4 crore requests to check SIMs in people's names have alr",
-   "views": 1368,
-   "reach": 1159,
+   "views": 1373,
+   "reach": 1162,
    "saved": 10,
    "shares": 4,
    "total_interactions": 41
@@ -100,8 +114,8 @@
    "comments_count": 5,
    "media_product_type": "REELS",
    "caption": "Can Claude make these 3D videos? Easy? Free? No editing skills? 👀\nLemo-Opuscar is a free, open-source repo with 99 film ",
-   "views": 1494,
-   "reach": 1209,
+   "views": 1498,
+   "reach": 1214,
    "saved": 33,
    "shares": 13,
    "total_interactions": 96
@@ -114,8 +128,8 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "How are people making these crazy 3D videos with AI? 🤯\nSomeone collected 703 of them on GitHub, with the exact prompt fo",
-   "views": 1253,
-   "reach": 1023,
+   "views": 1255,
+   "reach": 1026,
    "saved": 15,
    "shares": 5,
    "total_interactions": 39
@@ -128,8 +142,8 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "Day 1 of Claude building free tools 🛠️\nForm rejected: \"photo size wrong\" 😩\nAbout 4.5 crore candidates sat railway exams ",
-   "views": 1374,
-   "reach": 1171,
+   "views": 1375,
+   "reach": 1173,
    "saved": 5,
    "shares": 1,
    "total_interactions": 35
@@ -142,8 +156,8 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "Form says photo under 50 KB. Mine was 4 MB 😩\nNearly 23 lakh students registered for NEET 2026 alone (Ministry of Educati",
-   "views": 1795,
-   "reach": 1521,
+   "views": 1800,
+   "reach": 1526,
    "saved": 33,
    "shares": 19,
    "total_interactions": 93
@@ -156,8 +170,8 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "My dad's phone got stolen. Police said \"we'll see\" 📵\nOver 50 lakh lost/stolen phones are already blocked in India, and o",
-   "views": 1436,
-   "reach": 1155,
+   "views": 1443,
+   "reach": 1157,
    "saved": 9,
    "shares": 2,
    "total_interactions": 48
@@ -170,8 +184,8 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "\"Phone off bro, it'll blast!\" ⛽📵\nTwist: experts have never documented a single petrol pump fire caused by a phone.\nThe r",
-   "views": 1258,
-   "reach": 1093,
+   "views": 1264,
+   "reach": 1096,
    "saved": 3,
    "shares": 0,
    "total_interactions": 37
@@ -422,7 +436,7 @@
    "comments_count": 654,
    "media_product_type": "REELS",
    "caption": "No extra cost, just your Claude.\nComment PROMPT and I'll DM you the prompt file\n\n#claudeai #aianimation #contentcreator ",
-   "views": 25793,
+   "views": 25797,
    "reach": 18954,
    "saved": 1067,
    "shares": 463,
@@ -464,8 +478,8 @@
    "comments_count": 10,
    "media_product_type": "REELS",
    "caption": "300 applications on Naukri. Zero calls. 😩\n\nThe problem isn't you, it's sending the same resume 300 times.\n\nMost companie",
-   "views": 1202,
-   "reach": 1018,
+   "views": 1203,
+   "reach": 1019,
    "saved": 14,
    "shares": 4,
    "total_interactions": 57
