@@ -1055,6 +1055,32 @@
    "comment_replies_off": [],
    "only_keywords": false,
    "shared_reel": true
+  },
+  {
+   "id": "f1",
+   "active": true,
+   "reel": "",
+   "reels": [],
+   "caption_has": "#f1code",
+   "reel_first": true,
+   "keywords": [
+    "f1"
+   ],
+   "comment_replies": [],
+   "opening": "Hey {{name}} 🏎️ Want the full code for the F1 chase (film + sound)? Tap below 👇",
+   "opening_button": "Send the code 🏎️",
+   "follow_gate": true,
+   "follow_text": "Almost there {{name}}! 😄 The code is for followers. Follow @maddiee.makess and tap below 👇",
+   "follow_button": "I followed ✅",
+   "final_text": "Here you go {{name}} 🏎️ The full F1 chase code: cars, track and the soundtrack 👇",
+   "link_label": "Get the code 🏎️",
+   "link": "https://madhureddy18.github.io/ai.jugaadd/p/f1/",
+   "direct": false,
+   "direct_text": "Hey {{name}} 🏎️ here's the F1 chase code: https://madhureddy18.github.io/ai.jugaadd/p/f1/",
+   "any_comment": true,
+   "comment_replies_off": [],
+   "only_keywords": false,
+   "shared_reel": true
   }
  ],
  "default": null,

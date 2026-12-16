@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>F1 chase written in code: the full source | maddiee.makess</title>
+<meta name="description" content="The Python + GLSL code behind the 'F1 chase written in code' reel: 3D cars, wet track, and a soundtrack synthesized in code.">
+<link rel="stylesheet" href="../pack/_style.css"></head><body><main>
+<div class="crumb">@maddiee.makess / F1</div>
+<h1>The <em>F1 chase</em>, written in code</h1>
+<p class="lead">Every frame and every sound in that reel came from code: the cars, the wet track, the reflections, the engine whine, the tyre hiss, the kerb bumps. Here's the full source.</p>
+<a class="btn" href="files/F1-Code-Film.zip" download>⬇ Download F1-Code-Film.zip</a>
+
+<h2>What's inside</h2>
+<div class="card"><ul>
+<li><b>scene.py</b>: builds both F1-style cars, the night track and the cameras. A GLSL shader does the wet-asphalt reflections.</li>
+<li><b>sound.py</b>: the whole soundtrack, synthesized: RPM curve with gear shifts, doppler pass-by, tyre noise, and the 8 kerb hits. The rear wheels hit 80 ms after the front (3.6 m wheelbase ÷ 45 m/s).</li>
+<li><b>reel.py</b>: puts the vertical reel together: film panel, neon labels, waveform, kerb diagram.</li>
+<li><b>check.py</b>: checks every frame and the audio files after rendering.</li>
+</ul></div>
+
+<h2>The "one setting"</h2>
+<div class="card"><p>Open <code>sound.py</code>, find this line near the top and change it:</p>
+<pre id="c1">SOUNDTRACK = "auto"   # "engines" | "tires" | "foley" | "full"</pre><button class="copy" onclick="navigator.clipboard.writeText(document.getElementById('c1').innerText);this.textContent='Copied ✓'">Copy</button>
+<p>Rerun <code>sound.py</code> and <code>reel.py</code>, and the whole soundtrack switches.</p></div>
+
+<h2>Run it</h2>
+<div class="card"><p>Linux, or Ubuntu in WSL2 on Windows, with Python 3.12:</p>
+<pre id="c2">sudo apt-get install -y python3-venv ffmpeg libegl1 libegl-mesa0 libgl1-mesa-dri
+python3.12 -m venv .venv && . .venv/bin/activate
+pip install -r requirements.txt
+export LIBGL_ALWAYS_SOFTWARE=1
+python sound.py
+python reel.py proof
+python reel.py</pre><button class="copy" onclick="navigator.clipboard.writeText(document.getElementById('c2').innerText);this.textContent='Copied ✓'">Copy</button>
+<p>Add your own <code>voice.wav</code> first (the README explains). <code>reel.py proof</code> makes 6 preview stills before the full render.</p></div>
+
+<h2>Make your own version</h2>
+<div class="card"><p>Give the zip to ChatGPT or Claude and ask:</p>
+<pre id="c3">Here's a film made entirely in Python + GLSL. Change the cars to ___, the track to ___ (day/night/rain), and make the engine sound like ___. Keep the SOUNDTRACK setting working. Show me 6 stills before the full render.</pre><button class="copy" onclick="navigator.clipboard.writeText(document.getElementById('c3').innerText);this.textContent='Copied ✓'">Copy</button></div>
+
+<div class="note"><b>Honest notes.</b> It renders on the CPU, so a full render takes a while on a normal laptop (no graphics card needed). The cars are original F1-style designs, with no real team liveries or logos. The code was written by GPT-6.3 Astra (ChatGPT) from my brief.</div>
+<p>More things made in code → <a href="https://instagram.com/maddiee.makess">follow @maddiee.makess</a></p>
+<p class="foot">Not affiliated with Formula 1, OpenAI or Anthropic.</p>
+</main></body></html>
