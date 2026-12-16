@@ -1,0 +1,58 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Make ChatGPT your video editor | maddiee.makess</title>
+<meta name="description" content="Every prompt from the reel + the free style pack. Turn ChatGPT 6.3 Astra into your video editor.">
+<link rel="stylesheet" href="../pack/_style.css"></head><body><main>
+<div class="crumb">@maddiee.makess / EDITOR</div>
+<h1>Make <em>ChatGPT</em> your video editor</h1>
+<p class="lead">Every prompt from the reel, in order. Copy, paste, done. Works on the normal ChatGPT plan.</p>
+<a class="btn" href="../pack/files/UniversalAIEditPack.zip">⬇ Free style pack (effects, captions, motion presets)</a>
+
+<h2>Step 1 — Set it up (once)</h2>
+<div class="card"><ol>
+<li>Open ChatGPT → <b>Projects → +</b> → name it <b>Video Editor</b>.</li>
+<li>Open a <b>new chat inside that project</b>.</li>
+<li>Click the model picker → <b>GPT-6.3 Astra</b> → slide the effort <b>all the way up</b> (as high as your plan allows).</li>
+</ol></div>
+<h2>Step 2 — Setup prompt (installs the toolkit)</h2>
+<div class="card"><pre id="c1">You are my video editor. Set up a working editing toolkit in your sandbox, then confirm each part works.
+
+1. Check that ffmpeg and ffprobe are available (cutting, joining, audio, export). Print the versions.
+2. Install a motion-graphics kit: Python packages pillow, numpy, opencv-python-headless and moviepy. Make one 2-second 1080x1920 test clip with an animated title (slide in + scale) to prove it works.
+3. Install faster-whisper. Make a 3-second test tone and confirm the model loads. For real videos you will transcribe MY voice with word-level timestamps and build captions from that.
+4. Save a short file called TOOLKIT.md that lists what is installed and the exact commands you use for: trimming silence, jump cuts, zoom punch-ins, word-by-word captions, background music ducking, and 1080x1920 30fps H.264 export.
+
+Rules: never invent words I didn&#x27;t say in captions. Always show me a storyboard before the final export. Tell me if anything fails to install and what you used instead.</pre><button class="copy" onclick="navigator.clipboard.writeText(document.getElementById('c1').innerText);this.textContent='Copied ✓'">Copy</button></div>
+
+<h2>Step 3 — Give it the style pack</h2>
+<div class="card"><p>Download the <a href="../pack/files/UniversalAIEditPack.zip">style pack</a>, unzip it, and add the files to the project's <b>Sources</b> (or drop them in the chat). It has caption styles, effects and motion presets in 4 looks.</p></div>
+<h2>Step 4 — Instructions file prompt</h2>
+<div class="card"><pre id="c2">Help me write my editing instructions file. Ask me these one at a time, wait for each answer, then write everything into one file called EDIT_STYLE.md and give it to me to download.
+
+1. My brand colours (hex codes, or describe them).
+2. Fonts I like (or pick 2 that match my vibe).
+3. Caption style: word-by-word pop, 2-3 word chunks, or full lines? Position? Highlight colour for key words?
+4. Pace: how fast are the cuts? Do I remove every pause?
+5. Motion: zoom punch-ins, slide-ins, shakes, glitch, or clean and minimal?
+6. Sound: whooshes on transitions? Music genre? How loud under my voice?
+7. B-roll / graphics: screenshots, icons, big numbers, 3D objects, emoji?
+8. Hook rules: what must happen in the first 2 seconds?
+9. Ending: what CTA do I always say?
+10. Things I NEVER want (e.g. no watermarks, no stock music, no cringe emojis).
+
+If I attach my style pack (ref images + style.md), read it first and pre-fill the answers, then only ask what&#x27;s missing.</pre><button class="copy" onclick="navigator.clipboard.writeText(document.getElementById('c2').innerText);this.textContent='Copied ✓'">Copy</button></div>
+
+<div class="card"><p>When it gives you <b>EDIT_STYLE.md</b>, add it to the project's <b>Sources</b>, so every new chat follows your style.</p></div>
+<h2>Step 5 — Edit a video (every time)</h2>
+<div class="card"><pre id="c3">I&#x27;ve attached my raw video and a reference reel I love. Read EDIT_STYLE.md from this project first.
+
+What I love about the reference: [write 2-3 specific things, e.g. &quot;big yellow keyword captions&quot;, &quot;screen recording zooms in on every click&quot;, &quot;fast cuts with a whoosh&quot;].
+
+Step 1 — Transcribe my raw video with faster-whisper (word timestamps). Remove dead air and retakes.
+Step 2 — Give me a STORYBOARD first: a table with time, what I say, what&#x27;s on screen (graphic, zoom, caption style, sound effect). Do NOT export yet.
+Step 3 — Wait for my changes. Then build the edit with ffmpeg + the motion kit: 1080x1920, 30fps, captions from my real words, effects matching the reference, voice clear and music low.
+Step 4 — Before giving me the file, watch 6 frames across the video and listen to the audio. Fix anything off-sync, cut off, or unreadable. Then give me the MP4 to download.</pre><button class="copy" onclick="navigator.clipboard.writeText(document.getElementById('c3').innerText);this.textContent='Copied ✓'">Copy</button></div>
+
+<div class="note"><b>Tips.</b> Always ask for the storyboard first; it's way faster to fix a table than a finished video. Long videos take a few minutes. If a reply stops midway, type <b>continue</b>. Bigger effort settings = slower but better edits.</div>
+<p>More free AI setups → <a href="https://instagram.com/maddiee.makess">follow @maddiee.makess</a></p>
+<p class="foot">Not affiliated with OpenAI.</p>
+</main></body></html>
