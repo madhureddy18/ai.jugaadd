@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T12:31+05:30",
+ "updated": "2026-12-16T13:01+05:30",
  "account": {
   "username": "maddiee.makess",
-  "followers_count": 967,
+  "followers_count": 969,
   "follows_count": 3,
   "media_count": 30,
   "id": "28220049247674020"
@@ -46,7 +46,7 @@
   ],
   [
    "2026-12-16",
-   967
+   969
   ]
  ],
  "reels": [
@@ -54,29 +54,29 @@
    "id": "18091107614708738",
    "permalink": "https://www.instagram.com/reel/Dg_9wnbBlDw/",
    "timestamp": "2026-12-16T06:31:50+0000",
-   "like_count": 1,
-   "comments_count": 0,
+   "like_count": 13,
+   "comments_count": 6,
    "media_product_type": "REELS",
    "caption": "I made ChatGPT 6.3 Astra and Claude fight over one raw video 🎬\nSame clip. Same brief. Same style pack. One shot each, ze",
-   "views": 60,
-   "reach": 1,
-   "saved": 1,
+   "views": 819,
+   "reach": 162,
+   "saved": 9,
    "shares": 0,
-   "total_interactions": 2
+   "total_interactions": 29
   },
   {
    "id": "18119224061140038",
    "permalink": "https://www.instagram.com/reel/Dg9Y66ZNMdp/",
    "timestamp": "2026-12-15T06:31:26+0000",
-   "like_count": 1378,
-   "comments_count": 801,
+   "like_count": 1394,
+   "comments_count": 811,
    "media_product_type": "REELS",
    "caption": "Anthropic just released 11 free courses for a job that pays $200K–$300K a year 👀\nThe job: Forward Deployed Engineer (FDE",
-   "views": 56795,
-   "reach": 46663,
-   "saved": 3440,
+   "views": 57298,
+   "reach": 47189,
+   "saved": 3475,
    "shares": 650,
-   "total_interactions": 6294
+   "total_interactions": 6356
   },
   {
    "id": "17930225979200350",
@@ -100,7 +100,7 @@
    "comments_count": 1,
    "media_product_type": "REELS",
    "caption": "Can someone get a SIM in YOUR name without you knowing? 😳\nOver 4 crore requests to check SIMs in people's names have alr",
-   "views": 1373,
+   "views": 1374,
    "reach": 1162,
    "saved": 10,
    "shares": 4,
@@ -436,7 +436,7 @@
    "comments_count": 654,
    "media_product_type": "REELS",
    "caption": "No extra cost, just your Claude.\nComment PROMPT and I'll DM you the prompt file\n\n#claudeai #aianimation #contentcreator ",
-   "views": 25797,
+   "views": 25798,
    "reach": 18954,
    "saved": 1067,
    "shares": 463,
