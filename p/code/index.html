@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Code Film Kit: make reels 100% in code with Claude | maddiee.makess</title>
+<meta name="description" content="The Claude skill behind the 'this whole reel is code' reel: three.js scene template, render script, sound effects. Free download.">
+<link rel="stylesheet" href="../pack/_style.css"></head><body><main>
+<div class="crumb">@maddiee.makess / CODE</div>
+<h1>The <em>Code Film</em> Kit</h1>
+<p class="lead">No After Effects, no Blender, no CapCut. One Claude skill writes the whole film as code: the camera moves, the lights, the 3D words, the sound effects. Then one command turns it into an MP4.</p>
+<a class="btn" href="files/CodeFilmKit.zip" download>⬇ Download CodeFilmKit.zip</a>
+
+<h2>What's inside</h2>
+<div class="card"><ul>
+<li><b>SKILL.md</b>: teaches Claude the workflow (script → voice → beats → scene → preview → render) and the style rules that make it look good.</li>
+<li><b>template/scene.html</b>: a working three.js scene with 3D keycap words, lights, a moving camera and a seeded random, ready for Claude to edit.</li>
+<li><b>render.mjs</b>: steps through every frame, saves it, adds your voice + built-in sound effects (thud, tick, whoosh, ding) and exports a 1080×1920 MP4.</li>
+<li><b>README.md</b>: install + first test.</li>
+</ul></div>
+
+<h2>Setup (10 minutes, once)</h2>
+<div class="card"><p><b>1.</b> Install <a href="https://nodejs.org">Node.js 18+</a> and <a href="https://ffmpeg.org/download.html">ffmpeg</a> (Windows: <code>winget install ffmpeg</code>).</p>
+<p><b>2.</b> Unzip and put the <code>code-film</code> folder in your skills folder:</p>
+<pre id="c1">~/.claude/skills/code-film/</pre><button class="copy" onclick="navigator.clipboard.writeText(document.getElementById('c1').innerText);this.textContent='Copied ✓'">Copy</button>
+<p style="color:var(--mute);font-size:14px">Windows: <code>C:\Users\&lt;you&gt;\.claude\skills\code-film\</code>. Using the Claude app instead of Claude Code? Add the zip as a skill.</p>
+<p><b>3.</b> In the folder where you'll make films, install the renderer:</p>
+<pre id="c2">npm i playwright
+npx playwright install chromium</pre><button class="copy" onclick="navigator.clipboard.writeText(document.getElementById('c2').innerText);this.textContent='Copied ✓'">Copy</button>
+<p><b>4.</b> Test it:</p>
+<pre id="c3">node render.mjs template/scene.html --out test.mp4</pre><button class="copy" onclick="navigator.clipboard.writeText(document.getElementById('c3').innerText);this.textContent='Copied ✓'">Copy</button></div>
+
+<h2>Make your first reel</h2>
+<div class="card"><p>Tell Claude:</p>
+<pre id="c4">Use the code-film skill to make a 15-second vertical reel about ___. Write the script first, then build it with 3D keycap words, a moving camera and sound hits on every beat.</pre><button class="copy" onclick="navigator.clipboard.writeText(document.getElementById('c4').innerText);this.textContent='Copied ✓'">Copy</button>
+<p>Record the voiceover on your phone, save it as <code>voice.wav</code> next to the scene, and Claude renders with <code>--audio voice.wav</code>.</p></div>
+
+<div class="note"><b>Honest notes.</b> Rendering runs on your computer: a 15-second reel takes roughly 5–15 minutes on a normal laptop (no graphics card needed). The 3D Maddie character in my reels is my own model and isn't in this kit. You get the method, the template and the renderer; Claude builds your scenes. Works best with Claude Code (paid Claude plan).</div>
+<p>More reels made in code → <a href="https://instagram.com/maddiee.makess">follow @maddiee.makess</a></p>
+<p class="foot">Not affiliated with Anthropic.</p>
+</main></body></html>

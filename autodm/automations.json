@@ -978,6 +978,32 @@
    "comment_replies_off": [],
    "only_keywords": false,
    "shared_reel": true
+  },
+  {
+   "id": "code",
+   "active": true,
+   "reel": "",
+   "reels": [],
+   "caption_has": "#codefilm",
+   "reel_first": true,
+   "keywords": [
+    "code"
+   ],
+   "comment_replies": [],
+   "opening": "Hey {{name}} 🎬 Want the Code Film Kit, the Claude skill that makes reels 100% in code? Tap below 👇",
+   "opening_button": "Send the kit 🎬",
+   "follow_gate": true,
+   "follow_text": "Almost there {{name}}! 😄 The kit is for followers. Follow @maddiee.makess and tap below 👇",
+   "follow_button": "I followed ✅",
+   "final_text": "Here you go {{name}} 🎬 The Code Film Kit: skill, scene template, renderer and setup steps 👇",
+   "link_label": "Get the kit 🎬",
+   "link": "https://madhureddy18.github.io/ai.jugaadd/p/code/",
+   "direct": false,
+   "direct_text": "Hey {{name}} 🎬 here's the Code Film Kit: https://madhureddy18.github.io/ai.jugaadd/p/code/",
+   "any_comment": true,
+   "comment_replies_off": [],
+   "only_keywords": false,
+   "shared_reel": true
   }
  ],
  "default": null,
