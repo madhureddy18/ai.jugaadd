@@ -1004,6 +1004,31 @@
    "comment_replies_off": [],
    "only_keywords": false,
    "shared_reel": true
+  },
+  {
+   "id": "tvwallcode",
+   "active": true,
+   "reel": "",
+   "caption_has": "#codetvwall",
+   "reel_first": false,
+   "keywords": [
+    "code"
+   ],
+   "comment_replies": [],
+   "opening": "Hey {{name}} 📺 Want to see how I made this whole video with code? Tap below 👇",
+   "opening_button": "Send it 🚀",
+   "follow_gate": true,
+   "follow_text": "Almost there {{name}}! 😄 The PDF is only for followers. Follow @maddiee.makess (new AI reels daily) and tap below 👇",
+   "follow_button": "I followed ✅",
+   "final_text": "Here you go {{name}} 🎬 How we make our 3D AI reels, start to end (every tool + step, free) 👇",
+   "link_label": "Open the PDF 📘",
+   "link": "https://madhureddy18.github.io/ai.jugaadd/p/doc/how-to-make-3d-ai-reels.pdf",
+   "direct": false,
+   "direct_text": "Hey {{name}} 👋 here's the PDF: how we make our 3D AI reels 🎬 https://madhureddy18.github.io/ai.jugaadd/p/doc/how-to-make-3d-ai-reels.pdf",
+   "any_comment": false,
+   "comment_replies_off": [],
+   "only_keywords": true,
+   "reels": []
   }
  ],
  "default": null,

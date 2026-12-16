@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>TV wall — this whole video is code</title>
+<style>
+@font-face{font-family:'Anton';src:url('/anton.ttf')}
+html,body{margin:0;background:#000;overflow:hidden}
+canvas{display:block}
+#hud{position:absolute;left:0;top:0;width:540px;height:960px;pointer-events:none}
+</style></head><body>
+<canvas id="hud" width="1080" height="1920"></canvas>
+<script type="importmap">{ "imports": { "three": "/three/build/three.module.js", "three/addons/": "/three/examples/jsm/" } }</script>
+<script type="module">
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+await document.fonts.load('200px Anton');
+const W = 540, H = 960, FPS = 30;
+const R = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); R.setPixelRatio(2); R.setSize(W, H);
+R.toneMapping = THREE.ACESFilmicToneMapping; R.toneMappingExposure = 1.15; R.outputColorSpace = THREE.SRGBColorSpace;
+document.body.prepend(R.domElement);
+const S = new THREE.Scene(); S.background = new THREE.Color(0x12062a); S.fog = new THREE.Fog(0x12062a, 9, 22);
+S.environment = new THREE.PMREMGenerator(R).fromScene(new RoomEnvironment(), 0.04).texture; S.environmentIntensity = 0.25;
+const cam = new THREE.PerspectiveCamera(40, W / H, 0.05, 60);
+cam.setViewOffset(W, H, 0, H * 0.21, W, H);        // keep the action in the upper ~55 %: Maddie talks in the lower half
+// palette: violet room, lime + electric-blue neon, hot red for NOPE
+const LIME = '#b8ff3c', BLUE = '#33c8ff', RED = '#ff3456', CREAM = '#fff4d8', VIO = '#2a1250';
+const rnd = (s => () => (s = (s * 16807) % 2147483647) / 2147483647)(21);
+const SM = (c, r = 0.6, o = {}) => new THREE.MeshStandardMaterial(Object.assign({ color: c, roughness: r }, o));
+const ease = k => k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2, cl = x => Math.min(1, Math.max(0, x));
+// ---------- room ----------
+const floor = new THREE.Mesh(new THREE.PlaneGeometry(40, 30), SM(0x1a0b33, 0.25, { metalness: 0.4 })); floor.rotation.x = -Math.PI / 2; S.add(floor);
+const wall = new THREE.Mesh(new THREE.PlaneGeometry(40, 16), SM(0x2a1250, 0.85)); wall.position.set(0, 8, -6); S.add(wall);
+// shared animated screen textures for the background TVs: lime code rain + blue static bars
+function mkCanvas(w, h) { const c = document.createElement('canvas'); c.width = w; c.height = h; const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return { c, x: c.getContext('2d'), t }; }
+const rain = mkCanvas(256, 192), bars = mkCanvas(256, 192);
+const glyphs = '01{}<>/=;()[]constletfn=>λ#*+'.split('');
+const drops = [...Array(32)].map(() => ({ y: rnd() * 40, sp: 6 + rnd() * 10 }));
+function drawRain(t, ctx, w, h, col, seed = 0) { ctx.fillStyle = 'rgba(6,14,6,1)'; ctx.fillRect(0, 0, w, h); ctx.font = 'bold 11px monospace';
+  for (let i = 0; i < 32; i++) { const d = drops[(i + seed) % 32], y = ((d.y + t * d.sp) % 22) * 11; for (let k = 0; k < 9; k++) { ctx.fillStyle = k === 0 ? '#eaffd0' : col; ctx.globalAlpha = 1 - k / 9; ctx.fillText(glyphs[(i * 7 + k * 3 + Math.floor(t * 12)) % glyphs.length], i * 8, y - k * 11); } }
+  ctx.globalAlpha = 1; }
+function drawBars(t, ctx, w, h) { ctx.fillStyle = '#060a1a'; ctx.fillRect(0, 0, w, h); for (let i = 0; i < 12; i++) { const v = 0.3 + 0.7 * Math.abs(Math.sin(t * 3.1 + i * 1.7) * Math.cos(t * 1.3 + i)); const bh = v * h * 0.8; ctx.fillStyle = i % 3 ? BLUE : LIME; ctx.fillRect(10 + i * 20, h - bh - 8, 14, bh); } }
+// ---------- a retro CRT TV ----------
+const caseCols = [0xe9dcc0, 0x6b3f22, 0x3a2b4a, 0x1d1d24, 0xc9b9d8, 0x8a5a36];
+const tvs = [];
+function tv(x, y, z, w, h, o = {}) {
+  const g = new THREE.Group(); g.position.set(x, y, z); g.rotation.y = o.ry || 0; S.add(g);
+  const cc = o.case ?? caseCols[Math.floor(rnd() * caseCols.length)], d = o.depth || w * 0.75;
+  const caseM = SM(cc, 0.5, { metalness: 0.05 });
+  const body = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), caseM); body.position.z = -d / 2; g.add(body);
+  const back = new THREE.Mesh(new THREE.BoxGeometry(w * 0.7, h * 0.7, d * 0.6), caseM); back.position.z = -d - d * 0.25; g.add(back);
+  const sw = w * (o.knobs ? 0.7 : 0.84), sh = h * 0.78, sx = o.knobs ? -w * 0.1 : 0;
+  const bez = new THREE.Mesh(new THREE.BoxGeometry(sw + w * 0.06, sh + h * 0.06, 0.04), SM(0x0c0c10, 0.4)); bez.position.set(sx, 0, 0.015); g.add(bez);
+  let scr;
+  if (o.word) { const cv = mkCanvas(512, 400); scr = { ...cv, own: true }; } else scr = { t: (rnd() < 0.7 ? rain : bars).t };
+  const tex = o.word ? scr.t : scr.t.clone(); if (!o.word) { tex.repeat.set(0.6 + rnd() * 0.4, 0.6 + rnd() * 0.4); tex.offset.set(rnd() * 0.4, rnd() * 0.4); tex.needsUpdate = true; }
+  const sM = new THREE.MeshBasicMaterial({ map: tex, toneMapped: false, color: o.word ? 0xffffff : (rnd() < 0.5 ? 0x9dff6a : 0x7fd8ff) });
+  const screen = new THREE.Mesh(new THREE.PlaneGeometry(sw, sh), sM); screen.position.set(sx, 0, 0.04); g.add(screen);
+  const glass = new THREE.Mesh(new THREE.PlaneGeometry(sw, sh), new THREE.MeshPhysicalMaterial({ color: 0xffffff, roughness: 0.05, metalness: 0, transparent: true, opacity: 0.12, clearcoat: 1 })); glass.position.set(sx, 0, 0.05); g.add(glass);
+  if (o.knobs) { const km = SM(0xc8c0b0, 0.3, { metalness: 0.7 }); for (let k = 0; k < 2; k++) { const kn = new THREE.Mesh(new THREE.CylinderGeometry(w * 0.045, w * 0.045, 0.05, 20), km); kn.rotation.x = Math.PI / 2; kn.position.set(w * 0.38, h * (0.18 - k * 0.3), 0.03); g.add(kn); }
+    for (let k = 0; k < 5; k++) { const sl = new THREE.Mesh(new THREE.BoxGeometry(w * 0.1, h * 0.012, 0.01), SM(0x111111)); sl.position.set(w * 0.38, -h * 0.28 - k * h * 0.035, 0.005); g.add(sl); } }
+  if (o.legs) { const lm = SM(0x2a1a10, 0.5); [-1, 1].forEach(s => { const l = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.02, 0.5, 8), lm); l.position.set(s * w * 0.38, -h / 2 - 0.22, -d / 2); l.rotation.z = s * 0.12; g.add(l); }); }
+  if (o.antenna) { const am = SM(0xd8d8d8, 0.3, { metalness: 0.8 }); [-1, 1].forEach(s => { const a = new THREE.Mesh(new THREE.CylinderGeometry(0.008, 0.008, h * 0.9, 6), am); a.position.set(s * w * 0.12, h / 2 + h * 0.38, -d / 2); a.rotation.z = -s * 0.45; g.add(a); }); }
+  const T = { g, scr, sM, w, h, sw, sh, x, y, z, word: o.word || null, light: null, screen }; tvs.push(T); return T;
+}
+// background wall: rows of small TVs on dark shelves
+const shelfM = SM(0x1a0d2e, 0.7);
+for (let row = 0; row < 6; row++) { const y = 0.45 + row * 1.05, z = -4.6 + row * 0.05;
+  const sh = new THREE.Mesh(new THREE.BoxGeometry(16, 0.06, 1.0), shelfM); sh.position.set(0, y - 0.48, z - 0.3); S.add(sh);
+  let x = -7.5; while (x < 7.5) { const w = 0.6 + rnd() * 0.6, h = w * (0.7 + rnd() * 0.15); tv(x + w / 2, y - 0.45 + h / 2, z + rnd() * 0.2, w, h, { knobs: rnd() < 0.4, depth: w * 0.6 }); x += w + 0.05 + rnd() * 0.08; } }
+// neon tubes (lime + blue) on the wall and ceiling edge
+const neon = []; function tube(x1, y1, z1, x2, y2, z2, col) { const a = new THREE.Vector3(x1, y1, z1), b = new THREE.Vector3(x2, y2, z2); const m = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, a.distanceTo(b), 10), new THREE.MeshBasicMaterial({ color: col, toneMapped: false }));
+  m.position.copy(a).add(b).multiplyScalar(0.5); m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), b.clone().sub(a).normalize()); S.add(m); neon.push(m); return m; }
+for (let i = 0; i < 5; i++) tube(-7 + i * 3.2, 6.9, -4.0, -5.4 + i * 3.2, 6.9, -4.0, i % 2 ? 0x33c8ff : 0xb8ff3c);
+tube(-7, 0.12, -1.4, 7, 0.12, -1.4, 0x33c8ff); tube(-6.5, 3.35, -3.5, 6.5, 3.35, -3.5, 0xb8ff3c);
+[-5.6, 5.6].forEach((x, i) => tube(x, 0.3, -3.2, x, 5.8, -3.2, i ? 0xb8ff3c : 0x33c8ff));
+const neonLights = [new THREE.PointLight(0xb8ff3c, 6, 12, 1.6), new THREE.PointLight(0x33c8ff, 6, 12, 1.6)]; neonLights[0].position.set(-3, 5.5, -2.5); neonLights[1].position.set(3, 1, -1.5); neonLights.forEach(l => S.add(l));
+S.add(new THREE.HemisphereLight(0x8a6aff, 0x140828, 0.6));
+const key = new THREE.DirectionalLight(0xe8d8ff, 1.2); key.position.set(2, 6, 6); S.add(key);
+// front low platform the hero TVs stand on
+const stage = new THREE.Mesh(new THREE.BoxGeometry(9, 0.5, 2.2), SM(0x241040, 0.5)); stage.position.set(0, 0.25, -0.4); S.add(stage);
+// ---------- hero TVs (the words) ----------
+const A = tv(-2.7, 1.05, 0.0, 1.05, 0.85, { word: 1, case: 0xe9dcc0, knobs: true, ry: 0.18 });
+const B = tv(-1.35, 1.2, 0.15, 1.2, 0.95, { word: 1, case: 0x6b3f22, knobs: true, antenna: true, ry: 0.08 });
+const C = tv(0.05, 1.3, 0.25, 1.45, 1.1, { word: 1, case: 0x3a2b4a, knobs: true, ry: 0 });
+const D = tv(1.3, 0.95, 0.1, 0.75, 0.6, { word: 1, case: 0xc9b9d8, ry: -0.1 });
+const E = tv(2.65, 1.2, 0.0, 1.3, 1.0, { word: 1, case: 0x8a5a36, knobs: true, antenna: true, ry: -0.18 });
+const F = tv(-1.9, 2.7, -1.2, 1.25, 0.95, { word: 1, case: 0x1d1d24, knobs: true, ry: 0.12 });
+const G = tv(0.3, 3.0, -1.35, 1.3, 1.0, { word: 1, case: 0xe9dcc0, knobs: true, antenna: true });
+const Hh = tv(2.3, 2.65, -1.2, 1.2, 0.92, { word: 1, case: 0x6b3f22, knobs: true, ry: -0.12 });
+const HERO = [A, B, C, D, E, F, G, Hh];
+HERO.forEach(T => { const pl = new THREE.PointLight(0xb8ff3c, 0, 3.5, 1.8); pl.position.set(T.x, T.y, T.z + 0.6); S.add(pl); T.light = pl; });
+// ---------- timeline (seconds; from the voice) ----------
+const TL = { this: 0.53, whole: 0.75, video: 1.67, is: 2.97, code: 3.97, wide1: 4.5, ae: 5.18, bl: 6.98, pr: 8.48, nope: 9.32, cam: 10.17, lights: 11.39, claude: 12.77, writing: 13.83, comment: 14.94, codeq: 15.62, end: 17.55, D: 19.5 };
+// what each hero TV shows at time t: [text, colour, kind]
+function show(T, t) {
+  const L = (s, c, k = 'word') => [s, c, k];
+  const allRain = t >= TL.writing + 0.25 && t < TL.comment;
+  if (allRain) return L('', LIME, 'rain');
+  if (t >= TL.nope && t < TL.cam) return T === C ? L('NOPE.', RED) : L('', RED, 'flash');
+  if (T === A) { if (t >= TL.comment) return L('', LIME, 'rain'); if (t >= TL.cam) return L('NO\nCAMERA', CREAM, 'rec'); if (t >= TL.ae) return L('', LIME, 'off'); if (t >= TL.this) return L('THIS', CREAM); }
+  if (T === B) { if (t >= TL.comment) return L('', LIME, 'rain'); if (t >= TL.lights) return L('NO\nLIGHTS', BLUE); if (t >= TL.ae) return L('', LIME, 'off'); if (t >= TL.whole) return L('WHOLE', BLUE); }
+  if (T === C) { if (t >= TL.comment) return L('COMMENT', CREAM); if (t >= TL.cam) return L('', LIME, 'rain'); if (t >= TL.ae) return L('', LIME, 'off'); if (t >= TL.video) return L('VIDEO', LIME); }
+  if (T === D) { if (t >= TL.comment) return L('', LIME, 'rain'); if (t >= TL.ae) return L('', LIME, 'off'); if (t >= TL.is) return L('IS', CREAM); }
+  if (T === E) { if (t >= TL.comment) return L('', LIME, 'rain'); if (t >= TL.claude) return L('JUST\nCLAUDE', LIME); if (t >= TL.cam) return L('', LIME, 'rain'); if (t >= TL.ae) return L('', LIME, 'off'); if (t >= TL.code) return L('CODE', LIME); }
+  if (T === F) { if (t >= TL.bl) return L('', BLUE, 'static'); if (t >= TL.ae) return L('AFTER\nEFFECTS?', BLUE); }
+  if (T === G) { if (t >= TL.codeq) return L('"CODE"', LIME); if (t >= TL.comment) return L('', LIME, 'rain'); if (t >= TL.pr) return L('', BLUE, 'static'); if (t >= TL.bl) return L('BLENDER?', '#ff9a3c'); }
+  if (T === Hh) { if (t >= TL.pr) return L('PREMIERE?', '#c78bff'); }
+  return L('', LIME, 'off');
+}
+const onAt = new Map();      // when each TV's content last changed (for the power-on wipe)
+function paintWord(T, t) {
+  const [txt, col, kind] = show(T, t), sig = txt + kind; let st = onAt.get(T); if (!st || st.sig !== sig) { st = { sig, t0: st ? t : t - 1 }; onAt.set(T, st); }
+  const { c, x } = T.scr, w = c.width, h = c.height, age = t - st.t0;
+  x.save(); x.fillStyle = kind === 'flash' ? `rgba(${120 + 100 * (Math.sin(t * 40) > 0)},10,30,1)` : '#07040e'; x.fillRect(0, 0, w, h);
+  if (kind === 'rain') drawRain(t, x, w, h, LIME, Math.abs(T.x * 7 | 0));
+  if (kind === 'static') { for (let i = 0; i < 1400; i++) { const v = (Math.sin(i * 12.9898 + t * 78.233 * 30) * 43758.5453) % 1; x.fillStyle = `rgba(200,220,255,${Math.abs(v)})`; x.fillRect((i * 37 + t * 9000) % w, ((i * 53) ^ (t * 600 | 0)) % h, 4, 3); } }
+  if (kind === 'word' || kind === 'rec') {
+    const lines = txt.split('\n'), fs = Math.min(lines.length > 1 ? 150 : 230, (w * 0.86) / Math.max(...lines.map(s => s.length)) * 1.9);
+    x.font = `${fs}px Anton`; x.textAlign = 'center'; x.textBaseline = 'middle';
+    const jx = age < 0.18 ? (Math.random() - 0.5) * 0 + Math.sin(age * 90) * 10 : 0;        // tiny jolt when a word lands
+    lines.forEach((s, i) => { const y = h / 2 + (i - (lines.length - 1) / 2) * fs * 0.98;
+      x.shadowColor = col; x.shadowBlur = 38; x.fillStyle = col; x.fillText(s, w / 2 + jx, y); x.shadowBlur = 0;
+      x.globalAlpha = 0.35; x.fillStyle = '#ff2a6a'; x.fillText(s, w / 2 + jx - 5, y); x.fillStyle = '#2ac8ff'; x.fillText(s, w / 2 + jx + 5, y); x.globalAlpha = 1; x.fillStyle = col; x.fillText(s, w / 2 + jx, y); });
+    if (kind === 'rec') { x.strokeStyle = '#fff'; x.lineWidth = 6; const m = 26, L2 = 50; [[m, m, 1, 1], [w - m, m, -1, 1], [m, h - m, 1, -1], [w - m, h - m, -1, -1]].forEach(([a, b, sx, sy]) => { x.beginPath(); x.moveTo(a, b + sy * L2); x.lineTo(a, b); x.lineTo(a + sx * L2, b); x.stroke(); });
+      if (Math.floor(t * 2) % 2 === 0) { x.fillStyle = '#ff2a3a'; x.beginPath(); x.arc(60, 64, 13, 0, 7); x.fill(); } x.fillStyle = '#fff'; x.font = '34px Anton'; x.textAlign = 'left'; x.fillText('REC', 84, 66); }
+  }
+  // CRT power-on wipe, scanlines, vignette
+  if (kind !== 'off' && age < 0.14) { const k = age / 0.14; x.fillStyle = '#000'; x.fillRect(0, 0, w, h * (1 - k) / 2); x.fillRect(0, h - h * (1 - k) / 2, w, h * (1 - k) / 2); }
+  x.fillStyle = 'rgba(0,0,0,0.22)'; for (let y = 0; y < h; y += 4) x.fillRect(0, y, w, 2);
+  const vg = x.createRadialGradient(w / 2, h / 2, h * 0.25, w / 2, h / 2, w * 0.7); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,0.6)'); x.fillStyle = vg; x.fillRect(0, 0, w, h);
+  x.restore(); T.scr.t.needsUpdate = true;
+  T.light.color.set(kind === 'off' ? '#000' : (kind === 'rain' ? LIME : col)); T.light.intensity = kind === 'off' ? 0 : (kind === 'flash' ? 2 + 2 * (Math.sin(t * 40) > 0) : 3);
+}
+// ---------- camera stations ----------
+const at = (T, f = 1, dx = 0, dy = 0) => { T.g.updateMatrixWorld(true); const c = T.screen.getWorldPosition(new THREE.Vector3()); const n = new THREE.Vector3(0, 0, 1).applyQuaternion(T.g.quaternion); const dist = T.w * 3.6 * f;
+  return { p: [c.x + n.x * dist + dx, c.y + n.y * dist + dy + 0.12, c.z + n.z * dist], l: [c.x + dx * 0.3, c.y + 0.05, c.z] }; };
+const WIDE1 = { p: [0.0, 1.75, 9.5], l: [0, 1.2, 0] }, WIDE2 = { p: [0.2, 2.2, 6.0], l: [0.2, 2.0, -0.6] }, WIDE3 = { p: [0, 2.4, 8.2], l: [0, 2.2, -1] }, END = { p: [0.2, 1.85, 8.5], l: [0.2, 1.75, -0.5] };
+const SHOTS = [[0, at(A, 1)], [TL.whole, at(B, 1)], [TL.video, at(C, 1)], [TL.is, at(D, 1)], [TL.code, at(E, 1)], [TL.wide1, WIDE1],
+  [TL.ae, at(F, 1)], [TL.bl, at(G, 1)], [TL.pr, at(Hh, 1)], [TL.nope, at(C, 1)], [TL.cam, at(A, 1)], [TL.lights, at(B, 1)], [TL.claude, at(E, 1)], [TL.writing, WIDE3],
+  [TL.comment, END], [TL.end, { p: [0.2, 1.95, 9.2], l: [0.2, 1.8, -0.5] }]];
+const v = (a, b, k) => a.map((q, i) => q + (b[i] - q) * k);
+function camAt(t) { let i = 0; while (i + 1 < SHOTS.length && SHOTS[i + 1][0] <= t) i++;
+  const [t0, s] = SHOTS[i], prev = i ? SHOTS[i - 1][1] : s, k = ease(cl((t - t0) / 0.28)), drift = (t - t0) * 0.08;
+  const p = v(prev.p, s.p, k), l = v(prev.l, s.l, k); p[2] -= drift; p[0] += Math.sin(t * 0.7) * 0.04;
+  if (t >= TL.nope && t < TL.nope + 0.3) { const sh = (1 - (t - TL.nope) / 0.3) * 0.05; p[0] += Math.sin(t * 90) * sh; p[1] += Math.cos(t * 70) * sh; }
+  cam.position.set(...p); cam.lookAt(...l); }
+// ---------- HUD (end card) ----------
+const hud = document.getElementById('hud').getContext('2d');
+function drawHud(t) { hud.clearRect(0, 0, 1080, 1920);
+  const k = cl((t - TL.end) / 0.4); if (k > 0) { hud.fillStyle = `rgba(10,4,24,${0.62 * k})`; hud.fillRect(0, 0, 1080, 1920);
+    hud.globalAlpha = k; hud.textAlign = 'center'; hud.font = '120px Anton'; hud.fillStyle = LIME; hud.shadowColor = LIME; hud.shadowBlur = 40; hud.fillText('COMMENT "CODE"', 540, 230); hud.shadowBlur = 0;
+    hud.font = '56px Anton'; hud.fillStyle = '#fff'; hud.fillText('@maddiee.makess', 540, 320); hud.globalAlpha = 1; } }
+// ---------- frame ----------
+window.frame = i => { const t = i / FPS;
+  drawRain(t, rain.x, 256, 192, LIME); rain.t.needsUpdate = true; drawBars(t, bars.x, 256, 192); bars.t.needsUpdate = true;
+  HERO.forEach(T => paintWord(T, t));
+  // NO LIGHTS: the room blacks out for a beat, then the neon slams back on
+  const dark = t >= TL.lights + 0.05 && t < TL.lights + 0.45, flick = t >= TL.lights + 0.45 && t < TL.lights + 0.7 && Math.floor(t * 30) % 2 === 0;
+  const nOn = !(dark || flick); neon.forEach(m => m.visible = nOn); neonLights.forEach(l => l.intensity = nOn ? 6 : 0); key.intensity = nOn ? 1.2 : 0.15;
+  const nopeRed = t >= TL.nope && t < TL.cam; neonLights[0].color.set(nopeRed ? RED : LIME); neonLights[1].color.set(nopeRed ? RED : BLUE);
+  camAt(t); R.render(S, cam); drawHud(t); R.getContext().finish(); };
+window.DUR = TL.D; window.ready = true;
+</script></body></html>

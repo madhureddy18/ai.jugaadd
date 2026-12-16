@@ -5,5 +5,5 @@ window.JR_LINES = [
   LN('maddie', "No *After Effects*? No *Blender*? No *Premiere*?", "[playful, teasing, like asking the audience] No After Effects? No Blender? No Premiere?", { id: 'ask', gap: 0.2 }),
   LN('maddie', "*Nope.*", "[confident smirk] Nope.", { id: 'nope', gap: 0.2 }),
   LN('maddie', "No *camera*. No *lights*. Just *Claude* writing *code*.", "[proud, punchy] No camera. No lights. Just Claude... writing code.", { id: 'list', gap: 0.2 }),
-  LN('maddie', "Comment *CODE* and I'll send you how we made it.", "[friendly, excited] Comment CODE, and I'll send you how we made it.", { id: 'cta', gap: 0.2 }),
+  LN('maddie', "Comment *CODE* and I'll send you how I made it.", "[friendly, excited] Comment CODE, and I'll send you how I made it.", { id: 'cta', gap: 0.2 }),
 ];
