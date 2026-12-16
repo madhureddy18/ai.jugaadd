@@ -1,0 +1,43 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.3,
+ "style": "Punchy, confident creator talking to camera, excited about cool tech. Quick pace, short natural pauses.",
+ "takes": [
+  {
+   "name": "f1",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "This F1 chase... is written in code. Even the sound."
+  ],
+  [
+   "maddie",
+   "Listen. Engines only."
+  ],
+  [
+   "maddie",
+   "Same shot. Just the tires."
+  ],
+  [
+   "maddie",
+   "Now listen for eight little bumps. Those are the kerbs... and the code hits the rear wheels a split second later."
+  ],
+  [
+   "maddie",
+   "To change the whole soundtrack... I change one setting."
+  ],
+  [
+   "maddie",
+   "Want the code? Comment F1... or send this reel to my DMs."
+  ],
+  [
+   "maddie",
+   "Follow for more."
+  ]
+ ]
+}
