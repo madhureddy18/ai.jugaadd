@@ -1,0 +1,36 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.5,
+ "style": "",
+ "takes": [
+  {
+   "name": "tvwall",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "[amazed, slow dramatic reveal, a beat between each word] This... whole... video... is... code."
+  ],
+  [
+   "maddie",
+   "[playful, teasing, like asking the audience] No After Effects? No Blender? No Premiere?"
+  ],
+  [
+   "maddie",
+   "[confident smirk] Nope."
+  ],
+  [
+   "maddie",
+   "[proud, punchy] No camera. No lights. Just Claude... writing code."
+  ],
+  [
+   "maddie",
+   "[friendly, excited] Comment CODE, and I'll send you how we made it."
+  ]
+ ],
+ "_help": "THE voices for every @maddiee.makess reel from 2026-12-10: Gemini gemini-3.8-flash-tts multi-speaker, Maddie = Charon, Claude = Schedar, temperature 1.5 (more emotion). Per reel: copy to studio/voices/gemini/<scene>.json, replace 'lines' with the reel's lines (short emotion cue in [brackets] at the start of each line; Claude lines include 'British accent'), run the 'voices (Gemini)' workflow with that config. ONE request per reel (free tier is small). Leave 'style' empty: this model speaks it."
+}
