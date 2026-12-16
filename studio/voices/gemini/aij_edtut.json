@@ -5,7 +5,7 @@
  "style": "Friendly, confident creator teaching a quick tutorial to camera. Clear, upbeat, brisk pace, short natural pauses between steps.",
  "takes": [
   {
-   "name": "edtut",
+   "name": "edtut2",
    "maddie": "Charon",
    "claude": "Schedar"
   }
@@ -29,15 +29,15 @@
   ],
   [
    "maddie",
-   "First, open ChatGPT and switch to Work."
+   "First, open ChatGPT and make a new project. Call it Video Editor."
   ],
   [
    "maddie",
-   "Make a new project, call it Video Editor, and open a new chat inside it."
+   "Open a new chat inside that project."
   ],
   [
    "maddie",
-   "Pick 6.3 Astra, and set the effort as high as your plan allows."
+   "Pick 6.3 Astra, and slide the effort all the way up."
   ],
   [
    "maddie",
