@@ -1,0 +1,39 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.3,
+ "style": "Punchy, confident creator talking to camera. Energetic, quick pace, playful smirk.",
+ "takes": [
+  {
+   "name": "code",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "This whole reel... is code."
+  ],
+  [
+   "maddie",
+   "You think I used After Effects? Blender? CapCut?"
+  ],
+  [
+   "maddie",
+   "Nope."
+  ],
+  [
+   "maddie",
+   "One Claude skill gives you everything. Camera. Lights. Sound."
+  ],
+  [
+   "maddie",
+   "Comment CODE... and I'll send you the files."
+  ],
+  [
+   "maddie",
+   "Follow for more."
+  ]
+ ]
+}
