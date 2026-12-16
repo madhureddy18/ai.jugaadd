@@ -1,0 +1,19 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.3,
+ "style": "Punchy, confident creator talking to camera. Quick, urgent but friendly.",
+ "takes": [
+  {
+   "name": "plugsave",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "Save this reel right now... you'll need it."
+  ]
+ ]
+}
