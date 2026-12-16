@@ -1,0 +1,75 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.3,
+ "style": "Friendly, confident creator teaching a quick tutorial to camera. Clear, upbeat, brisk pace, short natural pauses between steps.",
+ "takes": [
+  {
+   "name": "edtut",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "ChatGPT just became a faster video editor than Claude."
+  ],
+  [
+   "maddie",
+   "Its new 6.3 Astra model edited this whole reel from one prompt, in about seven minutes."
+  ],
+  [
+   "maddie",
+   "This is the only setup you'll ever need to make it edit for you."
+  ],
+  [
+   "maddie",
+   "And you don't even need to comment. Just screenshot as we go."
+  ],
+  [
+   "maddie",
+   "First, open ChatGPT and switch to Work."
+  ],
+  [
+   "maddie",
+   "Make a new project, call it Video Editor, and open a new chat inside it."
+  ],
+  [
+   "maddie",
+   "Pick 6.3 Astra, and set the effort as high as your plan allows."
+  ],
+  [
+   "maddie",
+   "Now paste this setup prompt. It installs three things: ffmpeg for cutting, a motion graphics kit, and faster-whisper for captions from your own voice."
+  ],
+  [
+   "maddie",
+   "Then give it my free style pack: effects, caption styles, and motion presets."
+  ],
+  [
+   "maddie",
+   "Next, use this prompt to make an instructions file. It'll ask for your brand colours and your style."
+  ],
+  [
+   "maddie",
+   "Open a new chat, drop in your raw video, and a reel you love as a reference."
+  ],
+  [
+   "maddie",
+   "Tell it exactly what you like about that reference."
+  ],
+  [
+   "maddie",
+   "Ask for a storyboard first, so you can change things before you export."
+  ],
+  [
+   "maddie",
+   "Want every prompt and my style pack? Comment Editor... or send this reel to my DMs."
+  ],
+  [
+   "maddie",
+   "And follow for more."
+  ]
+ ]
+}
