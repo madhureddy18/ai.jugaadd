@@ -1,0 +1,279 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Make Anything in Code: the universal playbook | maddiee.makess</title>
+<meta name="description" content="Make films, sounds and reels 100% in code with ChatGPT or Claude. Prompt builder, ready ideas, fix-it prompts, one-tap copy.">
+<meta name="theme-color" content="#08090d">
+<style>
+:root{--bg:#08090d;--bg2:#0e1017;--card:rgba(255,255,255,.04);--line:rgba(255,255,255,.09);--ink:#f2f3f8;--mute:#9ba1b4;--red:#ff2e48;--y:#ffd34a;--g:#2fe39a;--c:#3df5ff;--o:#ff7a2f;--v:#9b7bff}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:-20%;z-index:-1;background:radial-gradient(40% 30% at 15% 10%,rgba(255,46,72,.22),transparent 70%),radial-gradient(35% 30% at 90% 25%,rgba(61,245,255,.12),transparent 70%),radial-gradient(40% 35% at 60% 95%,rgba(155,123,255,.16),transparent 70%);animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate3d(-3%,2%,0) scale(1.05)}}
+body:after{content:"";position:fixed;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(ellipse at 50% 0%,#000 30%,transparent 75%)}
+main{max-width:760px;margin:0 auto;padding:0 18px 90px}
+a{color:var(--y)}
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(8,9,13,.72);border-bottom:1px solid var(--line)}
+.bar-in{max-width:760px;margin:0 auto;padding:10px 18px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.bar-in::-webkit-scrollbar{display:none}
+.chipnav{flex:0 0 auto;font:700 13px/1 Inter,system-ui;color:var(--mute);text-decoration:none;padding:9px 13px;border-radius:999px;border:1px solid var(--line);background:var(--card);transition:.2s}
+.chipnav:hover,.chipnav.on{color:#0b0b0b;background:var(--y);border-color:var(--y)}
+/* hero */
+.hero{padding:46px 0 18px;position:relative}
+.kick{display:inline-flex;align-items:center;gap:8px;font:800 12px/1 Inter,system-ui;letter-spacing:.14em;color:var(--red);text-transform:uppercase}
+.kick i{width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 14px var(--red);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.35}}
+h1{font-size:clamp(40px,11vw,74px);line-height:.98;margin:14px 0 14px;letter-spacing:-.03em;font-weight:900}
+h1 .grad{background:linear-gradient(90deg,var(--y),var(--o) 40%,var(--red) 70%,var(--v));-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:sheen 6s linear infinite}
+@keyframes sheen{to{background-position:200% 0}}
+.lead{color:var(--mute);font-size:18px;max-width:560px;margin:0 0 22px}
+.stats{display:flex;gap:10px;flex-wrap:wrap}
+.stat{flex:1 1 140px;padding:14px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.stat b{display:block;font-size:24px;font-weight:900}.stat span{color:var(--mute);font-size:13px}
+/* sections */
+section{margin-top:56px;scroll-margin-top:70px}
+.sec-h{display:flex;align-items:baseline;gap:12px;margin-bottom:6px}
+.num{font:900 14px/1 ui-monospace,Menlo,monospace;color:var(--red);padding:6px 9px;border:1px solid rgba(255,46,72,.5);border-radius:8px}
+h2{font-size:clamp(26px,6.5vw,36px);line-height:1.1;margin:0;letter-spacing:-.02em;font-weight:900}
+.sub{color:var(--mute);margin:6px 0 18px}
+.glass{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:22px;padding:18px;position:relative;overflow:hidden}
+.glass.glow:before{content:"";position:absolute;inset:-1px;border-radius:22px;padding:1px;background:linear-gradient(135deg,rgba(255,211,74,.7),rgba(255,46,72,.4),rgba(155,123,255,.5));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+/* steps */
+.steps{display:grid;gap:12px;counter-reset:s}
+.step{display:flex;gap:14px;align-items:flex-start;padding:16px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.step .ic{flex:0 0 46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:22px;background:linear-gradient(135deg,rgba(255,46,72,.25),rgba(255,211,74,.15));border:1px solid rgba(255,211,74,.3)}
+.step b{display:block;font-size:17px}.step span{color:var(--mute);font-size:14.5px}
+.rule{margin-top:14px;padding:14px 16px;border-radius:16px;background:rgba(255,211,74,.08);border:1px dashed rgba(255,211,74,.5);color:var(--y);font-weight:700}
+/* builder */
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:560px){.row{grid-template-columns:1fr}}
+label{display:block;font:700 12px/1.2 Inter,system-ui;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:12px 0 6px}
+input,textarea,select{width:100%;font:15px/1.45 Inter,system-ui;color:var(--ink);background:#0b0c12;border:1px solid #262a38;border-radius:12px;padding:12px 13px;outline:none;transition:.2s}
+input:focus,textarea:focus,select:focus{border-color:var(--y);box-shadow:0 0 0 3px rgba(255,211,74,.15)}
+textarea{min-height:64px;resize:vertical}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pill{font:700 13px/1 Inter,system-ui;padding:10px 13px;border-radius:999px;border:1px solid #2a2e3c;background:#0f1118;color:var(--mute);cursor:pointer;user-select:none;transition:.15s}
+.pill.on{background:var(--ink);color:#0b0b0b;border-color:var(--ink)}
+/* code block */
+.code{position:relative;margin-top:14px;border-radius:18px;background:#05060a;border:1px solid #23263a;overflow:hidden}
+.code-h{display:flex;align-items:center;justify-content:space-between;padding:10px 12px 10px 14px;border-bottom:1px solid #1b1e2c;background:#0b0c12}
+.dots{display:flex;gap:6px}.dots i{width:11px;height:11px;border-radius:50%;display:block}
+.code-h .t{font:700 12px/1 ui-monospace,Menlo,monospace;color:var(--mute);margin-left:10px;flex:1}
+pre{margin:0;padding:16px;white-space:pre-wrap;word-break:break-word;font:13px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;color:#e6e9f2;max-height:420px;overflow:auto}
+pre .bl{color:var(--y)}
+.cp{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;font:800 13px/1 Inter,system-ui;color:#0b0b0b;background:var(--y);border:0;border-radius:10px;padding:10px 14px;cursor:pointer;transition:transform .15s,background .2s}
+.cp:active{transform:scale(.95)}.cp.ok{background:var(--g)}
+.cp.big{font-size:16px;padding:15px 20px;border-radius:14px;width:100%;justify-content:center;margin-top:12px;box-shadow:0 10px 30px rgba(255,211,74,.25)}
+/* ideas */
+.ideas{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:560px){.ideas{grid-template-columns:1fr}}
+.idea{position:relative;padding:16px;border-radius:18px;background:var(--card);border:1px solid var(--line);cursor:pointer;transition:.2s;overflow:hidden}
+.idea:hover{transform:translateY(-2px);border-color:rgba(255,211,74,.5)}
+.idea .em{font-size:30px}.idea b{display:block;font-size:17px;margin:6px 0 4px}.idea p{margin:0;color:var(--mute);font-size:14px}
+.idea .use{margin-top:12px;font:800 12px/1 Inter,system-ui;color:var(--y);letter-spacing:.06em;text-transform:uppercase}
+/* fixes */
+.fix{border-radius:18px;background:var(--card);border:1px solid var(--line);margin-bottom:10px;overflow:hidden}
+.fix summary{list-style:none;cursor:pointer;padding:15px 16px;display:flex;align-items:center;gap:12px;font-weight:800}
+.fix summary::-webkit-details-marker{display:none}
+.fix summary .x{margin-left:auto;color:var(--mute);transition:.2s}.fix[open] summary .x{transform:rotate(45deg);color:var(--y)}
+.fix .in{padding:0 16px 16px}
+.fix .in .code{margin-top:0}
+/* checklist */
+.chk{display:flex;gap:12px;align-items:center;padding:14px 16px;border-radius:16px;background:var(--card);border:1px solid var(--line);margin-bottom:8px;cursor:pointer;user-select:none;transition:.2s}
+.chk .bx{flex:0 0 26px;height:26px;border-radius:8px;border:2px solid #3a3f52;display:grid;place-items:center;font-weight:900;color:#0b0b0b;transition:.2s}
+.chk.on{border-color:rgba(47,227,154,.5);background:rgba(47,227,154,.07)}.chk.on .bx{background:var(--g);border-color:var(--g)}
+.chk.on span{color:var(--mute);text-decoration:line-through}
+.prog{height:8px;border-radius:99px;background:#1a1d28;overflow:hidden;margin:6px 0 14px}.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--g),var(--c));transition:width .4s}
+/* case study */
+.case{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}@media(max-width:560px){.case{grid-template-columns:1fr}}
+.kpi{padding:14px;border-radius:16px;background:#0b0c12;border:1px solid #22263a}.kpi b{display:block;font-size:20px}.kpi span{color:var(--mute);font-size:13.5px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,40px);opacity:0;background:var(--g);color:#06120c;font-weight:900;padding:12px 18px;border-radius:12px;transition:.25s;z-index:50;box-shadow:0 12px 30px rgba(0,0,0,.4)}
+.toast.on{transform:translate(-50%,0);opacity:1}
+.foot{color:var(--mute);font-size:13px;margin-top:60px;text-align:center}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:800;border-radius:14px;padding:13px 18px;background:var(--ink);color:#0b0b0b}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.reveal{opacity:0;transform:translateY(14px);transition:.6s cubic-bezier(.2,.7,.2,1)}.reveal.in{opacity:1;transform:none}
+</style></head><body>
+<nav class="bar"><div class="bar-in">
+<a class="chipnav" href="#how">How it works</a><a class="chipnav" href="#build">Prompt builder</a><a class="chipnav" href="#ideas">Ideas</a><a class="chipnav" href="#sound">Sound</a><a class="chipnav" href="#fix">Fix-it</a><a class="chipnav" href="#voice">Your voice</a><a class="chipnav" href="#check">Checklist</a><a class="chipnav" href="#f1">F1 case study</a>
+</div></nav>
+<main>
+<header class="hero reveal">
+<div class="kick"><i></i>The universal playbook · @maddiee.makess</div>
+<h1>Make <span class="grad">anything</span><br>in code.</h1>
+<p class="lead">Films, sounds and reels written 100% by AI from one prompt. Cars, rockets, oceans, product reveals: you describe it, ChatGPT or Claude builds it.</p>
+<div class="stats"><div class="stat"><b>1 prompt</b><span>fill the blanks below</span></div><div class="stat"><b>0 editing</b><span>no apps, no GPU</span></div><div class="stat"><b>~15 min</b><span>idea → finished MP4</span></div></div>
+<div class="cta"><a class="btn" href="#build">⚡ Build my prompt</a><a class="btn ghost" href="Make-Anything-in-Code.pdf" download>⬇ PDF version</a></div>
+</header>
+
+<section id="how" class="reveal">
+<div class="sec-h"><span class="num">01</span><h2>How it works</h2></div>
+<p class="sub">A film is just code that draws every frame, plus code that makes the sound. The AI writes that code and runs it. You direct.</p>
+<div class="steps">
+<div class="step"><div class="ic">💡</div><div><b>Pick an idea</b><span>One sentence: "a rocket launch at sunrise."</span></div></div>
+<div class="step"><div class="ic">🧩</div><div><b>Build the prompt</b><span>Fill the builder below, tap Copy, paste into ChatGPT or Claude.</span></div></div>
+<div class="step"><div class="ic">🖼️</div><div><b>Check 6 stills</b><span>It shows 6 frames first. Say what to change.</span></div></div>
+<div class="step"><div class="ic">🎬</div><div><b>Full render</b><span>It renders the MP4 + sound and checks itself.</span></div></div>
+<div class="step"><div class="ic">🔧</div><div><b>Fix loop</b><span>Use the fix-it prompts until it's great.</span></div></div>
+</div>
+<div class="rule">⚡ Golden rule: always ask for 6 still frames before the full render. Saves you most of the waiting.</div>
+<p class="sub" style="margin-top:12px">You need: ChatGPT Plus (Work/agent mode) <b>or</b> a paid Claude plan. That's it.</p>
+</section>
+
+<section id="build" class="reveal">
+<div class="sec-h"><span class="num">02</span><h2>Prompt builder</h2></div>
+<p class="sub">Fill what you want. The prompt updates live. Tap <b>Copy prompt</b> and paste it.</p>
+<div class="glass glow">
+<label>Idea</label><textarea id="f-idea" placeholder="e.g. a rocket launching at sunrise from a desert pad"></textarea>
+<div class="row"><div><label>Length</label><select id="f-len"><option>15</option><option selected>20</option><option>30</option><option>45</option></select></div>
+<div><label>Colours</label><input id="f-col" placeholder="e.g. orange, teal, deep navy"></div></div>
+<label>Mood</label><div class="pills" id="f-mood"><span class="pill on">cinematic</span><span class="pill">moody</span><span class="pill">neon</span><span class="pill">dreamy</span><span class="pill">epic</span><span class="pill">cute</span><span class="pill">minimal</span><span class="pill">retro</span></div>
+<label>Shots (in order)</label>
+<input id="f-s1" placeholder="1. Hook shot, the most dramatic moment (0-3 s)"><div style="height:8px"></div>
+<input id="f-s2" placeholder="2. Second shot"><div style="height:8px"></div>
+<input id="f-s3" placeholder="3. Third shot"><div style="height:8px"></div>
+<input id="f-s4" placeholder="4. Final shot / reveal">
+<div class="row"><div><label>Main sound</label><input id="f-snd1" placeholder="e.g. rocket engine roar"></div><div><label>Background sound</label><input id="f-snd2" placeholder="e.g. wind, crowd, rain"></div></div>
+<label>Big text on screen (optional)</label><input id="f-txt" placeholder="e.g. 3, 2, 1… LIFTOFF">
+<div class="code"><div class="code-h"><div class="dots"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i></div><span class="t">your-prompt.txt</span><button class="cp" data-copy="out">Copy</button></div><pre id="out"></pre></div>
+<button class="cp big" data-copy="out">📋 Copy prompt</button>
+</div>
+</section>
+
+<section id="ideas" class="reveal">
+<div class="sec-h"><span class="num">03</span><h2>Ready ideas</h2></div>
+<p class="sub">Tap one: it fills the builder for you.</p>
+<div class="ideas" id="ideas-grid"></div>
+<p class="sub" style="font-size:13px;margin-top:12px">Use original designs only: no real team logos, brand names or famous faces.</p>
+</section>
+
+<section id="sound" class="reveal">
+<div class="sec-h"><span class="num">04</span><h2>The sound prompt</h2></div>
+<p class="sub">Sound is half of why people stop scrolling. Send this after your first render.</p>
+<div class="code"><div class="code-h"><div class="dots"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i></div><span class="t">sound-prompt.txt</span><button class="cp" data-copy="snd">Copy</button></div><pre id="snd">Improve the soundtrack. Synthesize everything in code:
+- MAIN SOUND: pitch and volume follow what we see (speed, distance). Add a doppler effect when it passes the camera.
+- BACKGROUND: a constant bed that fits the place (rain / wind / crowd / room tone).
+- HITS: a whoosh into every cut, an impact on every landing, small ticks when text pops in.
+Mix: main loudest, background -12 dB, hits short and punchy.
+If there's a voiceover, duck everything 10 dB under it. No clipping (peaks under -1 dB).
+Listen to the result and fix anything that sounds fake or harsh. Export each stem as WAV.</pre></div>
+<div class="ideas" style="margin-top:12px" id="swaps"></div>
+</section>
+
+<section id="fix" class="reveal">
+<div class="sec-h"><span class="num">05</span><h2>Fix-it prompts</h2></div>
+<p class="sub">When something looks off, open it and copy.</p>
+<div id="fixes"></div>
+</section>
+
+<section id="voice" class="reveal">
+<div class="sec-h"><span class="num">06</span><h2>Add your own voice</h2></div>
+<div class="steps">
+<div class="step"><div class="ic">✍️</div><div><b>Write 4–6 short lines</b><span>One idea per line. The first line is your hook.</span></div></div>
+<div class="step"><div class="ic">🎙️</div><div><b>Record on your phone</b><span>Quiet room, phone ~20 cm from your mouth. Save as voice.wav.</span></div></div>
+<div class="step"><div class="ic">📎</div><div><b>Upload + paste this</b><span>The AI times every shot to your words.</span></div></div>
+</div>
+<div class="code"><div class="code-h"><div class="dots"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i></div><span class="t">voice-prompt.txt</span><button class="cp" data-copy="vp">Copy</button></div><pre id="vp">I've uploaded my voiceover (voice.wav). Transcribe it with word timings, then time every shot to it: cut on the start of each line, and put the key word of each line on screen exactly when I say it. Keep my voice on top and clear, duck everything else 10 dB under it.</pre></div>
+</section>
+
+<section id="check" class="reveal">
+<div class="sec-h"><span class="num">07</span><h2>Before you post</h2></div>
+<p class="sub">Tap to tick. <span id="pc">0</span>/8 done.</p>
+<div class="prog"><i id="pb"></i></div>
+<div id="checks"></div>
+</section>
+
+<section id="f1" class="reveal">
+<div class="sec-h"><span class="num">08</span><h2>Case study: our F1 chase</h2></div>
+<p class="sub">The real prompt behind our "This F1 chase is written in code" reel. ChatGPT (GPT-6.3 Astra) wrote the cars, the wet night track, the engine, tyre and kerb sounds and the whole layout in Python + GLSL. We added Maddie and the voice.</p>
+<div class="case">
+<div class="kpi"><b>🏎️ 2 cars, 1 track</b><span>original F1-style designs, wet night, reflections, spray</span></div>
+<div class="kpi"><b>🔊 3 sound stems</b><span>engine with gear shifts · tyres · 8 kerb hits</span></div>
+<div class="kpi"><b>⏱️ +80 ms</b><span>rear wheels hit the kerb after the front (3.6 m ÷ 45 m/s)</span></div>
+<div class="kpi"><b>🎚️ 1 setting</b><span>SOUNDTRACK = "engines" | "tires" | "foley" | "full"</span></div>
+</div>
+<div class="code"><div class="code-h"><div class="dots"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i></div><span class="t">f1-prompt.txt</span><button class="cp" data-copy="f1p">Copy</button></div><pre id="f1p"></pre></div>
+<p class="sub" style="margin-top:12px">Reuse it: swap the car for a bike, jet or train, the track for any place, and the voiceover links for your own voice.wav. Keep the PROCESS part.</p>
+</section>
+
+<p class="foot">Made something with this? Tag <b>@maddiee.makess</b>.<br>Follow for more free AI playbooks.</p>
+</main>
+<div class="toast" id="toast">Copied ✓</div>
+<script>
+const $=s=>document.querySelector(s);
+const F1P="You are a senior motion designer + creative coder. Build ONE finished Instagram Reel for my page @maddiee.makess: \"This F1 chase is written in code. Even the sound.\"\nThe whole point: the film AND its soundtrack are made 100% by code that YOU write and run here. No stock footage, no stock audio, no AI video tools.\n\nINPUT FILES (download them first):\n- Voiceover (final, already timed, 28.46 s): https://madhureddy18.github.io/ai.jugaadd/p/f1/brief/voice.wav\n- Word timings (seconds): https://madhureddy18.github.io/ai.jugaadd/p/f1/brief/words.json\n- Section table: https://madhureddy18.github.io/ai.jugaadd/p/f1/brief/brief.md\n- Frame layout zones: https://madhureddy18.github.io/ai.jugaadd/p/f1/brief/layout.png\nIf a download fails, tell me and stop.\n\nOUTPUT: MP4, 1080x1920, 30 fps, exactly 28.46 s, H.264 + AAC, no watermark.\n\n1) THE FILM (render it in code: Python/C++/GLSL, any renderer you can run in your sandbox)\n- Night, wet race track with puddle reflections, trackside lights, light rain, spray from the tyres, sparks when the cars bottom out.\n- Two modern open-wheel F1-STYLE cars (halo, front/rear wings, exposed wheels). ORIGINAL liveries only (e.g. one red/white, one teal/black). NO real team names, logos, sponsors or driver names.\n- Shots, in time with the brief table: rear chase shot (hook) \u00b7 low side tracking shot (engines/tires) \u00b7 wheel close-up riding 8 red-white kerb blocks \u00b7 high drone shot following the track (settings part).\n- Cinematic look: motion blur, camera shake on kerbs, bloom on lights, film grain, colour grade teal/orange. Make it look as good as you possibly can.\n\n2) THE SOUND (synthesize in code, as separate stems)\n- ENGINES: high-revving hybrid V6 whine, pitch follows an RPM curve with gear shifts and downshift pops, a doppler pass-by.\n- TIRES: wet-road hiss, spray, squeal under braking.\n- FOLEY: 8 kerb bumps hit by the FRONT wheel, then the same 8 hit by the REAR wheel delayed by a fixed offset (pick a realistic value from car speed and wheelbase, put it in the code as a named constant, and show that exact number on screen); gear-shift clunks; spark crackles.\n- Solo the stems exactly as the table says (engines only / tires only / foley), with the stem clearly audible in the voice gaps. Duck the stems ~10 dB while the voice speaks. Voice always on top and clear. Listen to your mix and fix anything that clips or sounds fake.\n- A single variable (e.g. SOUNDTRACK = \"engines\" | \"tires\" | \"foley\" | \"full\") must switch the mix; that's what the \"one setting\" line shows.\n\n3) LAYOUT + GRAPHICS (follow layout.png exactly)\n- Background: deep navy to black gradient (#070b18 \u2192 #0d1430) with a soft teal/violet glow. Never flat black.\n- 0\u2013180 px: empty (Instagram UI).\n- 190\u2013270: small header in mono font, e.g. \"SHOT 03 / RUBBER\".\n- 290\u2013852: film panel 1000x562, rounded 24 px corners, thin glowing border, subtle slow push-in.\n- 880\u20131000: big glowing NEON LED sign label (bold condensed font like Anton, outer glow, slight flicker on change): THIS IS CODE (white) \u2192 ENGINES (orange #ff9a3d) \u2192 TIRES (cyan #3df5ff) \u2192 FOLEY (mint #3dffc0) \u2192 ONE SETTING (yellow #ffd34a) \u2192 COMMENT F1 (yellow, chasing marquee bulbs).\n- 1010\u20131120: audio waveform strip of the ACTIVE stem, coloured like the label, with a moving playhead.\n- 1130\u20131920: RESERVED. Background only, no text, no graphics. My 3D character \"Maddie\" + captions get composited there later (I'll send his layer).\n- Kerb section: a clean 3D-looking diagram of the 8 strips, FRONT hits light cyan one by one, REAR hits light orange, and a \"+XX ms\" counter.\n- Settings section: code card showing the one setting flipping engines \u2192 tires \u2192 foley \u2192 full (waveform colour follows).\n- CTA section: the code card is locked/blurred with \"\ud83d\udd12 sent in DMs\". Never show any repo name, URL or file path readably.\n- Follow section: a \"Follow\" button pops, gets tapped, turns to \"Following \u2713\".\n- Every element enters with motion (pop with overshoot, slide, whoosh). Nothing static for more than ~1.5 s. Add whoosh/pop/tick SFX on pop-ins (quiet, under the voice).\n\nPROCESS\n1. Download inputs and confirm durations.\n2. Render 6 still frames (one per section) and post them here. Keep going straight away (don't wait for me) unless something is broken.\n3. Render the full video, then check it yourself: watch frames at every section boundary and listen to the solo sections. Fix problems before delivering.\n4. Deliver as downloads: final.mp4, the 4 stems (engines.wav, tires.wav, foley.wav, full_mix.wav), and a zip of ALL source code with a short README on how to run it (I'll share the code with my followers).\n";
+const IDEAS=[
+ {e:'🚀',n:'Rocket launch',idea:'a rocket launching at sunrise from a desert pad',col:'orange, pink, deep navy',mood:'epic',s:['Close-up of the countdown text 3-2-1 on a glowing screen','Engines ignite, huge smoke clouds roll out, camera shakes','Rocket climbs past the camera into a pink sky','Wide shot: tiny rocket and a long smoke trail above the clouds'],snd:['deep rocket rumble that builds, crackle','wind, distant crowd'],txt:'3, 2, 1… LIFTOFF'},
+ {e:'🌧️',n:'Rainy Tokyo street',idea:'a rainy Tokyo side street at night with neon signs',col:'magenta, cyan, black',mood:'moody',s:['Raindrops hitting a puddle that reflects a neon sign','Slow push down the street, steam from a vent','A cyclist passes through the frame','Neon sign flickers, camera tilts up into the rain'],snd:['rain on pavement and umbrellas','distant traffic, neon buzz'],txt:''},
+ {e:'👟',n:'Sneaker reveal',idea:'an original sneaker spinning on a glossy pedestal',col:'white, electric blue, black',mood:'minimal',s:['Light sweep across a dark pedestal','Sneaker drops in and spins','Parts explode apart and snap back together','Hero shot with a glossy reflection'],snd:['whooshes and clicks','soft bass hit on the reveal'],txt:'DROP 01'},
+ {e:'🌊',n:'Ocean sunset',idea:'a low camera skimming ocean waves toward the sunset',col:'gold, coral, deep blue',mood:'dreamy',s:['Camera inches above the water, spray hits the lens','Waves curl past in slow motion','Birds cross the sun','Sun touches the horizon'],snd:['waves and wind','soft gulls'],txt:''},
+ {e:'✨',n:'Name reveal',idea:'my name built from 200 glowing cubes that fly in and lock together',col:'yellow, red, black',mood:'neon',s:['Cubes stream in from the dark','They swirl around the camera','They lock into the letters of my name','Final glow pulse and light sweep'],snd:['a tick for each cube landing','riser into a big impact'],txt:'[YOUR NAME]'},
+ {e:'🏏',n:'Cricket six',idea:'a night cricket stadium, a batter hits a six in slow motion',col:'emerald, white, gold',mood:'epic',s:['Bowler runs in under the floodlights','Bat hits ball, slow motion, dust bursts','Ball flies over the floodlights','Crowd erupts, fireworks'],snd:['bat crack','crowd roar'],txt:'SIX!'},
+ {e:'🛰️',n:'Space station',idea:'a slow orbit around a space station above Earth',col:'white, teal, black',mood:'cinematic',s:['Sun flare over the curve of the Earth','Slow orbit around the station','A solar panel unfolds','Pull back: the station tiny against the planet'],snd:['low hum','mechanical clunks'],txt:''},
+ {e:'🎧',n:'Lofi room',idea:'a cozy desk at night, rain on the window, a cat on the chair',col:'warm orange, purple, brown',mood:'cute',s:['Rain streaks on the window, city lights blurred','Desk lamp glow, plant sways','The cat\'s tail flicks','Slow pull back to the whole room'],snd:['rain and vinyl crackle','soft piano keys'],txt:''}];
+const SWAPS=['Make the main sound deeper and angrier.','Add a riser that builds into the last shot.','Make the background sound softer and closer to the mic.','Add a bass hit exactly on the reveal.'];
+const FIXES=[['😐','Looks fake / plastic','Add more detail: bevels on edges, roughness variation, reflections, small imperfections, film grain and a stronger colour grade. Then show me 3 stills.'],
+['🌑','Too dark','Lift the exposure, add a rim light behind the subject in an accent colour, keep the background dark but readable.'],
+['📷','Camera is boring','Keep the camera always moving: slow push-ins, one fast whip-pan between shots, a low angle for the hero shot.'],
+['🔠','Text cut off / too small','Make all text at least 90 px tall, inside a 960 px wide safe area, nothing in the top 180 px or bottom 300 px.'],
+['🐢','Feels slow','Cut every 1.5–2 seconds, start with the most dramatic moment, remove any shot where nothing moves.'],
+['⏳','Render takes forever','Render previews at half resolution and only do the full 1080x1920 for the final.'],
+['🔊','Audio clips or too quiet','Normalize to -14 LUFS with peaks under -1 dB, then check the loudest moment again.'],
+['🔁','Make a variation','Keep everything the same but change the colours to [NEW COLOURS] and the setting to [NEW PLACE]. Re-render.']];
+const CHECKS=['Something moves in the first 0.5 seconds','The hook is on screen in the first 2 seconds','Vertical 1080x1920, no watermark','Text readable on a phone, outside the top/bottom UI zones','Sound is clear on headphones AND phone speaker','No real brand logos, team names or famous faces','A clear ending: reveal, question or call to action','Cover frame chosen (the most dramatic still)'];
+let mood='cinematic';
+const v=id=>($(id).value||'').trim();
+function build(){
+ const s=[1,2,3,4].map(i=>v('#f-s'+i)).map((x,i)=>`${i+1}. ${x||['[hook shot, the most dramatic moment, 0-3 s]','[shot 2]','[shot 3]','[final shot / reveal]'][i]}`).join('\n');
+ const t=`You are a senior motion designer + creative coder. Build ONE vertical video, made 100% by code you write and run here (no stock footage, no stock audio, no AI video tools).
+
+IDEA: ${v('#f-idea')||'[what happens]'}
+LENGTH: ${$('#f-len').value} seconds
+MOOD / LOOK: ${mood}
+COLOURS: ${v('#f-col')||'[2 accent colours + 1 neutral]'}
+
+SHOTS (in order):
+${s}
+
+SOUND (synthesize in code, as separate stems):
+- ${v('#f-snd1')||'[main sound]'}
+- ${v('#f-snd2')||'[background sound]'}
+- hits: a whoosh into every cut, an impact on every landing
+One variable must switch the mix: SOUNDTRACK = "main" | "background" | "full"
+
+TEXT ON SCREEN: ${v('#f-txt')||'none'}
+
+OUTPUT: MP4, 1080x1920, 30 fps, H.264 + AAC, no watermark. Keep the top 180 px and bottom 300 px free of text (Instagram UI).
+
+LOOK: motion blur, bloom on lights, slight film grain, a strong colour grade, camera always moving. Original designs only: no real logos, brands or famous faces. Make it look as good as you possibly can.
+
+PROCESS:
+1. Render 6 still frames (one per shot), show them, then keep going unless something is broken.
+2. Render the full video, then check it yourself: look at frames at every cut and listen to the audio. Fix anything that looks or sounds fake.
+3. Deliver: the MP4, each sound stem as WAV, and a zip of ALL source code with a short README.`;
+ $('#out').textContent=t; }
+document.querySelectorAll('#f-mood .pill').forEach(p=>p.onclick=()=>{document.querySelectorAll('#f-mood .pill').forEach(x=>x.classList.remove('on'));p.classList.add('on');mood=p.textContent;build();});
+['#f-idea','#f-len','#f-col','#f-s1','#f-s2','#f-s3','#f-s4','#f-snd1','#f-snd2','#f-txt'].forEach(id=>$(id).addEventListener('input',build));
+// ideas
+$('#ideas-grid').innerHTML=IDEAS.map((d,i)=>`<div class="idea" data-i="${i}"><div class="em">${d.e}</div><b>${d.n}</b><p>${d.idea}</p><div class="use">Use this idea →</div></div>`).join('');
+document.querySelectorAll('.idea[data-i]').forEach(el=>el.onclick=()=>{const d=IDEAS[+el.dataset.i];$('#f-idea').value=d.idea;$('#f-col').value=d.col;d.s.forEach((x,i)=>$('#f-s'+(i+1)).value=x);$('#f-snd1').value=d.snd[0];$('#f-snd2').value=d.snd[1];$('#f-txt').value=d.txt;
+ document.querySelectorAll('#f-mood .pill').forEach(p=>p.classList.toggle('on',p.textContent===d.mood));mood=d.mood;build();$('#build').scrollIntoView({behavior:'smooth'});toast('Idea loaded ✓');});
+$('#swaps').innerHTML=SWAPS.map((s,i)=>`<div class="idea" data-sw="${i}"><b style="font-size:15px">“${s}”</b><div class="use">Tap to copy</div></div>`).join('');
+document.querySelectorAll('[data-sw]').forEach(el=>el.onclick=()=>copyText(SWAPS[+el.dataset.sw],null));
+$('#fixes').innerHTML=FIXES.map((f,i)=>`<details class="fix"${i===0?' open':''}><summary><span style="font-size:22px">${f[0]}</span>${f[1]}<span class="x">＋</span></summary><div class="in"><div class="code"><div class="code-h"><div class="dots"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i></div><span class="t">fix-${i+1}.txt</span><button class="cp" data-copy="fx${i}">Copy</button></div><pre id="fx${i}">${f[2]}</pre></div></div></details>`).join('');
+// checklist
+let done=[];try{done=JSON.parse(localStorage.getItem('mac_chk')||'[]')}catch(e){}
+function drawChecks(){ $('#checks').innerHTML=CHECKS.map((c,i)=>`<div class="chk${done.includes(i)?' on':''}" data-c="${i}"><div class="bx">${done.includes(i)?'✓':''}</div><span>${c}</span></div>`).join('');
+ $('#pc').textContent=done.length;$('#pb').style.width=(done.length/CHECKS.length*100)+'%';
+ document.querySelectorAll('[data-c]').forEach(el=>el.onclick=()=>{const i=+el.dataset.c;done=done.includes(i)?done.filter(x=>x!==i):[...done,i];try{localStorage.setItem('mac_chk',JSON.stringify(done))}catch(e){};drawChecks();}); }
+drawChecks();
+$('#f1p').textContent=F1P;
+// copy
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),1400);}
+async function copyText(txt,btn){ let ok=false; try{await navigator.clipboard.writeText(txt);ok=true}catch(e){ const ta=document.createElement('textarea');ta.value=txt;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{ok=document.execCommand('copy')}catch(_){};ta.remove(); }
+ toast(ok?'Copied ✓':'Long-press to copy'); if(btn){const o=btn.textContent;btn.classList.add('ok');btn.textContent='Copied ✓';setTimeout(()=>{btn.classList.remove('ok');btn.textContent=o},1300);} }
+document.addEventListener('click',e=>{const b=e.target.closest('[data-copy]');if(b)copyText($('#'+b.dataset.copy).textContent,b);});
+build();
+// reveal + nav highlight
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)x.target.classList.add('in')}),{threshold:.08});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const nav=[...document.querySelectorAll('.chipnav')];const so=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){nav.forEach(n=>n.classList.toggle('on',n.getAttribute('href')==='#'+x.target.id));const a=nav.find(n=>n.classList.contains('on'));a&&a.scrollIntoView({inline:'center',block:'nearest',behavior:'smooth'});}}),{rootMargin:'-45% 0px -50% 0px'});document.querySelectorAll('section[id]').forEach(s=>so.observe(s));
+</script></body></html>
