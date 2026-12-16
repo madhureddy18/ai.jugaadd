@@ -1081,6 +1081,33 @@
    "comment_replies_off": [],
    "only_keywords": false,
    "shared_reel": true
+  },
+  {
+   "id": "freefall",
+   "active": true,
+   "reel": "",
+   "reels": [],
+   "caption_has": "#freefallai",
+   "reel_first": true,
+   "keywords": [
+    "freefall",
+    "free fall"
+   ],
+   "comment_replies": [],
+   "opening": "Hey {{name}} 🪂 Want the link + setup for Freefall, the free Skydive alternative? Tap below 👇",
+   "opening_button": "Send the link 🪂",
+   "follow_gate": true,
+   "follow_text": "Almost there {{name}}! 😄 The link is for followers. Follow @maddiee.makess and tap below 👇",
+   "follow_button": "I followed ✅",
+   "final_text": "Here you go {{name}} 🪂 Freefall: link, install steps and which AI to pick 👇",
+   "link_label": "Get Freefall 🪂",
+   "link": "https://madhureddy18.github.io/ai.jugaadd/p/freefall/",
+   "direct": false,
+   "direct_text": "Hey {{name}} 🪂 here's Freefall + setup: https://madhureddy18.github.io/ai.jugaadd/p/freefall/",
+   "any_comment": true,
+   "comment_replies_off": [],
+   "only_keywords": false,
+   "shared_reel": true
   }
  ],
  "default": null,

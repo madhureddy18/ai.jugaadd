@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Freefall: the free, open-source alternative to OpenAI Skydive | maddiee.makess</title>
+<meta name="description" content="Talk, it clicks. Free, open-source voice + screen agent for your Mac that works with any AI. Link and setup.">
+<link rel="stylesheet" href="../pack/_style.css"></head><body><main>
+<div class="crumb">@maddiee.makess / FREEFALL</div>
+<h1><em>Freefall</em>: talk, it clicks</h1>
+<p class="lead">OpenAI's Skydive lets you control your Mac by voice, but only on their Pro plans ($100/month and up). Freefall does the same job for free, it's open source (MIT license), and it works with any AI.</p>
+<a class="btn" href="https://github.com/walidboulanouar/freefall">⭐ Open Freefall on GitHub</a>
+
+<h2>What it does</h2>
+<div class="card"><ul>
+<li>You hold <b>Control + Space</b> and say what you want. It watches your screen and clicks, types and opens things for you.</li>
+<li>An on-screen companion shows where it's about to act. <b>Guide</b> mode only points and explains, without clicking anything.</li>
+<li>Works with <b>OpenAI, Claude (Anthropic), Gemini, OpenRouter</b>, or a model running free on your own Mac (Ollama, LM Studio).</li>
+</ul></div>
+
+<h2>Install (Mac, macOS 14+)</h2>
+<div class="card"><p><b>Option 1: one line in Terminal</b> (it checks the download before installing):</p>
+<pre id="c1">curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh</pre><button class="copy" onclick="navigator.clipboard.writeText(document.getElementById('c1').innerText);this.textContent='Copied ✓'">Copy</button>
+<p><b>Option 2: the app download.</b> Get <a href="https://github.com/walidboulanouar/freefall/releases/latest/download/Freefall-macOS.dmg">Freefall-macOS.dmg</a> and drag it to Applications. The first time, macOS blocks it because it isn't signed yet. Go to <b>System Settings → Privacy &amp; Security → Open Anyway</b>. You only do this once.</p>
+<p><b>Then:</b> the app asks for 3 permissions, lets you pick a model and paste its key, and does a <b>dry run</b> that shows where it would click without clicking anything.</p>
+<p>No key yet? Pick <b>Demo</b> to try it, with no key and no internet needed.</p></div>
+
+<h2>Which AI to pick</h2>
+<div class="card"><ul>
+<li><b>Fully free:</b> a local model through Ollama. No key, and nothing leaves your Mac.</li>
+<li><b>Easiest:</b> one OpenRouter key gives you most models. OpenAI, Claude and Gemini keys also work directly.</li>
+<li><b>Already pay for ChatGPT?</b> It can use your plan through the Codex CLI, with no API key.</li>
+</ul></div>
+
+<h2>Safety, in plain words</h2>
+<div class="card"><ul>
+<li>Press <b>Esc twice</b> and everything stops. Moving your mouse or typing also takes back control.</li>
+<li>It <b>asks first</b> before anything you can't undo: sending messages, deleting, payments, entering passwords.</li>
+<li>Password fields are never read or sent. There's no telemetry.</li>
+</ul></div>
+
+<div class="note"><b>Honest notes.</b> The app itself is free. Cloud AIs (OpenAI, Claude, Gemini) charge for usage on your own key. A local model is fully free. While it runs, your screen goes to the AI you pick (a local model keeps it all on your Mac). It's Mac-first: Windows and Linux are in preview. It's a brand-new project (MIT license), so expect rough edges. Freefall is an independent project, not made by OpenAI.</div>
+<p>More free AI tools → <a href="https://instagram.com/maddiee.makess">follow @maddiee.makess</a></p>
+<p class="foot">Not affiliated with OpenAI or the Freefall authors.</p>
+</main></body></html>
