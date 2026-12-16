@@ -1,0 +1,64 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.5,
+ "style": "",
+ "takes": [
+  {
+   "name": "reel",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "[excited, a little unsure] Hey Claude... the shop says no-cost EMI on this phone. That means free, right?"
+  ],
+  [
+   "claude",
+   "[dry, serious, British accent] Indians put over two lakh crore rupees on credit cards in one month. And R B I said it plainly. Zero percent interest... is non-existent."
+  ],
+  [
+   "maddie",
+   "[shocked] Wait, what?! Then build me something that shows the real cost!"
+  ],
+  [
+   "claude",
+   "[confident, British accent] Two minutes. Price, months, interest rate, processing fee."
+  ],
+  [
+   "claude",
+   "[focused, quick, British accent] The shop's discount hides the interest. But the G S T on it... and the fee... land on you."
+  ],
+  [
+   "claude",
+   "[proud, British accent] Done. It's live, and it's free."
+  ],
+  [
+   "maddie",
+   "[focused] Sixty thousand rupee phone. Six months. Sixteen percent. Two ninety nine fee."
+  ],
+  [
+   "claude",
+   "[clear, British accent] Eight hundred and thirty nine rupees extra. And if the shop has a cash discount, you lose that too."
+  ],
+  [
+   "maddie",
+   "[shocked, then laughing] So no-cost EMI... has a cost!"
+  ],
+  [
+   "claude",
+   "[warm, reassuring, British accent] And nothing you type leaves your phone. It's on paisa map dot online."
+  ],
+  [
+   "maddie",
+   "[friendly, excited] Send this reel to my DMs... I'll send you the link."
+  ],
+  [
+   "claude",
+   "[warm, teasing, British accent] And send it to that friend who buys everything on EMI."
+  ]
+ ],
+ "_help": "THE voices for every @maddiee.makess reel from 2026-12-10: Gemini gemini-3.8-flash-tts multi-speaker, Maddie = Charon, Claude = Schedar, temperature 1.5 (more emotion). Per reel: copy to studio/voices/gemini/<scene>.json, replace 'lines' with the reel's lines (short emotion cue in [brackets] at the start of each line; Claude lines include 'British accent'), run the 'voices (Gemini)' workflow with that config. ONE request per reel (free tier is small). Leave 'style' empty: this model speaks it."
+}

@@ -1,0 +1,16 @@
+/* reel (series A, Day 3): Claude builds No-Cost EMI Truth → paisamap.online/emi-truth/. Hook numbers: credit card spending ₹2.02 lakh crore in May 2026 (RBI data, via Angel One, checked 16 Dec 2026); RBI circular RBI/2013-14/292 (17 Sep 2013): "the very concept of zero percent interest is non-existent". GST 18% on EMI interest (ClearTax) and on processing fee (Axis Bank EMI charges: shop EMI fee ₹299 + GST). Demo: ₹60,000, 6 months, 16% p.a., ₹299 fee → +₹839 (the live tool's own output). */
+const LN = (who, text, say, o = {}) => { const sy = say || text.replace(/\*/g, ''); return { who, text, say: sy.replace(/\[[^\]]+\]\s*/g, ''), omni: o.omni || sy, ...o }; };
+window.JR_LINES = [
+  LN('maddie', "Hey Claude… the shop says *no-cost EMI* on this phone. That means *free*, right?", "[excited, a little unsure] Hey Claude... the shop says no-cost EMI on this phone. That means free, right?", { id: 'hook', gap: 0 }),
+  LN('claude', "Indians put *₹2 lakh crore+* on credit cards in *one month*. And RBI said it plainly: *zero percent interest* is *non-existent*.", "[dry, serious, British accent] Indians put over two lakh crore rupees on credit cards in one month. And R B I said it plainly. Zero percent interest... is non-existent.", { id: 'num', gap: 0.18 }),
+  LN('maddie', "Wait, *what?!* Then build me something that shows the *real cost*!", "[shocked] Wait, what?! Then build me something that shows the real cost!", { id: 'ask', gap: 0.18 }),
+  LN('claude', "Two minutes. *Price*, *months*, *interest rate*, *processing fee*.", "[confident, British accent] Two minutes. Price, months, interest rate, processing fee.", { id: 'b1', gap: 0.18 }),
+  LN('claude', "The shop's discount *hides the interest*. But the *GST* on it… and the *fee*… land on *you*.", "[focused, quick, British accent] The shop's discount hides the interest. But the G S T on it... and the fee... land on you.", { id: 'b2', gap: 0.18 }),
+  LN('claude', "Done. It's *live*, and it's *free*.", "[proud, British accent] Done. It's live, and it's free.", { id: 'live', gap: 0.18 }),
+  LN('maddie', "*₹60,000* phone. *6 months*. *16%*. *₹299* fee.", "[focused] Sixty thousand rupee phone. Six months. Sixteen percent. Two ninety nine fee.", { id: 'use1', gap: 0.18 }),
+  LN('claude', "*₹839 extra*. And if the shop has a *cash discount*, you lose that too.", "[clear, British accent] Eight hundred and thirty nine rupees extra. And if the shop has a cash discount, you lose that too.", { id: 'use2', gap: 0.18 }),
+  LN('maddie', "So *no-cost EMI*… has a *cost*!", "[shocked, then laughing] So no-cost EMI... has a cost!", { id: 'wow', gap: 0.18 }),
+  LN('claude', "And nothing you type *leaves your phone*. It's on *paisamap.online*.", "[warm, reassuring, British accent] And nothing you type leaves your phone. It's on paisa map dot online.", { id: 'safe', gap: 0.18 }),
+  LN('maddie', "*Send this reel* to my DMs… I'll send you *the link*.", "[friendly, excited] Send this reel to my DMs... I'll send you the link.", { id: 'cta', gap: 0.18 }),
+  LN('claude', "And send it to that friend who buys *everything on EMI*.", "[warm, teasing, British accent] And send it to that friend who buys everything on EMI.", { id: 'send', gap: 0.18 }),
+];
