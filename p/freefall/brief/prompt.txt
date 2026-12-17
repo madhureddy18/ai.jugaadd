@@ -1,0 +1,18 @@
+Edit my Instagram reel end to end. You are the editor and you make the final video file. This one must look PREMIUM.
+
+Read the full brief first: https://madhureddy18.github.io/ai.jugaadd/p/freefall/brief/brief.md
+
+Download all these files into your sandbox (they are public):
+https://madhureddy18.github.io/ai.jugaadd/p/freefall/brief/voice.wav
+https://madhureddy18.github.io/ai.jugaadd/p/freefall/brief/words.json
+https://madhureddy18.github.io/ai.jugaadd/p/freefall/brief/maddie.mp4
+https://madhureddy18.github.io/ai.jugaadd/p/freefall/brief/maddie_matte.mp4
+https://madhureddy18.github.io/ai.jugaadd/p/freefall/brief/freefall_real_demo.mp4
+https://madhureddy18.github.io/ai.jugaadd/p/freefall/brief/style_ref_v1_3.jpg
+https://madhureddy18.github.io/ai.jugaadd/p/freefall/brief/style_ref_v1_14.jpg
+https://madhureddy18.github.io/ai.jugaadd/p/freefall/brief/style_ref_v1_20.jpg
+https://madhureddy18.github.io/ai.jugaadd/p/freefall/brief/style_ref_v1_26.jpg
+
+If you can't download them, tell me immediately.
+
+Follow the brief exactly: Maddie keyed into the bottom, premium motion graphics in the top (glass UI windows with 3D tilt, a realistic Mac Mail demo that opens, types, attaches and sends by itself, price slash $100 to $0, star counter, kinetic titles, light sweeps, motion blur, glitch cuts), captions from words.json, voice.wav as the timeline, music + full sound design. Never show the GitHub repo name or URL. QA at least 20 frames and the sync yourself, fix anything that looks cheap, then give me freefall_reel.mp4 (1080x1920, 30fps, H.264 + AAC). Don't stop to ask me questions — make the best choices and finish.
