@@ -1,0 +1,47 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.3,
+ "style": "Energetic, confident tech creator revealing a cool free tool to camera. Excited but clear, punchy, brisk pace, short natural pauses.",
+ "takes": [
+  {
+   "name": "ff3",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "OpenAI's new Skydive lets you talk to your computer… and it does the work for you."
+  ],
+  [
+   "maddie",
+   "But it costs a hundred dollars a month. Now there's a free version. Thirteen thousand stars on GitHub, in three days."
+  ],
+  [
+   "maddie",
+   "Here's how it works. Just open it and talk… Email Rahul the report."
+  ],
+  [
+   "maddie",
+   "And watch. It opens Mail… types the email… attaches the file… and sends it, by itself."
+  ],
+  [
+   "maddie",
+   "It can open apps, fill forms, find files… anything you'd do with a mouse."
+  ],
+  [
+   "maddie",
+   "Works on Mac and Windows… with ChatGPT, Claude, Gemini, or a free AI on your own laptop."
+  ],
+  [
+   "maddie",
+   "Want the setup? Comment Freefall… or send this reel to my DMs."
+  ],
+  [
+   "maddie",
+   "And follow for more free AI tools."
+  ]
+ ]
+}
