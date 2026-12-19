@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T19:50+05:30",
+ "updated": "2026-12-19T10:21+05:30",
  "account": {
   "username": "maddiee.makess",
-  "followers_count": 1192,
+  "followers_count": 1217,
   "follows_count": 3,
-  "media_count": 28,
+  "media_count": 29,
   "id": "28220049247674020"
  },
  "followers_history": [
@@ -55,48 +55,52 @@
   [
    "2026-12-18",
    1192
+  ],
+  [
+   "2026-12-19",
+   1217
   ]
  ],
  "reels": [
   {
+   "id": "18120985355030740",
+   "permalink": "https://www.instagram.com/reel/DhHNNwgp-4Z/",
+   "timestamp": "2026-12-19T02:01:21+0000",
+   "like_count": 5,
+   "comments_count": 9,
+   "media_product_type": "REELS",
+   "caption": "This whole reel is code 🎬\nNo After Effects. No Blender. No CapCut.\nOne Claude skill: camera, lights, sound, all written ",
+   "views": 475,
+   "reach": 280,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 15
+  },
+  {
    "id": "17920125930520354",
    "permalink": "https://www.instagram.com/reel/DhEog66Qhv_/",
    "timestamp": "2026-12-18T02:02:06+0000",
-   "like_count": 15,
+   "like_count": 17,
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "This F1 chase is written in code. Even the sound 🏎️🔊\nEngines, tyres, kerbs: every sound is synthesized in code. One sett",
-   "views": 1164,
-   "reach": 1107,
-   "saved": 3,
+   "views": 1205,
+   "reach": 1135,
+   "saved": 4,
    "shares": 3,
-   "total_interactions": 21
-  },
-  {
-   "id": "18089685566336001",
-   "permalink": "https://www.instagram.com/reel/DhCmC3cCSO0/",
-   "timestamp": "2026-12-17T07:02:03+0000",
-   "like_count": 22,
-   "comments_count": 3,
-   "media_product_type": "REELS",
-   "caption": "OpenAI's Skydive costs $100/month… this open-source version is FREE forever 🪂\nTalk to your computer and it does the work",
-   "views": 1395,
-   "reach": 1126,
-   "saved": 19,
-   "shares": 8,
-   "total_interactions": 52
+   "total_interactions": 24
   },
   {
    "id": "17949786756381413",
    "permalink": "https://www.instagram.com/reel/DhCD4bAuXhY/",
    "timestamp": "2026-12-17T02:03:29+0000",
-   "like_count": 35,
+   "like_count": 36,
    "comments_count": 12,
    "media_product_type": "REELS",
    "caption": "If you use Claude Code without these 5 free plugins, you're doing double the work 🔌 Save this 🔖\n1. Claude Mem: memory ac",
-   "views": 2495,
-   "reach": 2138,
-   "saved": 121,
+   "views": 2582,
+   "reach": 2181,
+   "saved": 120,
    "shares": 31,
    "total_interactions": 203
   },
@@ -108,11 +112,11 @@
    "comments_count": 17,
    "media_product_type": "REELS",
    "caption": "I stopped using Claude for my animation… switched to GPT 6.3 Astra 🎬\nThe only setup you need: one project, 3 prompts. Th",
-   "views": 1319,
-   "reach": 1184,
-   "saved": 36,
+   "views": 1341,
+   "reach": 1197,
+   "saved": 37,
    "shares": 13,
-   "total_interactions": 93
+   "total_interactions": 94
   },
   {
    "id": "18091107614708738",
@@ -122,8 +126,8 @@
    "comments_count": 19,
    "media_product_type": "REELS",
    "caption": "I made ChatGPT 6.3 Astra and Claude fight over one raw video 🎬\nSame clip. Same brief. Same style pack. One shot each, ze",
-   "views": 1565,
-   "reach": 1271,
+   "views": 1583,
+   "reach": 1280,
    "saved": 22,
    "shares": 10,
    "total_interactions": 77
@@ -132,29 +136,29 @@
    "id": "18119224061140038",
    "permalink": "https://www.instagram.com/reel/Dg9Y66ZNMdp/",
    "timestamp": "2026-12-15T06:31:26+0000",
-   "like_count": 1842,
-   "comments_count": 1128,
+   "like_count": 1885,
+   "comments_count": 1158,
    "media_product_type": "REELS",
    "caption": "Anthropic just released 11 free courses for a job that pays $200K–$300K a year 👀\nThe job: Forward Deployed Engineer (FDE",
-   "views": 68763,
-   "reach": 56766,
-   "saved": 4473,
-   "shares": 840,
-   "total_interactions": 8320
+   "views": 69918,
+   "reach": 57455,
+   "saved": 4598,
+   "shares": 858,
+   "total_interactions": 8536
   },
   {
    "id": "17930225979200350",
    "permalink": "https://www.instagram.com/reel/Dg5C-Iczh6v/",
    "timestamp": "2026-12-13T14:02:30+0000",
    "like_count": 34,
-   "comments_count": 37,
+   "comments_count": 38,
    "media_product_type": "REELS",
    "caption": "4 tools give you FREE AI videos every day 🎬\n4 AI video tools hand out free credits every single day:\n① 50 credits a day ",
-   "views": 2030,
-   "reach": 1630,
+   "views": 2057,
+   "reach": 1639,
    "saved": 59,
    "shares": 18,
-   "total_interactions": 151
+   "total_interactions": 152
   },
   {
    "id": "18103123835096421",
@@ -164,8 +168,8 @@
    "comments_count": 1,
    "media_product_type": "REELS",
    "caption": "Can someone get a SIM in YOUR name without you knowing? 😳\nOver 4 crore requests to check SIMs in people's names have alr",
-   "views": 1416,
-   "reach": 1191,
+   "views": 1420,
+   "reach": 1196,
    "saved": 10,
    "shares": 4,
    "total_interactions": 41
@@ -178,8 +182,8 @@
    "comments_count": 5,
    "media_product_type": "REELS",
    "caption": "Can Claude make these 3D videos? Easy? Free? No editing skills? 👀\nLemo-Opuscar is a free, open-source repo with 99 film ",
-   "views": 1561,
-   "reach": 1253,
+   "views": 1562,
+   "reach": 1254,
    "saved": 33,
    "shares": 13,
    "total_interactions": 98
@@ -192,8 +196,8 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "How are people making these crazy 3D videos with AI? 🤯\nSomeone collected 703 of them on GitHub, with the exact prompt fo",
-   "views": 1283,
-   "reach": 1046,
+   "views": 1290,
+   "reach": 1053,
    "saved": 15,
    "shares": 5,
    "total_interactions": 40
@@ -206,8 +210,8 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "Form says photo under 50 KB. Mine was 4 MB 😩\nNearly 23 lakh students registered for NEET 2026 alone (Ministry of Educati",
-   "views": 1817,
-   "reach": 1539,
+   "views": 1822,
+   "reach": 1543,
    "saved": 33,
    "shares": 19,
    "total_interactions": 94
@@ -276,7 +280,7 @@
    "comments_count": 18,
    "media_product_type": "REELS",
    "caption": "I was asleep. My reel still went live at 7:30 PM 😴🚀\nComments got DMs at 3 AM. Voices, 3D, the whole video — all made in ",
-   "views": 1793,
+   "views": 1794,
    "reach": 1507,
    "saved": 15,
    "shares": 9,
@@ -346,7 +350,7 @@
    "comments_count": 5,
    "media_product_type": "REELS",
    "caption": "Claude went through my whole year of UPI 💀\nNow we're making it for you. Upload your statement, get your year in 7 cards.",
-   "views": 2627,
+   "views": 2628,
    "reach": 2219,
    "saved": 14,
    "shares": 16,
@@ -430,11 +434,11 @@
    "comments_count": 655,
    "media_product_type": "REELS",
    "caption": "No extra cost, just your Claude.\nComment PROMPT and I'll DM you the prompt file\n\n#claudeai #aianimation #contentcreator ",
-   "views": 25866,
+   "views": 25878,
    "reach": 18990,
    "saved": 1066,
    "shares": 463,
-   "total_interactions": 3072
+   "total_interactions": 3073
   },
   {
    "id": "17955691275316299",
@@ -444,7 +448,7 @@
    "comments_count": 7,
    "media_product_type": "REELS",
    "caption": "Comment PROMPT and I'll DM you the GitHub link + the full setup guide 📩\nSend this to a friend who just graduated 🎓\n\n#job",
-   "views": 2241,
+   "views": 2242,
    "reach": 1801,
    "saved": 32,
    "shares": 17,
