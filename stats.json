@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19T19:02+05:30",
+ "updated": "2026-12-20T19:14+05:30",
  "account": {
   "username": "maddiee.makess",
-  "followers_count": 1227,
-  "follows_count": 3,
+  "followers_count": 1257,
+  "follows_count": 4,
   "media_count": 29,
   "id": "28220049247674020"
  },
@@ -59,6 +59,10 @@
   [
    "2026-12-19",
    1227
+  ],
+  [
+   "2026-12-20",
+   1257
   ]
  ],
  "reels": [
@@ -66,15 +70,15 @@
    "id": "18120985355030740",
    "permalink": "https://www.instagram.com/reel/DhHNNwgp-4Z/",
    "timestamp": "2026-12-19T02:01:21+0000",
-   "like_count": 13,
-   "comments_count": 10,
+   "like_count": 15,
+   "comments_count": 12,
    "media_product_type": "REELS",
    "caption": "This whole reel is code 🎬\nNo After Effects. No Blender. No CapCut.\nOne Claude skill: camera, lights, sound, all written ",
-   "views": 998,
-   "reach": 855,
-   "saved": 4,
+   "views": 1140,
+   "reach": 988,
+   "saved": 5,
    "shares": 0,
-   "total_interactions": 27
+   "total_interactions": 32
   },
   {
    "id": "17920125930520354",
@@ -84,8 +88,8 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "This F1 chase is written in code. Even the sound 🏎️🔊\nEngines, tyres, kerbs: every sound is synthesized in code. One sett",
-   "views": 1219,
-   "reach": 1144,
+   "views": 1227,
+   "reach": 1151,
    "saved": 4,
    "shares": 3,
    "total_interactions": 25
@@ -98,8 +102,8 @@
    "comments_count": 12,
    "media_product_type": "REELS",
    "caption": "If you use Claude Code without these 5 free plugins, you're doing double the work 🔌 Save this 🔖\n1. Claude Mem: memory ac",
-   "views": 2613,
-   "reach": 2202,
+   "views": 2644,
+   "reach": 2227,
    "saved": 121,
    "shares": 31,
    "total_interactions": 204
@@ -112,8 +116,8 @@
    "comments_count": 17,
    "media_product_type": "REELS",
    "caption": "I stopped using Claude for my animation… switched to GPT 6.3 Astra 🎬\nThe only setup you need: one project, 3 prompts. Th",
-   "views": 1345,
-   "reach": 1200,
+   "views": 1356,
+   "reach": 1211,
    "saved": 37,
    "shares": 13,
    "total_interactions": 94
@@ -126,8 +130,8 @@
    "comments_count": 19,
    "media_product_type": "REELS",
    "caption": "I made ChatGPT 6.3 Astra and Claude fight over one raw video 🎬\nSame clip. Same brief. Same style pack. One shot each, ze",
-   "views": 1594,
-   "reach": 1290,
+   "views": 1613,
+   "reach": 1299,
    "saved": 22,
    "shares": 10,
    "total_interactions": 77
@@ -136,15 +140,15 @@
    "id": "18119224061140038",
    "permalink": "https://www.instagram.com/reel/Dg9Y66ZNMdp/",
    "timestamp": "2026-12-15T06:31:26+0000",
-   "like_count": 1895,
-   "comments_count": 1167,
+   "like_count": 1934,
+   "comments_count": 1204,
    "media_product_type": "REELS",
    "caption": "Anthropic just released 11 free courses for a job that pays $200K–$300K a year 👀\nThe job: Forward Deployed Engineer (FDE",
-   "views": 70388,
-   "reach": 57884,
-   "saved": 4633,
-   "shares": 877,
-   "total_interactions": 8609
+   "views": 71524,
+   "reach": 58664,
+   "saved": 4727,
+   "shares": 892,
+   "total_interactions": 8794
   },
   {
    "id": "17930225979200350",
@@ -154,11 +158,11 @@
    "comments_count": 38,
    "media_product_type": "REELS",
    "caption": "4 tools give you FREE AI videos every day 🎬\n4 AI video tools hand out free credits every single day:\n① 50 credits a day ",
-   "views": 2070,
-   "reach": 1648,
-   "saved": 59,
+   "views": 2083,
+   "reach": 1650,
+   "saved": 60,
    "shares": 19,
-   "total_interactions": 153
+   "total_interactions": 154
   },
   {
    "id": "18103123835096421",
@@ -168,8 +172,8 @@
    "comments_count": 1,
    "media_product_type": "REELS",
    "caption": "Can someone get a SIM in YOUR name without you knowing? 😳\nOver 4 crore requests to check SIMs in people's names have alr",
-   "views": 1420,
-   "reach": 1198,
+   "views": 1424,
+   "reach": 1200,
    "saved": 10,
    "shares": 4,
    "total_interactions": 41
@@ -182,8 +186,8 @@
    "comments_count": 5,
    "media_product_type": "REELS",
    "caption": "Can Claude make these 3D videos? Easy? Free? No editing skills? 👀\nLemo-Opuscar is a free, open-source repo with 99 film ",
-   "views": 1564,
-   "reach": 1256,
+   "views": 1574,
+   "reach": 1262,
    "saved": 33,
    "shares": 13,
    "total_interactions": 98
@@ -196,8 +200,8 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "How are people making these crazy 3D videos with AI? 🤯\nSomeone collected 703 of them on GitHub, with the exact prompt fo",
-   "views": 1290,
-   "reach": 1053,
+   "views": 1291,
+   "reach": 1054,
    "saved": 15,
    "shares": 5,
    "total_interactions": 40
@@ -210,8 +214,8 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "Form says photo under 50 KB. Mine was 4 MB 😩\nNearly 23 lakh students registered for NEET 2026 alone (Ministry of Educati",
-   "views": 1826,
-   "reach": 1543,
+   "views": 1834,
+   "reach": 1545,
    "saved": 33,
    "shares": 19,
    "total_interactions": 94
@@ -224,8 +228,8 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "\"Phone off bro, it'll blast!\" ⛽📵\nTwist: experts have never documented a single petrol pump fire caused by a phone.\nThe r",
-   "views": 1274,
-   "reach": 1110,
+   "views": 1276,
+   "reach": 1114,
    "saved": 3,
    "shares": 0,
    "total_interactions": 38
@@ -252,7 +256,7 @@
    "comments_count": 1,
    "media_product_type": "REELS",
    "caption": "Those tiny holes in your biscuit aren't just design 🍪\nDough has water. In the oven it turns into steam. With no holes, t",
-   "views": 1546,
+   "views": 1548,
    "reach": 1314,
    "saved": 0,
    "shares": 0,
@@ -280,7 +284,7 @@
    "comments_count": 18,
    "media_product_type": "REELS",
    "caption": "I was asleep. My reel still went live at 7:30 PM 😴🚀\nComments got DMs at 3 AM. Voices, 3D, the whole video — all made in ",
-   "views": 1794,
+   "views": 1795,
    "reach": 1507,
    "saved": 15,
    "shares": 9,
@@ -308,8 +312,8 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "AI did 3 crazy things this week 🤯\n1️⃣ Gemini now calls the shop, waits on hold and books your appointment for you (free ",
-   "views": 1724,
-   "reach": 1428,
+   "views": 1726,
+   "reach": 1432,
    "saved": 12,
    "shares": 9,
    "total_interactions": 69
@@ -336,8 +340,8 @@
    "comments_count": 8,
    "media_product_type": "REELS",
    "caption": "Apps already earning in dollars… rebuilt for India 👀\nCopy the idea, never the code or the name.\n\nComment REPLICA and I'l",
-   "views": 1771,
-   "reach": 1370,
+   "views": 1773,
+   "reach": 1372,
    "saved": 53,
    "shares": 12,
    "total_interactions": 108
@@ -434,9 +438,9 @@
    "comments_count": 655,
    "media_product_type": "REELS",
    "caption": "No extra cost, just your Claude.\nComment PROMPT and I'll DM you the prompt file\n\n#claudeai #aianimation #contentcreator ",
-   "views": 25887,
+   "views": 25902,
    "reach": 18990,
-   "saved": 1066,
+   "saved": 1067,
    "shares": 463,
    "total_interactions": 3073
   },
