@@ -1162,6 +1162,33 @@
       "comment_replies_off": [],
       "only_keywords": false,
       "shared_reel": true
+    },
+    {
+      "id": "crew",
+      "active": true,
+      "reel": "",
+      "reels": [],
+      "caption_has": "#aipitcrew",
+      "reel_first": true,
+      "keywords": [
+        "crew",
+        "pit crew"
+      ],
+      "comment_replies": [],
+      "opening": "Hey {{name}} 🏁 Want the whole AI pit crew? 5 agents + the launch prompt. Tap below 👇",
+      "opening_button": "Send my crew 🏁",
+      "follow_gate": true,
+      "follow_text": "Almost there {{name}}! 😄 The crew is for followers. Follow @maddiee.makess and tap below 👇",
+      "follow_button": "I followed ✅",
+      "final_text": "Box box box {{name}} 🏎️ Here's your AI pit crew: 5 agents, 1 launch prompt, and a version for normal ChatGPT 👇",
+      "link_label": "Get my AI crew 🏁",
+      "link": "https://madhureddy18.github.io/ai.jugaadd/p/crew/",
+      "direct": false,
+      "direct_text": "Hey {{name}} 🏁 here's your AI pit crew: https://madhureddy18.github.io/ai.jugaadd/p/crew/",
+      "any_comment": true,
+      "comment_replies_off": [],
+      "only_keywords": false,
+      "shared_reel": true
     }
   ],
   "default": null,
