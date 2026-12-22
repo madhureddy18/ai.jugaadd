@@ -1,0 +1,60 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.3,
+ "style": "Young charismatic tech creator narrating a high-speed race film to his best friend. Line 1: hushed, urgent, thrilled. 'slowly' is drawn out and quiet. 'More than twenty people' builds in awe. 'Now here's you, using AI' is dry, teasing, amused. Every 'Wait' is flat, bored and deadpan. 'So give your AI a pit crew' is a big confident turn. The five jobs are quick, crisp and rhythmic like a drum roll. Ending is triumphant with a real grin. Natural, clear, never robotic, small pauses only.",
+ "takes": [
+  {
+   "name": "crew1",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  },
+  {
+   "name": "crew2",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "Watch this. Four tyres… one point eight seconds!"
+  ],
+  [
+   "maddie",
+   "Now watch it again… slowly."
+  ],
+  [
+   "maddie",
+   "More than twenty people. One job each. All at the same time."
+  ],
+  [
+   "maddie",
+   "Now here's you… using AI."
+  ],
+  [
+   "maddie",
+   "One chat. One task. Wait. Next task. Wait."
+  ],
+  [
+   "maddie",
+   "So give your AI a pit crew!"
+  ],
+  [
+   "maddie",
+   "One researches. One writes. One designs. One checks for mistakes. And one fixes them."
+  ],
+  [
+   "maddie",
+   "You say it once… and they all go together!"
+  ],
+  [
+   "maddie",
+   "Comment CREW, or send me this reel, and I'll send you the whole team. Free!"
+  ],
+  [
+   "maddie",
+   "And follow… before the next lap."
+  ]
+ ]
+}
