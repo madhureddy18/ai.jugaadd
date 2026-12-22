@@ -1,0 +1,60 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.3,
+ "style": "Young, warm, funny tech creator telling his best friend a secret that will save them money. Big excitement on the company names in the first line, almost disbelief. Real smile in the voice. Punchy, clear, natural pace, never shouting, tiny pauses only. Dry and amused on 'random AI certificates'. Proud and satisfied on the last lines.",
+ "takes": [
+  {
+   "name": "badge1",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  },
+  {
+   "name": "badge2",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "Google! OpenAI! Anthropic! And IBM! They're all giving out official AI badges… for free. And you can get all four in one weekend."
+  ],
+  [
+   "maddie",
+   "So please… stop paying for random AI certificates."
+  ],
+  [
+   "maddie",
+   "Google's takes forty-five minutes. That's one lunch break."
+  ],
+  [
+   "maddie",
+   "OpenAI's takes seventy minutes, then twenty questions. Score eighty percent… and the badge is yours."
+  ],
+  [
+   "maddie",
+   "Anthropic's Claude course? Two and a half hours. Zero coding needed."
+  ],
+  [
+   "maddie",
+   "And IBM's is the big one. Ten hours. But recruiters can verify it with one click."
+  ],
+  [
+   "maddie",
+   "Add it all up… about fifteen hours. That's one weekend."
+  ],
+  [
+   "maddie",
+   "And on Monday morning… your LinkedIn looks like this!"
+  ],
+  [
+   "maddie",
+   "So save this for Saturday. And comment BADGE, or send this reel to my DMs. I'll send you all four links."
+  ],
+  [
+   "maddie",
+   "And follow for more free AI courses."
+  ]
+ ]
+}
