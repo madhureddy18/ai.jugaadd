@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T19:43+05:30",
+ "updated": "2026-12-24T20:35+05:30",
  "account": {
   "username": "maddiee.makess",
-  "followers_count": 1665,
+  "followers_count": 1673,
   "follows_count": 3,
   "media_count": 31,
   "id": "28220049247674020"
@@ -78,7 +78,7 @@
   ],
   [
    "2026-12-24",
-   1665
+   1673
   ]
  ],
  "reels": [
@@ -86,43 +86,43 @@
    "id": "18139959097735926",
    "permalink": "https://www.instagram.com/reel/DhVYwnhufVg/",
    "timestamp": "2026-12-24T14:11:56+0000",
-   "like_count": 0,
+   "like_count": 2,
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "Stop accepting AI's first answer ✋\n\nAdd ONE sentence and it judges its own work like a picky expert, fixes the worst par",
-   "views": 0,
-   "reach": 0,
-   "saved": 0,
+   "views": 176,
+   "reach": 67,
+   "saved": 3,
    "shares": 0,
-   "total_interactions": 0
+   "total_interactions": 5
   },
   {
    "id": "17888878749524306",
    "permalink": "https://www.instagram.com/reel/DhVUzgRz4KQ/",
    "timestamp": "2026-12-24T13:37:01+0000",
-   "like_count": 1,
-   "comments_count": 0,
+   "like_count": 24,
+   "comments_count": 10,
    "media_product_type": "REELS",
    "caption": "Stanford just put its newest AI class online for FREE 🎓\n9 classes. About 1 hour each. No coding background needed.\n\nHow ",
-   "views": 73,
-   "reach": 0,
-   "saved": 2,
+   "views": 1254,
+   "reach": 819,
+   "saved": 34,
    "shares": 0,
-   "total_interactions": 3
+   "total_interactions": 69
   },
   {
    "id": "17871165912677597",
    "permalink": "https://www.instagram.com/reel/DhQ8nUDv8Lh/",
    "timestamp": "2026-12-22T20:48:40+0000",
-   "like_count": 1184,
-   "comments_count": 593,
+   "like_count": 1190,
+   "comments_count": 601,
    "media_product_type": "REELS",
    "caption": "Google, OpenAI, Anthropic and IBM all give out AI badges for FREE 🏅\nAll 4 fit in one weekend: 45 min + 70 min + 2.5 hour",
-   "views": 52241,
-   "reach": 41738,
-   "saved": 2633,
+   "views": 52511,
+   "reach": 41819,
+   "saved": 2644,
    "shares": 640,
-   "total_interactions": 5090
+   "total_interactions": 5116
   },
   {
    "id": "18120985355030740",
@@ -160,8 +160,8 @@
    "comments_count": 12,
    "media_product_type": "REELS",
    "caption": "If you use Claude Code without these 5 free plugins, you're doing double the work 🔌 Save this 🔖\n1. Claude Mem: memory ac",
-   "views": 2786,
-   "reach": 2324,
+   "views": 2789,
+   "reach": 2327,
    "saved": 124,
    "shares": 33,
    "total_interactions": 210
@@ -188,8 +188,8 @@
    "comments_count": 19,
    "media_product_type": "REELS",
    "caption": "I made ChatGPT 6.3 Astra and Claude fight over one raw video 🎬\nSame clip. Same brief. Same style pack. One shot each, ze",
-   "views": 1741,
-   "reach": 1378,
+   "views": 1742,
+   "reach": 1380,
    "saved": 22,
    "shares": 10,
    "total_interactions": 78
@@ -198,15 +198,15 @@
    "id": "18119224061140038",
    "permalink": "https://www.instagram.com/reel/Dg9Y66ZNMdp/",
    "timestamp": "2026-12-15T06:31:26+0000",
-   "like_count": 2041,
+   "like_count": 2042,
    "comments_count": 1277,
    "media_product_type": "REELS",
    "caption": "Anthropic just released 11 free courses for a job that pays $200K–$300K a year 👀\nThe job: Forward Deployed Engineer (FDE",
-   "views": 74611,
+   "views": 74637,
    "reach": 60891,
-   "saved": 4994,
+   "saved": 4995,
    "shares": 948,
-   "total_interactions": 9299
+   "total_interactions": 9301
   },
   {
    "id": "17930225979200350",
@@ -216,7 +216,7 @@
    "comments_count": 39,
    "media_product_type": "REELS",
    "caption": "4 tools give you FREE AI videos every day 🎬\n4 AI video tools hand out free credits every single day:\n① 50 credits a day ",
-   "views": 2220,
+   "views": 2224,
    "reach": 1744,
    "saved": 59,
    "shares": 19,
@@ -496,7 +496,7 @@
    "comments_count": 654,
    "media_product_type": "REELS",
    "caption": "No extra cost, just your Claude.\nComment PROMPT and I'll DM you the prompt file\n\n#claudeai #aianimation #contentcreator ",
-   "views": 25927,
+   "views": 25928,
    "reach": 19004,
    "saved": 1067,
    "shares": 463,
