@@ -1,0 +1,64 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.3,
+ "style": "Young charismatic tech creator telling his best friend unbelievable news. Line 1: serious, slow, weight on the number, then 'a year!' disbelief. 'ZERO' is a huge delighted punch. 'They just put it online. For everyone.' is warm awe. The five things you'll learn are quick, crisp, rising in excitement like a movie trailer. 'when it's wrong' is a sly half-whisper. 'Nine classes...' is snappy and confident. The ending is triumphant with a real grin. Natural, clear, never robotic, small pauses only.",
+ "takes": [
+  {
+   "name": "class1",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  },
+  {
+   "name": "class2",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "Stanford costs sixty-seven thousand dollars… a year!"
+  ],
+  [
+   "maddie",
+   "But its newest AI class? ZERO!"
+  ],
+  [
+   "maddie",
+   "They just put it online. For everyone."
+  ],
+  [
+   "maddie",
+   "You'll learn how AI really thinks."
+  ],
+  [
+   "maddie",
+   "How to write prompts that work."
+  ],
+  [
+   "maddie",
+   "How to build your own agents."
+  ],
+  [
+   "maddie",
+   "How to make apps, just by describing them."
+  ],
+  [
+   "maddie",
+   "And how to catch AI… when it's wrong."
+  ],
+  [
+   "maddie",
+   "Nine classes. About one hour each. No coding background. No entrance exam."
+  ],
+  [
+   "maddie",
+   "Comment CLASS, or send me this reel, and I'll send you all nine. Plus the homework. Free!"
+  ],
+  [
+   "maddie",
+   "And follow… class starts tonight."
+  ]
+ ]
+}

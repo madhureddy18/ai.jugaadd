@@ -1,0 +1,64 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.3,
+ "style": "Young charismatic tech creator showing his best friend a magic trick. Line 1 is a bold, urgent command. 'A tiny city' is playful and curious. 'Draft one… boring' is flat, dry, deadpan funny. 'Draft two!' is surprised and excited. 'Draft THREE!' is a huge, thrilled shout of awe. 'The trick?' is a conspiratorial half-whisper. 'like a picky expert' is amused. The steps are quick and crisp. The ending is triumphant with a real grin. Natural, clear, never robotic, small pauses only.",
+ "takes": [
+  {
+   "name": "draft1",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  },
+  {
+   "name": "draft2",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "Stop accepting AI's first answer!"
+  ],
+  [
+   "maddie",
+   "Watch. One idea. A tiny city."
+  ],
+  [
+   "maddie",
+   "Draft one… boring."
+  ],
+  [
+   "maddie",
+   "Now add one sentence… Draft two!"
+  ],
+  [
+   "maddie",
+   "Say it again… Draft THREE!"
+  ],
+  [
+   "maddie",
+   "The trick? Make AI judge its own work, like a picky expert."
+  ],
+  [
+   "maddie",
+   "Find the worst part. Fix it. Then go again."
+  ],
+  [
+   "maddie",
+   "This comes from the team that makes Claude!"
+  ],
+  [
+   "maddie",
+   "Use it on your resume. Your website. Your business plan."
+  ],
+  [
+   "maddie",
+   "Comment DRAFT, or send me this reel, and I'll send you the exact prompt. Free!"
+  ],
+  [
+   "maddie",
+   "And follow… because draft one is never the best one."
+  ]
+ ]
+}
