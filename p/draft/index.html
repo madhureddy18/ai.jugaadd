@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Never accept draft one: the prompt | maddiee.makess</title><meta name="description" content="The sentence that makes AI judge and fix its own work, plus versions for your resume, website and business plan."><style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;800&display=swap');
+*{box-sizing:border-box}body{margin:0;font:400 17px/1.55 Inter,system-ui,sans-serif}main{max-width:680px;margin:0 auto;padding:34px 16px 80px}h1{font:400 clamp(40px,12vw,74px)/.98 'Archivo Black',sans-serif;margin:0 0 14px;text-wrap:balance}h2{font:400 27px/1.12 'Archivo Black',sans-serif;margin:46px 0 10px}li{margin:8px 0}ol,ul{padding-left:22px}
+body{background:#0a0718;color:#ece6fb}h1 em{font-style:normal;color:#c9ff3d}.lead{font-size:19px;margin:0 0 22px;color:#c3b8e2}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#171030;border-radius:16px;padding:18px;margin:12px 0 0;font:400 15px/1.6 ui-monospace,Menlo,Consolas,monospace;color:#efe9ff}pre.one{font:600 19px/1.5 Inter,sans-serif;background:#c9ff3d;color:#12180a}button{font:800 17px/1 Inter,sans-serif;border:0;border-radius:999px;padding:17px 24px;cursor:pointer;background:#ece6fb;color:#0a0718;margin-top:12px}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #c9ff3d;outline-offset:3px}
+details{background:#171030;border-radius:16px;margin:10px 0;overflow:hidden}summary{cursor:pointer;list-style:none;padding:18px;font:400 21px/1 'Archivo Black',sans-serif;color:var(--c)}summary::-webkit-details-marker{display:none}details pre{margin:0;border-radius:0;background:#110b26}details button{margin:14px 18px 18px}a{color:#c9ff3d}.foot{font-size:14px;color:#a294c8;margin-top:46px}</style></head><body><main><h1>Never accept <em>draft one</em></h1><p class="lead">One sentence that makes AI judge and fix its own work before you see it. Works in ChatGPT, Claude and Gemini.</p>
+<h2>The sentence</h2><p>Paste it at the end of anything you ask.</p><pre class="one" id="a">Before you show me anything, judge your own work like a picky expert would. Find the weakest part and fix it. Then do one more full round. Show me only the final version, and tell me what is still weak or what you couldn&#x27;t check.</pre><button data-c="a">Copy the sentence</button>
+<h2>The full version</h2><p>For work that matters. Fill in the three lines at the top.</p><pre id="b">JOB: [what you want, e.g. &quot;a one-page resume for a data analyst job&quot;]
+FOR: [who will read or use it]
+GOOD MEANS: [3 things a great version must have]
+
+Work like this:
+1. Make a complete rough version first. Don&#x27;t polish yet.
+2. Look at it as a picky expert in this field who has seen a thousand of these. List the 3 weakest things, worst first. Be specific.
+3. Fix the worst one properly. Then fix the other two.
+4. Treat that as draft two, not the finish. Judge it again with fresh eyes, as if someone else made it, and do one more full round.
+5. Stop after two rounds.
+
+Never invent facts, numbers or experience to make it look better. If something is missing, ask me or mark it [NEEDED].
+
+At the end give me:
+- the final version
+- what you changed in each round, in one line each
+- what is still weak, or what you couldn&#x27;t check</pre><button data-c="b">Copy the full prompt</button>
+<h2>Ready for your job</h2><p>Tap one to open it.</p><details style="--c:#ffd34d"><summary>Resume</summary><pre id="r0">Here is my resume and the job post.
+
+Rewrite my resume for this job. Then judge it as a recruiter who gives each resume ten seconds: what would make you skip me? Fix the worst reason first, then judge it once more.
+
+Use only things that are true in my original. If a number would help and I haven&#x27;t given one, ask me for it.
+
+Show me the final resume, and the one line you still think is weak.
+
+MY RESUME: [paste]
+THE JOB: [paste]</pre><button data-c="r0">Copy</button></details><details style="--c:#ff7ac0"><summary>Website</summary><pre id="r1">Build a one-page website for [business], for [who visits].
+
+When it works, open it and look at it like a first-time visitor on a phone. What is confusing, ugly or slow? List the 3 worst things. Fix them, then look again and do one more round.
+
+Check every button and link. Use my real text only, and mark anything missing as [NEEDED].
+
+At the end, tell me what is still weak and what you couldn&#x27;t test.</pre><button data-c="r1">Copy</button></details><details style="--c:#5ff0b0"><summary>Business plan</summary><pre id="r2">Write a two-page plan for this idea: [idea].
+
+Then read it as an investor who wants to say no. What are the 3 biggest holes? Fix what you can. For anything that depends on a guess, label it as a guess and tell me how to check it cheaply this week.
+
+Do one more round, then stop.
+
+Show me the final plan, and the single biggest risk that is still open.</pre><button data-c="r2">Copy</button></details>
+<h2>Good to know</h2><ul><li>Two rounds is usually enough. More rounds take longer and use more of your plan, and the changes get smaller.</li><li>AI can miss its own mistakes. Check names, numbers and dates yourself.</li><li>In Claude Code, add: "Have a fresh subagent do the judging." A helper that didn't make the work tends to spot more.</li><li>The idea comes from a guide by the team that makes Claude: <a href="https://claude.dev/blog/getting-the-most-out-of-opus-5-6/">Getting the most out of Opus 5.6</a>. These prompts are my own version of it.</li><li>The city in the reel is an animation that shows the idea. Your results will depend on what you ask for.</li></ul><p class="foot">Made by <a href="https://instagram.com/maddiee.makess">@maddiee.makess</a></p></main><script>document.querySelectorAll('button[data-c]').forEach(b=>b.onclick=async()=>{const e=document.getElementById(b.dataset.c),o=b.textContent;try{await navigator.clipboard.writeText(e.textContent)}catch(_){const r=document.createRange();r.selectNodeContents(e);const s=getSelection();s.removeAllRanges();s.addRange(r);document.execCommand('copy')}b.textContent='Copied ✓';setTimeout(()=>b.textContent=o,1600)})</script></body></html>

@@ -1,0 +1,7 @@
+RAW='raw1.wav';TEMPO=1.04;TAIL=.75
+SEG=[('hook',0,2.72,.12,'cost'),('hook',3.15,3.80,.14,'year'),('zero',4.33,5.74,.42,'but'),('zero',6.01,6.64,.24,'zero'),('open',7.27,8.28,.95,'online'),('open',8.50,9.04,.18,'everyone'),
+('learn',9.76,11.62,.62,'think'),('learn',12.21,13.48,.34,'prompts'),('learn',14.16,15.49,.36,'agents'),('learn',16.13,18.09,.38,'apps'),('learn',18.58,20.0,.36,'catch'),('learn',20.44,21.08,.26,'wrong'),
+('nine',21.74,22.47,.62,'nine'),('nine',22.68,23.82,.16,'hour'),('nine',24.33,25.42,.26,'nocode'),('nine',25.65,26.68,.18,'noexam'),
+('cta',27.43,29.30,.55,'comment'),('cta',29.59,30.79,.14,'all9'),('cta',31.39,32.15,.22,'hw'),('cta',32.54,32.84,.24,'free'),('follow',33.50,34.08,.95,'follow'),('follow',34.35,35.32,.14,'tonight')]
+TXT=["Stanford costs *sixty-seven* *thousand* dollars…","a *year!*","But its *newest* AI class?","*ZERO!*","They just put it *online.*","For *everyone.*","You'll learn how AI *really thinks.*","How to write *prompts* that work.","How to build your own *agents.*","How to make *apps,* just by describing them.","And how to *catch* AI…","when it's *wrong.*","*Nine* classes.","About *one hour* each.","*No coding* background.","*No entrance exam.*","Comment *CLASS,* or send me this reel,","and I'll send you *all nine.*","Plus the *homework.*","*Free!*","And *follow…*","class starts *tonight.*"]
+CUES={'kw':('comment','class'),'send':('comment','or'),'thou':('cost','thousand'),'sixty':('cost','sixtyseven'),'agw':('agents','agents'),'desc':('apps','just')}
