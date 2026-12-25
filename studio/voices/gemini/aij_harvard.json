@@ -1,0 +1,64 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.3,
+ "style": "Young charismatic tech creator, hyped like a video game announcer but warm and real. Line 1 is a bold challenge, stress on 'ONE'. 'ZERO!' is a huge delighted punch. The steps are quick and rising in excitement, like clearing game levels, and 'anything you want!' is a thrilled shout. 'You have until June thirtieth' is a friendly dare. The last line is warm and triumphant. The ending is triumphant with a real grin. Natural, clear, fast-paced, never robotic, small pauses only.",
+ "takes": [
+  {
+   "name": "harvard1",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  },
+  {
+   "name": "harvard2",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "Make ONE promise for 2027!"
+  ],
+  [
+   "maddie",
+   "Take Harvard's most popular class. It costs… ZERO!"
+  ],
+  [
+   "maddie",
+   "First, you build a game."
+  ],
+  [
+   "maddie",
+   "Then, Python."
+  ],
+  [
+   "maddie",
+   "Then, databases."
+  ],
+  [
+   "maddie",
+   "Then, your own website."
+  ],
+  [
+   "maddie",
+   "And then… anything you want!"
+  ],
+  [
+   "maddie",
+   "Eleven weeks. No experience needed. And a free certificate!"
+  ],
+  [
+   "maddie",
+   "You have until June thirtieth."
+  ],
+  [
+   "maddie",
+   "Comment HARVARD, or send me this reel, and I'll send you the link, and a week by week plan. Free!"
+  ],
+  [
+   "maddie",
+   "And follow… see you in 2027!"
+  ]
+ ]
+}

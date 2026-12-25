@@ -1,0 +1,68 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.3,
+ "style": "Young charismatic tech creator sharing an unbelievable secret with his best friend. Line 1 is bold and instantly gripping. 'For FREE!' is a huge delighted punch. 'Let's go inside!' is an adventurous shout, like jumping off a cliff. The five things are quick, crisp and rising, like a movie trailer, and 'create!' is pure awe. 'and you get a certificate!' is proud. The ending is triumphant with a real grin. Natural, clear, fast-paced, never robotic, small pauses only.",
+ "takes": [
+  {
+   "name": "chip1",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  },
+  {
+   "name": "chip2",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "ChatGPT runs on chips like this one!"
+  ],
+  [
+   "maddie",
+   "And the company that makes them… will teach you AI. For FREE!"
+  ],
+  [
+   "maddie",
+   "Let's go inside!"
+  ],
+  [
+   "maddie",
+   "What AI really is."
+  ],
+  [
+   "maddie",
+   "How machines learn."
+  ],
+  [
+   "maddie",
+   "How they see."
+  ],
+  [
+   "maddie",
+   "How they talk."
+  ],
+  [
+   "maddie",
+   "And how they create!"
+  ],
+  [
+   "maddie",
+   "Three hours, nineteen minutes. No experience needed."
+  ],
+  [
+   "maddie",
+   "Pass one quiz… and you get a certificate!"
+  ],
+  [
+   "maddie",
+   "Comment CHIP, or send me this reel, and I'll send you the link. Free!"
+  ],
+  [
+   "maddie",
+   "And follow… we're going deeper."
+  ]
+ ]
+}

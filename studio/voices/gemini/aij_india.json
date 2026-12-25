@@ -1,0 +1,56 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.3,
+ "style": "Young charismatic Indian tech creator, bursting with excitement, telling his best friend unbelievable news in a noisy street. Line 1: big dramatic announcement, 'FREE' is a delighted shout. 'And most people still don't know' is a surprised half-whisper. 'Hop in!' is a playful shout from a vehicle. The languages are quick, proud and rhythmic, pronounced the Indian way. 'No coding. No entrance test. No fees.' is snappy like a street vendor. 'official certificate!' is proud. The last line is cheeky and warm. The ending is triumphant with a real grin. Natural, clear, fast-paced, never robotic, small pauses only.",
+ "takes": [
+  {
+   "name": "india1",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  },
+  {
+   "name": "india2",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "The Government of India… has a FREE AI course!"
+  ],
+  [
+   "maddie",
+   "And most people still don't know."
+  ],
+  [
+   "maddie",
+   "Hop in!"
+  ],
+  [
+   "maddie",
+   "Four and a half hours. Shorter than two movies!"
+  ],
+  [
+   "maddie",
+   "Telugu. Hindi. Tamil. Eleven Indian languages!"
+  ],
+  [
+   "maddie",
+   "No coding. No entrance test. No fees."
+  ],
+  [
+   "maddie",
+   "And you get an official certificate!"
+  ],
+  [
+   "maddie",
+   "Comment INDIA, or send me this reel, and I'll send you the link. Free!"
+  ],
+  [
+   "maddie",
+   "And follow… then send this to the family group!"
+  ]
+ ]
+}
