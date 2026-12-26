@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T20:37+05:30",
+ "updated": "2026-12-26T12:12+05:30",
  "account": {
   "username": "maddiee.makess",
-  "followers_count": 1904,
+  "followers_count": 2069,
   "follows_count": 3,
   "media_count": 32,
   "id": "28220049247674020"
@@ -83,6 +83,10 @@
   [
    "2026-12-25",
    1904
+  ],
+  [
+   "2026-12-26",
+   2069
   ]
  ],
  "reels": [
@@ -90,43 +94,43 @@
    "id": "18137247691829049",
    "permalink": "https://www.instagram.com/reel/DhXww58TFfK/",
    "timestamp": "2026-12-25T12:19:52+0000",
-   "like_count": 48,
-   "comments_count": 30,
+   "like_count": 409,
+   "comments_count": 334,
    "media_product_type": "REELS",
    "caption": "Harvard's most popular class is FREE online 🎮\nEleven weeks. No experience needed. Free certificate.\n\nYou build a game, l",
-   "views": 2149,
-   "reach": 1470,
-   "saved": 48,
-   "shares": 10,
-   "total_interactions": 137
+   "views": 14173,
+   "reach": 11206,
+   "saved": 528,
+   "shares": 97,
+   "total_interactions": 1376
   },
   {
    "id": "18113786360578618",
    "permalink": "https://www.instagram.com/reel/DhXspf2shD1/",
    "timestamp": "2026-12-25T11:44:06+0000",
-   "like_count": 44,
-   "comments_count": 39,
+   "like_count": 49,
+   "comments_count": 52,
    "media_product_type": "REELS",
    "caption": "The Government of India has a FREE AI course 🛺\nAbout 4.5 hours. 11 Indian languages. No coding, no entrance test, no fee",
-   "views": 2205,
-   "reach": 1777,
-   "saved": 18,
-   "shares": 7,
-   "total_interactions": 109
+   "views": 2386,
+   "reach": 2046,
+   "saved": 23,
+   "shares": 10,
+   "total_interactions": 135
   },
   {
    "id": "18150452485505928",
    "permalink": "https://www.instagram.com/reel/DhXrSUXBZnf/",
    "timestamp": "2026-12-25T11:31:54+0000",
-   "like_count": 43,
-   "comments_count": 18,
+   "like_count": 47,
+   "comments_count": 25,
    "media_product_type": "REELS",
    "caption": "NVIDIA has a FREE AI course for beginners 💚\n3 hours 19 minutes. No experience needed. Pass one quiz and you get a certif",
-   "views": 1903,
-   "reach": 1516,
-   "saved": 28,
-   "shares": 7,
-   "total_interactions": 98
+   "views": 2146,
+   "reach": 1704,
+   "saved": 35,
+   "shares": 9,
+   "total_interactions": 118
   },
   {
    "id": "18139959097735926",
@@ -137,7 +141,7 @@
    "media_product_type": "REELS",
    "caption": "Stop accepting AI's first answer ✋\n\nAdd ONE sentence and it judges its own work like a picky expert, fixes the worst par",
    "views": 1444,
-   "reach": 1234,
+   "reach": 1236,
    "saved": 13,
    "shares": 1,
    "total_interactions": 45
@@ -146,29 +150,29 @@
    "id": "17888878749524306",
    "permalink": "https://www.instagram.com/reel/DhVUzgRz4KQ/",
    "timestamp": "2026-12-24T13:37:01+0000",
-   "like_count": 413,
-   "comments_count": 264,
+   "like_count": 420,
+   "comments_count": 274,
    "media_product_type": "REELS",
    "caption": "Stanford just put its newest AI class online for FREE 🎓\n9 classes. About 1 hour each. No coding background needed.\n\nHow ",
-   "views": 13406,
-   "reach": 11026,
-   "saved": 603,
-   "shares": 152,
-   "total_interactions": 1446
+   "views": 13938,
+   "reach": 11451,
+   "saved": 617,
+   "shares": 155,
+   "total_interactions": 1480
   },
   {
    "id": "17871165912677597",
    "permalink": "https://www.instagram.com/reel/DhQ8nUDv8Lh/",
    "timestamp": "2026-12-22T20:48:40+0000",
-   "like_count": 1272,
-   "comments_count": 645,
+   "like_count": 1303,
+   "comments_count": 663,
    "media_product_type": "REELS",
    "caption": "Google, OpenAI, Anthropic and IBM all give out AI badges for FREE 🏅\nAll 4 fit in one weekend: 45 min + 70 min + 2.5 hour",
-   "views": 55387,
-   "reach": 43458,
-   "saved": 2792,
-   "shares": 671,
-   "total_interactions": 5425
+   "views": 56430,
+   "reach": 44176,
+   "saved": 2846,
+   "shares": 685,
+   "total_interactions": 5545
   },
   {
    "id": "18120985355030740",
@@ -178,8 +182,8 @@
    "comments_count": 14,
    "media_product_type": "REELS",
    "caption": "This whole reel is code 🎬\nNo After Effects. No Blender. No CapCut.\nOne Claude skill: camera, lights, sound, all written ",
-   "views": 1311,
-   "reach": 1105,
+   "views": 1342,
+   "reach": 1117,
    "saved": 7,
    "shares": 0,
    "total_interactions": 40
@@ -192,8 +196,8 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "This F1 chase is written in code. Even the sound 🏎️🔊\nEngines, tyres, kerbs: every sound is synthesized in code. One sett",
-   "views": 1387,
-   "reach": 1263,
+   "views": 1407,
+   "reach": 1276,
    "saved": 6,
    "shares": 3,
    "total_interactions": 28
@@ -206,11 +210,11 @@
    "comments_count": 12,
    "media_product_type": "REELS",
    "caption": "If you use Claude Code without these 5 free plugins, you're doing double the work 🔌 Save this 🔖\n1. Claude Mem: memory ac",
-   "views": 2840,
-   "reach": 2360,
-   "saved": 124,
+   "views": 2863,
+   "reach": 2373,
+   "saved": 125,
    "shares": 33,
-   "total_interactions": 211
+   "total_interactions": 212
   },
   {
    "id": "17922707280539507",
@@ -220,39 +224,39 @@
    "comments_count": 17,
    "media_product_type": "REELS",
    "caption": "I stopped using Claude for my animation… switched to GPT 6.3 Astra 🎬\nThe only setup you need: one project, 3 prompts. Th",
-   "views": 1488,
-   "reach": 1320,
-   "saved": 38,
+   "views": 1516,
+   "reach": 1336,
+   "saved": 39,
    "shares": 14,
-   "total_interactions": 96
+   "total_interactions": 97
   },
   {
    "id": "18091107614708738",
    "permalink": "https://www.instagram.com/reel/Dg_9wnbBlDw/",
    "timestamp": "2026-12-16T06:31:50+0000",
-   "like_count": 25,
+   "like_count": 27,
    "comments_count": 19,
    "media_product_type": "REELS",
    "caption": "I made ChatGPT 6.3 Astra and Claude fight over one raw video 🎬\nSame clip. Same brief. Same style pack. One shot each, ze",
-   "views": 1815,
-   "reach": 1406,
-   "saved": 22,
+   "views": 1856,
+   "reach": 1428,
+   "saved": 23,
    "shares": 10,
-   "total_interactions": 77
+   "total_interactions": 80
   },
   {
    "id": "18119224061140038",
    "permalink": "https://www.instagram.com/reel/Dg9Y66ZNMdp/",
    "timestamp": "2026-12-15T06:31:26+0000",
-   "like_count": 2066,
-   "comments_count": 1293,
+   "like_count": 2083,
+   "comments_count": 1308,
    "media_product_type": "REELS",
    "caption": "Anthropic just released 11 free courses for a job that pays $200K–$300K a year 👀\nThe job: Forward Deployed Engineer (FDE",
-   "views": 75389,
-   "reach": 61314,
-   "saved": 5053,
-   "shares": 976,
-   "total_interactions": 9427
+   "views": 75927,
+   "reach": 61626,
+   "saved": 5109,
+   "shares": 981,
+   "total_interactions": 9521
   },
   {
    "id": "17930225979200350",
@@ -262,11 +266,11 @@
    "comments_count": 41,
    "media_product_type": "REELS",
    "caption": "4 tools give you FREE AI videos every day 🎬\n4 AI video tools hand out free credits every single day:\n① 50 credits a day ",
-   "views": 2326,
-   "reach": 1803,
-   "saved": 59,
+   "views": 2378,
+   "reach": 1835,
+   "saved": 60,
    "shares": 19,
-   "total_interactions": 159
+   "total_interactions": 160
   },
   {
    "id": "18103123835096421",
@@ -276,8 +280,8 @@
    "comments_count": 1,
    "media_product_type": "REELS",
    "caption": "Can someone get a SIM in YOUR name without you knowing? 😳\nOver 4 crore requests to check SIMs in people's names have alr",
-   "views": 1531,
-   "reach": 1269,
+   "views": 1559,
+   "reach": 1280,
    "saved": 10,
    "shares": 4,
    "total_interactions": 42
@@ -304,8 +308,8 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "How are people making these crazy 3D videos with AI? 🤯\nSomeone collected 703 of them on GitHub, with the exact prompt fo",
-   "views": 1347,
-   "reach": 1090,
+   "views": 1349,
+   "reach": 1091,
    "saved": 15,
    "shares": 6,
    "total_interactions": 41
@@ -514,7 +518,7 @@
    "comments_count": 39,
    "media_product_type": "REELS",
    "caption": "13 Free Claude skills for Instagram 📲\nComment SKILL and I'll DM you the link + 2-minute setup 📩\n\n#claudeskills #claudeai",
-   "views": 2540,
+   "views": 2542,
    "reach": 1974,
    "saved": 75,
    "shares": 38,
@@ -538,15 +542,15 @@
    "id": "18149511385575565",
    "permalink": "https://www.instagram.com/reel/DfjVCpqjcfW/",
    "timestamp": "2026-11-10T07:05:57+0000",
-   "like_count": 860,
+   "like_count": 859,
    "comments_count": 654,
    "media_product_type": "REELS",
    "caption": "No extra cost, just your Claude.\nComment PROMPT and I'll DM you the prompt file\n\n#claudeai #aianimation #contentcreator ",
-   "views": 25936,
+   "views": 25938,
    "reach": 19004,
    "saved": 1066,
    "shares": 463,
-   "total_interactions": 3068
+   "total_interactions": 3066
   },
   {
    "id": "17955691275316299",
