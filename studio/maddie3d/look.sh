@@ -1,0 +1,1 @@
+cd /home/claude/mad; node run.js $1 stills $2 /tmp/m1 ${3:-4} | grep -v 404; cd /tmp/m1; for f in *.jpg; do convert $f -crop 1080x1920+0+0 +repage -resize ${5:-600}x c_$f; done; montage c_*.jpg -tile ${4:-4}x -geometry +2+2 /tmp/a.jpg

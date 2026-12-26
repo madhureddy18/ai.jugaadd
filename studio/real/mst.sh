@@ -1,0 +1,2 @@
+# mst.sh reel t1,t2,.. cols px : render the Maddie frames those stills need, then the stills
+cd /home/claude/real; rm -f /tmp/miss.txt; MISS=1 python3 $1_m.py stills $2 $3 60 >/dev/null; if [ -f /tmp/miss.txt ]; then J=$(sort -u /tmp/miss.txt | awk -F: '{printf "%s:%d:%d:3,",$1,$2,$2+1}' | sed 's/,$//'); (cd /home/claude/mad && node run.js show.js seq $J /home/claude/mad/seq 0/1 | grep -v "404\|DONE"); fi; LOOSE=1 python3 $1_m.py stills $2 $3 $4

@@ -156,6 +156,8 @@ def follow(im,t,C,end,y=470):
     put(im,q[0],W/2-q[1]/2-q[2],y+52-q[3]*.64-q[2],al);h=word('@maddiee.makess','i5',38,(255,255,255));put(im,h[0],W/2-h[1]/2-h[2],y+120-h[2],al*.92);return im
 # ---- phone in hand
 _Q=None
+def warpx(q,A,fl):   # mirrored sideways only, so a shifted wrist still reaches the edge
+    B=(A@np.array([[1,0,-200],[0,1,0],[0,0,1]],np.float64))[:2].astype(np.float32);return cv2.warpAffine(cv2.copyMakeBorder(q,0,0,200,200,cv2.BORDER_REFLECT_101),B,(W,H),flags=fl,borderMode=cv2.BORDER_REPLICATE)
 def phone(bg,screen,u,scale=1.,dx=0,dy=0,rot=0,dim=1.):
     """bg 1080x1920, screen img any size (~1:2.02), u = seconds into phone clip"""
     global _Q
@@ -164,7 +166,7 @@ def phone(bg,screen,u,scale=1.,dx=0,dy=0,rot=0,dim=1.):
     P=cv2.getPerspectiveTransform(np.float32([[0,0],[w,0],[w,h],[0,h]]),q);A=np.eye(3);A[:2]=cv2.getRotationMatrix2D((W/2,H/2),rot,scale);A[0,2]+=dx;A[1,2]+=dy;A=A.astype(np.float32)
     sc=cv2.warpPerspective(screen,A@P,(W,H),flags=cv2.INTER_AREA if w>700 else cv2.INTER_LINEAR);M=np.zeros((H,W),np.uint8);qa=cv2.perspectiveTransform(q[None],A)[0];c=qa.mean(0);qe=c+(qa-c)*1.012;cv2.fillConvexPoly(M,(qe*16).astype(np.int32),255,cv2.LINE_AA,4)
     al=cv2.erode(al,np.ones((5,5),np.uint8));al=cv2.GaussianBlur(al,(0,0),1.3);g_=cv2.cvtColor(cv2.cvtColor(rgb,cv2.COLOR_BGR2GRAY),cv2.COLOR_GRAY2BGR);rgb=cv2.addWeighted(rgb,.78,g_,.22,0)
-    rg=cv2.warpAffine(rgb,A[:2],(W,H),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE);aa=cv2.warpAffine(al,A[:2],(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)
+    rg=warpx(rgb,A,cv2.INTER_CUBIC);aa=warpx(al,A,cv2.INTER_LINEAR)
     # remove tracking mark
     mk=np.zeros((H,W),np.uint8);p=cv2.perspectiveTransform(np.float32([[[w*.5,h*.135]]]),A@P)[0][0];cv2.circle(mk,(int(p[0]),int(p[1])),int(62*scale),255,-1);aa=np.where(mk>0,0,aa).astype(np.uint8)
     f=bg.astype(np.float32);sh=cv2.resize(cv2.GaussianBlur(cv2.resize(np.maximum(aa,M),(W//8,H//8)),(0,0),9),(W,H)).astype(np.float32)[...,None]/255;f*=1-.42*sh;m=M[...,None].astype(np.float32)/255;f=f*(1-m)+sc*m;a=aa[...,None].astype(np.float32)/255;f=f*(1-a)+rg*dim*a;return np.clip(f,0,255).astype(np.uint8)

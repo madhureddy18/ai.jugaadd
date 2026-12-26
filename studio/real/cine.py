@@ -52,3 +52,10 @@ def ui(M,C,n):
     f=M.f;f(C['comment']-.05,sw(.3),.25)
     for i in range(n):f(C['kw']-.08+i*.42/n,tick(),.5)
     f(C['kw']+.62,tap(),.8);f(C['kw']+.68,bell(81),.16);f(C['send']-.03,tap(),.45)
+def ripp(d=1.3):    # glass turning to water
+    t=tt(d);o=np.zeros(len(t))
+    for i,f in enumerate((420,560,690,880,1120)):
+        s=i*.07;q=(t>s)*np.exp(-np.maximum(t-s,0)*5.5);o+=np.sin(2*np.pi*(f*t+18*np.sin(2*np.pi*5.5*t)/5.5))*q*(.5-.06*i)
+    return o+bp(ns(len(t)),1800,6000)*np.exp(-t*4)*.18
+def fwip(d=.28):t=tt(d);u=t/d;return bp(ns(len(t)),700,5200)*np.sin(np.pi*u)**3
+def mum(n,d=1.6):t=tt(d);return (np.sin(2*np.pi*m2f(n)*t)+.4*np.sin(2*np.pi*m2f(n+7)*t+1))*env(t,d,.35,.7)
