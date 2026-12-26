@@ -1,0 +1,35 @@
+import sys;sys.path.insert(0,'/home/claude/real');from groove import *
+M=Mix('/home/claude/real/school');C=M.C;D=M.D;f=M.f
+groove(M,96,[[45,57,60,64,71],[41,57,60,65,69],[48,55,60,64,67],[43,55,59,62,69]],0,D-.02,swing=.12,arp=.55,pad_=.75,off=[(16.75,18.95),(C['free2']-.1,C['free2']+.5)])
+f(0,sub(2.2,38),1.);f(0,crash(1.6),.10);f(.02,brass([45,52,57,64],.9,1800),.35);z=tt(2.0);f(.1,bp(ns(len(z)),900,3200)*(np.sin(2*np.pi*22*z)>.2)*env(z,2.,.1,.3),.05)
+f(.75,bell(88),.2);cutw(M,2.05,.4,.4)
+for i in range(14):f(1.95+i*.05,fwip(.16),.12,.8*np.sin(i*2.4))
+hit(M,2.6,79);f(4.8,rise(.25),.2);f(4.98,thud(),1.);f(5.0,bell(91),.35);coins(M,5.0,.4,8)
+cutw(M,5.85);
+for i in range(20):f(5.95+.028*i,pop(300+26*i),.16,.8*np.sin(i))
+f(7.1,rise(.35),.3);f(7.46,boom(1.2),.55);f(7.48,bell(88),.4);f(7.5,crash(1.4),.12);coins(M,7.5,.6,12)
+cutw(M,8.2);f(8.95,clunk(260),.7);m=C['money'];f(m-1.,rise(1.05),.35);coins(M,m-.05,.8,26,.10)
+for i in range(18):f(m+.75*(i/18),tick(),.3)
+f(m+.74,boom(1.4),.5);f(m+.74,bell(88),.4);f(m+.8,shim(1.2),.25)
+cutw(M,12.1);hit(M,12.85,76);f(C['lessons']-.15,fwip(.3),.4)
+for i in range(20):f(C['lessons']+.08+i*.055,pop(380+34*i),.22,.6*np.sin(i));
+f(C['lessons']+1.4,thud(),.7);f(C['lessons']+1.4,bell(86),.25)
+for i in range(12):f(C['hours']+i*.07,tick(),.35)
+f(C['hours']+.88,bell(91),.3)
+f(16.62,sw(.4),.4);f(17.49,clunk(330),1.2);f(17.50,zap(1400),.35);f(17.52,fwip(.4),.7);f(17.72,shutter(),.8)
+c=C['color'];f(c+.1,shim(.9),.5);f(c+.22,pad([64,67,71,76],.7,4000),.25);f(c+.2,sw(.55),.3)
+s=C['sound'];f(s+.02,bassn(m2f(33),.75),.55);f(s+.03,boom(.9,40),.6)
+for i in range(6):f(s+.05+i*.13,pluck(m2f([69,72,76,79,81,84][i]),.3,5000),.3,.6*np.sin(i*2))
+v=C['vfx'];f(v-.05,zap(700),.35);f(v+.1,rise(.38),.4);f(v+.47,boom(1.6,32),.8);f(v+.46,shim(1.4),.4)
+cutw(M,21.);
+for i in range(4):f(21.66+.26*i,pop(620+60*i),.35)
+f(C['free2']+.16,thud(),.9);f(C['free2']+.18,bell(90),.35);f(C['cert']-.05,sw(.6),.5);f(C['cert']+.5,brass([57,64,69,73],1.1,3000),.4);f(C['cert']+.55,clunk(240),.6);f(C['cert']+.6,crash(1.4),.12);coins(M,C['cert']+.6,.6,10)
+cutw(M,24.9);
+for k,n in(('claude',76),('gpt',81)):f(C[k]-.2,fwip(.3),.4);f(C[k]+.12,clunk(300),.75);f(C[k]+.16,zap(1100),.18);f(C[k]+.16,bell(n),.22)
+typing(M,C['type'],.62,20);t=C['moves']+.12;f(t-.12,tap(),.8);f(t,sw(.5),.6)
+for i in range(4):f(t+.08+.1*i,clunk(260+40*i),.55)
+f(t+.5,bell(88),.4);f(t+.5,sub(1.2,42),.6)
+cutw(M,30.3)
+for i in range(20):f(30.5+1.35*i/20,pluck(m2f(60+[0,2,4,7,9][i%5]+12*(i//5)*.5//1),.2,4500),.17,.5*np.sin(i))
+ui(M,C,6);f(C['comment']-.05,thud(),.6);cutw(M,34.3,.4,.4);f(C['follow']+.62,tap(),.9);f(C['follow']+.64,bell(88),.35);coins(M,C['follow']+.65,.4,7);f(D-.55,rise(.55),.35)
+M.out(.105,.36)

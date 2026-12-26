@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChatGPT as your video editor: 4 prompts</title>
+<meta name="description" content="The four prompts from the reel, word for word, to let ChatGPT watch your video and tell you what to fix.">
+<style>
+:root{--bg:#0c0c12;--card:#16161f;--ink:#f3f3f8;--mute:#a4a4ba;--red:#19e08c;--grn:#36e27a;--y:#ffd34a;--org:#ff8a3d;--line:rgba(25,224,140,.28)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:680px;margin:0 auto;padding:0 16px 60px}
+.hero{padding:34px 4px 10px}.hero h1{margin:0 0 6px;font-size:clamp(28px,8vw,40px);line-height:1.1;color:var(--red)}.hero p{margin:0;color:var(--mute)}
+.rule{background:rgba(54,226,122,.1);border:1px solid rgba(54,226,122,.5);border-radius:14px;padding:12px 14px;margin:18px 0}
+.warn{background:rgba(255,138,61,.1);border:1px solid rgba(255,138,61,.55);border-radius:14px;padding:12px 14px;margin:18px 0}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px 12px;margin:12px 0}
+.card h2{margin:0 0 8px;font-size:18px;padding-right:34px}.num{position:absolute;top:12px;right:14px;color:var(--y);font-weight:800}
+.card ul,.card ol{margin:6px 0 8px;padding-left:20px}.card li{margin:5px 0}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid rgba(255,255,255,.08);padding:7px 4px;text-align:left;vertical-align:top}th{color:var(--mute);font-weight:600}
+.free{color:var(--grn);font-weight:700}.part{color:var(--org);font-weight:700}
+.foot{color:var(--mute);font-size:13px;margin-top:22px}a{color:var(--y)}
+.pr{position:relative;background:#0a0a10;border:1px solid var(--line);border-radius:12px;padding:12px 14px 46px;margin:10px 0;white-space:pre-wrap;font:14px/1.55 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+.cp{position:absolute;right:10px;bottom:8px;background:var(--y);color:#111;border:0;border-radius:9px;padding:8px 14px;font:700 13px system-ui}</style></head>
+<body><main>
+<div class="hero"><p>🎬 from @maddiee.makess</p><h1>All 4 prompts, word for word</h1><p>Copy them in order, in one chat.</p></div>
+<div class="card"><h2>Before you start</h2>
+<ol><li>You need a paid ChatGPT plan (Plus, Pro, Business or Enterprise).</li><li>Open <b>Work</b> in ChatGPT and pick <b>GPT-6.3 Astra</b>.</li><li>Upload your video as MP4 or WebM, up to 512 MB. If it is bigger, export a smaller copy.</li><li>Send the four prompts one by one, in the same chat.</li></ol></div>
+<div class="card"><h2>Prompt 1: where would you stop watching?</h2>
+<div class="pr">Watch this whole video like a stranger scrolling on their phone. You do not know me and you do not care about me. Tell me the exact second you would stop watching, and why. Then list the next 3 weakest moments with their times. For each one say what I was doing on screen, what I was saying, and how to fix it. Be honest, not nice.</div></div>
+<div class="card"><h2>Prompt 2: which parts should I cut?</h2>
+<div class="pr">Make a cut list for this video. Find every pause longer than half a second, every repeated idea, every &quot;um&quot;, every moment where my face or energy drops, and anything that does not help the main point. Give me a table: start time, end time, what happens, cut or keep, and why. At the end, tell me how long the video will be after the cuts.</div></div>
+<div class="card"><h2>Prompt 3: find my best line and make it the hook</h2>
+<div class="pr">Find the 3 strongest lines I say in this video, with their exact times. For each, tell me why a stranger would stop for it. Pick the best one and rebuild my first 3 seconds around it: what I say, what is on screen, and the first text people see. Then give me the new order of the whole video using times from the original.</div></div>
+<div class="card"><h2>Prompt 4: captions with exact times</h2>
+<div class="pr">Write captions for the final version, using the cuts above. Maximum 4 words on screen at a time. Keep my own words and my way of speaking. Mark one word in each line to highlight. Give me the result as an SRT file I can import into my editing app, and list any word you were not sure about.</div></div>
+<div class="card"><h2>Then finish it</h2>
+<p>Open the cut list in the app you already use, make the cuts, import the SRT file, and check the captions once with your own eyes.</p><p>Bonus prompt for next time:</p><div class="pr">Based on everything you saw, write 5 rules for my next video. Only things I actually did wrong or right in this one.</div></div>
+<div class="warn"><b>Good to know:</b> it can miss very quick moments and small text, and its times can be off by a little, so check each cut before you make it. It gives advice, it can't promise views. Don't upload private videos of other people without asking them.</div>
+<p class="foot">Made by @maddiee.makess · Checked 26 Dec 2026 on OpenAI's help pages.</p>
+</main><script>document.querySelectorAll('.pr').forEach(function(d){var t=d.textContent,b=document.createElement('button');b.className='cp';b.textContent='Copy';b.onclick=function(){function ok(){b.textContent='Copied ✓';setTimeout(function(){b.textContent='Copy'},1500)}if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,sel);else sel();function sel(){var r=document.createRange();r.selectNodeContents(d.firstChild);var s=getSelection();s.removeAllRanges();s.addRange(r)}};d.appendChild(b)})</script></body></html>

@@ -61,6 +61,7 @@ export const EX={
  ask:{browOuterUpLeft:.85,browInnerUp:.6,browDownRight:.2,mouthSmileLeft:.35,mouthSmileRight:.35,eyeWideLeft:.3,eyeWideRight:.2},
  soft:{browInnerUp:.6,mouthSmileLeft:.35,mouthSmileRight:.35,eyeWideLeft:.15,eyeWideRight:.15},
 };
+export const FX={calm:{smile:.45},smile:{smile:.85,up:.15},grin:{smile:1,up:.35,open:.42},wow:{up:1,wide:1,open:.35,smile:.1},smug:{smile:.8,upL:1,squint:.35,frown:.12},serious:{smile:.1,frown:.45,squint:.2},ask:{smile:.5,upL:1.1,up:.25},soft:{smile:.55,up:.55},bored:{smile:0,squint:.9,frown:.0,worry:.35},sad:{smile:0,worry:1,squint:.25},wink:{smile:1,bL:1,upR:.9},think:{smile:.2,upR:1,squint:.4}};
 const VOWEL=new Set(['aa_02','aa_ah_ax_01','ao_03','aw_09','ay_11','ey_eh_uh_04','er_05','y_iy_ih_ix_06','ow_08','oy_10','w_uw_07']);
 export function speech(D,t){const o={};const env=(D.env[Math.floor(t*30)]||0)*(1-(t*30%1))+(D.env[Math.floor(t*30)+1]||0)*(t*30%1);let sum=0;for(const[n,a,b]of D.v){const c=(a+b)/2-.03,h=(b-a)/2+.045;const x=Math.abs(t-c)/h;if(x>=1)continue;const w=(1-x*x)*(1-x*x)*(VOWEL.has(n)?1:n==='p_b_m_21'||n==='f_v_18'?1.35:.75);o[n]=(o[n]||0)+w;sum+=w}
  const k=sum>1?1/sum:1,g=.55+.5*cl(env*1.1);for(const n in o)o[n]*=k*g*(D.lip||1);const bil=(o['p_b_m_21']||0);o.jawOpen=(o.jawOpen||0)+cl(env-.25)*.16*(1-cl(bil*1.4))*(sum>.05?1:0);return[o,env,cl(sum)]}
@@ -88,9 +89,14 @@ export function perform(G,D,sh,t){const{M,cam}=G;const n=(k,d)=>sh[k]||[[0,d]];
   const P=M.pose({hip:sh.hip,spine:[body[0]+.02*env,body[1]+by*.5,body[2]+.02*N(t*.9,41)*life],chest:[chest[0]+.03*hit*life,chest[1]+by*.5,chest[2]],head:H,armL:aL,armR:aR,legL,legR,breath:Math.sin(t*1.9)*.8});
   // eyes take the rest
   const hq=P.wq('head'),loc=de.clone().applyQuaternion(hq.invert());let[ey,ep]=yp(loc);const sc=.018*Math.sign(Math.sin(t*3.1+Math.sin(t*7)));M.b.eyeL.quaternion.setFromEuler(new T.Euler(cl(ep,-.38,.38),cl(ey+sc,-.55,.55)-.03,0,'YXZ'));M.b.eyeR.quaternion.setFromEuler(new T.Euler(cl(ep,-.38,.38),cl(ey+sc,-.55,.55)+.03,0,'YXZ'));
-  const ex=track((sh.ex||[[0,'calm']]).map(k=>[k[0],typeof k[1]==='string'?EX[k[1]]:k[1],k[2]||.26]),t,mO);const m=Object.assign({},ex);const smk=1-.25*talk;for(const k of['mouthSmileLeft','mouthSmileRight','mouthUpperUpLeft','mouthUpperUpRight'])if(m[k])m[k]*=smk;
+  const ex=track((sh.ex||[[0,'calm']]).map(k=>[k[0],typeof k[1]==='string'?(EX[k[1]]||EX.calm):k[1],k[2]||.26]),t,mO);const m=Object.assign({},ex);const smk=1-.25*talk;for(const k of['mouthSmileLeft','mouthSmileRight','mouthUpperUpLeft','mouthUpperUpRight'])if(m[k])m[k]*=smk;
   for(const k in lip)m[k]=(m[k]||0)*(k==='jawOpen'?1-talk:1)+lip[k];const bl=Math.max(blinkAt(t+(sh.seed||0),1.3+(sh.seed||0)%3),sh.blink?sh.blink(t):0),lid=cl(ep*.5,-.1,.25);for(const s of['Left','Right']){m['eyeBlink'+s]=cl(Math.max(bl,(m['eyeBlink'+s]||0)+lid),0,1);if(m['eyeWide'+s])m['eyeWide'+s]*=1-bl;m['browOuterUp'+s]=(m['browOuterUp'+s]||0)+.22*hit*life;}m.browInnerUp=(m.browInnerUp||0)+.25*hit*life;
-  M.morph({});M.face(sh.face||{smile:1});
+  M.morph({});
+  // his own simple face, driven by the words
+  const g=n=>lip[n]||0,OPN={aa_02:.95,aa_ah_ax_01:.62,ao_03:.72,aw_09:.82,ay_11:.80,ey_eh_uh_04:.52,er_05:.36,y_iy_ih_ix_06:.32,ow_08:.55,oy_10:.62,w_uw_07:.26,h_12:.38,r_13:.26,l_14:.34,s_z_15:.17,sh_ch_jh_zh_16:.24,th_dh_17:.24,f_v_18:.10,d_t_n_19:.20,k_g_ng_20:.30,p_b_m_21:0},WDT={y_iy_ih_ix_06:1,ey_eh_uh_04:.7,ay_11:.6,s_z_15:.6,aa_ah_ax_01:.3,d_t_n_19:.3},RND={w_uw_07:1,ow_08:.85,oy_10:.6,ao_03:.45,sh_ch_jh_zh_16:.5,r_13:.4,aw_09:.3,er_05:.3};
+  let op=0,wd=0,rn=0;for(const k in OPN){op+=g(k)*OPN[k];wd+=g(k)*(WDT[k]||0);rn+=g(k)*(RND[k]||0)}op=cl(op*(.72+.50*env)*1.05,0,1);
+  const e2=track((sh.ex||[[0,'calm']]).map(k=>[k[0],typeof k[1]==='string'?FX[k[1]]:k[1],k[2]||.24]),t,mO);
+  M.face({open:Math.max(op,(e2.open||0)*(1-talk)),wd,rnd:rn,smile:(e2.smile||0)*(1-.45*talk),up:(e2.up||0)+.30*hit*life,upL:e2.upL,upR:e2.upR,frown:e2.frown,worry:e2.worry,wide:e2.wide,squint:e2.squint,bL:e2.bL,bR:e2.bR,blink:bl});
   // secondary motion
   const w=sh.wind?sh.wind(t):0;M.U.uT.value=t;M.U.uWind.value=w;M.U.uLag.value.set(-.10*N(t*1.6+.2,51)*fl-(hd[1]||0)*.05,.10*fl*(.5+.5*N(t*1.3,52))+nod*.8,0);
   const sx=p=>{const q=p.applyMatrix4(M.G.matrixWorld).project(cam);return[Math.round((q.x*.5+.5)*10800)/10,Math.round((.5-q.y*.5)*19200)/10]};cam.updateMatrixWorld();window.META={tL:sx(P.W.tipL()),tR:sx(P.W.tipR()),wL:sx(P.wp('wrist.L')),wR:sx(P.wp('wrist.R')),hd:sx(V(0,8.1,.4)),rt:sx(P.wp('root'))};

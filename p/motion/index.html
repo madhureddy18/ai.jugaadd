@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude motion design: the free skill + 5 prompts</title>
+<meta name="description" content="The free video skills for Claude and the five prompts from the reel, ready to copy.">
+<style>
+:root{--bg:#0c0c12;--card:#16161f;--ink:#f3f3f8;--mute:#a4a4ba;--red:#ff7a3d;--grn:#36e27a;--y:#ffd34a;--org:#ff8a3d;--line:rgba(255,122,61,.30)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:680px;margin:0 auto;padding:0 16px 60px}
+.hero{padding:34px 4px 10px}.hero h1{margin:0 0 6px;font-size:clamp(28px,8vw,40px);line-height:1.1;color:var(--red)}.hero p{margin:0;color:var(--mute)}
+.rule{background:rgba(54,226,122,.1);border:1px solid rgba(54,226,122,.5);border-radius:14px;padding:12px 14px;margin:18px 0}
+.warn{background:rgba(255,138,61,.1);border:1px solid rgba(255,138,61,.55);border-radius:14px;padding:12px 14px;margin:18px 0}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px 12px;margin:12px 0}
+.card h2{margin:0 0 8px;font-size:18px;padding-right:34px}.num{position:absolute;top:12px;right:14px;color:var(--y);font-weight:800}
+.card ul,.card ol{margin:6px 0 8px;padding-left:20px}.card li{margin:5px 0}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid rgba(255,255,255,.08);padding:7px 4px;text-align:left;vertical-align:top}th{color:var(--mute);font-weight:600}
+.free{color:var(--grn);font-weight:700}.part{color:var(--org);font-weight:700}
+.foot{color:var(--mute);font-size:13px;margin-top:22px}a{color:var(--y)}
+.pr{position:relative;background:#0a0a10;border:1px solid var(--line);border-radius:12px;padding:12px 14px 46px;margin:10px 0;white-space:pre-wrap;font:14px/1.55 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+.cp{position:absolute;right:10px;bottom:8px;background:var(--y);color:#111;border:0;border-radius:9px;padding:8px 14px;font:700 13px system-ui}</style></head>
+<body><main>
+<div class="hero"><p>🎬 from @maddiee.makess</p><h1>The free skill + all 5 prompts</h1><p>Copy them in order. Change only the parts in [BRACKETS].</p></div>
+<div class="card"><h2>What you need</h2>
+<ul><li>A paid Claude plan (Claude Code is not on the free plan). In the app, pick <b>Opus 5.6</b>.</li><li>A computer with <b>Node.js 22</b> or newer. HyperFrames also needs <b>FFmpeg</b>.</li><li>Claude makes the video by writing code, then turns it into an MP4. You don't have to read the code.</li></ul></div>
+<div class="card"><h2>Step 1: give it the free skill</h2>
+<p>Pick one. Open a terminal in an empty folder and paste.</p><p><b>HyperFrames</b> (free and open source, Apache 2.0, good for text, logos and product videos):</p><div class="pr">claude plugin marketplace add heygen-com/hyperframes
+claude plugin install hyperframes@hyperframes</div><p><b>Remotion</b> (free for one person and for teams of up to 3, bigger companies need a license):</p><div class="pr">npx skills add remotion-dev/skills</div><p>Then start Claude Code in that folder and send prompt 1.</p><div class="pr">Use the video skill you have. I want a 15-second vertical video (1080x1920, 30 fps) about: [YOUR TOPIC]. Who it is for: [WHO]. The one thing they should remember: [ONE LINE]. Do not build anything yet. First ask me up to 3 questions that would change the design.</div></div>
+<div class="card"><h2>Step 2: show it a style you love</h2>
+<div class="pr">Here are 3 screenshots of a style I love. Describe what makes it work: colors, fonts, spacing, how things move and how fast. Turn that into a short style guide for my video. Do not copy the logo, the characters or the exact layout. Then show me the style guide.</div></div>
+<div class="card"><h2>Step 3: still pictures first</h2>
+<div class="pr">Before any animation, make one still picture for each scene, at full size: the opening, each main point, and the ending. Big readable text, no more than 7 words on screen, nothing important in the bottom fifth. Show me all of them together and wait for my changes.</div></div>
+<div class="card"><h2>Step 4: now make it move</h2>
+<div class="pr">I like these stills. Now animate them. Nothing should just fade in: every element enters with a reason, slows down softly and settles. Start with movement in the first half second. Change something on screen every 2 seconds. Match every change to the beat or the voice. Render a quick low-quality preview first.</div></div>
+<div class="card"><h2>Step 5: the secret one</h2>
+<div class="pr">Now watch your own video. Take one frame every half second, put them in a grid and look at each one like a strict editor. List every mistake: text cut off, overlapping things, too small to read on a phone, empty moments, jumps, anything boring. Fix all of them, render again and check again. Stop only when you find nothing. Then give me the final MP4.</div></div>
+<div class="card"><h2>Three ideas to try today</h2>
+<ul><li>Your name or logo as a 5-second intro.</li><li>One fact from your field with a big moving number.</li><li>A launch video for a small shop you know. Send it to them.</li></ul></div>
+<div class="warn"><b>Good to know:</b> the $100,000 is the middle salary for special effects artists and animators in the US, the group that covers motion designers (BLS, May 2025: $102,030). Pay in India is different, and it is not a promise. A long video can use up a lot of your Claude limit, so start with 15 seconds. Only install skills from sources you trust.</div>
+<p class="foot">Made by @maddiee.makess · Checked 26 Dec 2026 on the HyperFrames, Remotion, Anthropic and US Bureau of Labor Statistics pages.</p>
+</main><script>document.querySelectorAll('.pr').forEach(function(d){var t=d.textContent,b=document.createElement('button');b.className='cp';b.textContent='Copy';b.onclick=function(){function ok(){b.textContent='Copied ✓';setTimeout(function(){b.textContent='Copy'},1500)}if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,sel);else sel();function sel(){var r=document.createRange();r.selectNodeContents(d.firstChild);var s=getSelection();s.removeAllRanges();s.addRange(r)}};d.appendChild(b)})</script></body></html>
