@@ -1,0 +1,60 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.1,
+ "style": "Natural young creator talking to one friend, close to the microphone. Real and warm, genuinely amazed, never announcer-like, never shouting, never robotic. Clear, medium pace, small natural pauses. Quiet wonder that slowly builds. 'This isn't a movie' is low and serious, almost a secret. 'northern lights' is said with a soft smile. 'live' is the reveal, stressed. The call to action is friendly and easy. The last line is soft and inviting.",
+ "takes": [
+  {
+   "name": "earth1",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  },
+  {
+   "name": "earth2",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "This isn't a movie."
+  ],
+  [
+   "maddie",
+   "This is real footage of Earth… from the space station."
+  ],
+  [
+   "maddie",
+   "That's a storm, from above."
+  ],
+  [
+   "maddie",
+   "Those are real cities, at night."
+  ],
+  [
+   "maddie",
+   "And that green glow… is an aurora."
+  ],
+  [
+   "maddie",
+   "The station moves almost five miles, every second."
+  ],
+  [
+   "maddie",
+   "So up there, the sun rises sixteen times a day."
+  ],
+  [
+   "maddie",
+   "And the best part? NASA streams it live. Free."
+  ],
+  [
+   "maddie",
+   "Comment EARTH, or send me this reel, and I'll send you the live link."
+  ],
+  [
+   "maddie",
+   "And follow… then go look up tonight."
+  ]
+ ]
+}

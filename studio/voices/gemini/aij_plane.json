@@ -1,0 +1,56 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.1,
+ "style": "Natural young creator talking to one friend, close to the microphone. Real and warm, genuinely amazed, never announcer-like, never shouting, never robotic. Clear, medium pace, small natural pauses. Calm and intriguing at first, stress on 'real plane'. 'Point your phone at it' is a playful instruction. The four facts are quick and light, like ticking them off. The call to action is friendly and easy. The last line is relaxed, with a smile.",
+ "takes": [
+  {
+   "name": "plane1",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  },
+  {
+   "name": "plane2",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "Every single light here… is a real plane."
+  ],
+  [
+   "maddie",
+   "Thousands of them. In the sky, at the same time."
+  ],
+  [
+   "maddie",
+   "So the next time one flies over your house…"
+  ],
+  [
+   "maddie",
+   "don't just look at it. Point your phone at it."
+  ],
+  [
+   "maddie",
+   "Where it came from. Where it's going. How high. How fast."
+  ],
+  [
+   "maddie",
+   "Two hundred thousand flights… every single day."
+  ],
+  [
+   "maddie",
+   "And the app is free."
+  ],
+  [
+   "maddie",
+   "Comment PLANE, or send me this reel, and I'll send it to you."
+  ],
+  [
+   "maddie",
+   "And follow… there's a lot more up there."
+  ]
+ ]
+}

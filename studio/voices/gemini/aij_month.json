@@ -1,0 +1,56 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.1,
+ "style": "Natural young creator talking to one friend, close to the microphone. Real and warm, genuinely amazed, never announcer-like, never shouting, never robotic. Clear, medium pace, small natural pauses. Playful curiosity. The first line is intimate and mysterious, stress on 'your birthday'. Each example is a little gift being opened, with real delight. 'So what's yours?' is a warm tease. The call to action is friendly and easy. The last line is soft.",
+ "takes": [
+  {
+   "name": "month1",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  },
+  {
+   "name": "month2",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "On your birthday… a space telescope took a photo."
+  ],
+  [
+   "maddie",
+   "September fifth? It got this."
+  ],
+  [
+   "maddie",
+   "December seventeenth… a rose, made of two galaxies."
+  ],
+  [
+   "maddie",
+   "October sixth… a dying star, that looks like a butterfly."
+  ],
+  [
+   "maddie",
+   "And July fourth? Saturn."
+  ],
+  [
+   "maddie",
+   "Every date has one. So… what's yours?"
+  ],
+  [
+   "maddie",
+   "You pick the day, and NASA shows you the photo. Free."
+  ],
+  [
+   "maddie",
+   "Comment your birth month, or send me this reel, and I'll send you the link."
+  ],
+  [
+   "maddie",
+   "And follow… space has more for you."
+  ]
+ ]
+}
