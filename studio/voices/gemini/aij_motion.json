@@ -1,0 +1,56 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.2,
+ "style": "Young, charismatic creator sharing a powerful trick with his best friend. Natural and real, close to the microphone, never announcer-like, never shouting, never robotic. Line 1: big impressed news, tiny pause, then sly on 'And Claude just learned it'. 'boring' is flat and funny. The five steps are crisp, confident, building up. The secret one is a playful half-whisper that turns into excitement. Friendly call to action. Medium pace, small natural pauses.",
+ "takes": [
+  {
+   "name": "motion1",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  },
+  {
+   "name": "motion2",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "This job pays around a hundred thousand dollars a year in America. And Claude just learned it."
+  ],
+  [
+   "maddie",
+   "It's called motion design. Every moving text, every logo, every cool intro… that's this job."
+  ],
+  [
+   "maddie",
+   "Claude's new model makes it from one message. No After Effects."
+  ],
+  [
+   "maddie",
+   "But most people type, make me a cool video… and get something boring."
+  ],
+  [
+   "maddie",
+   "Pros use five steps. One: give it the free skill. Two: show it a style you love."
+  ],
+  [
+   "maddie",
+   "Three: ask for still pictures first. Four: now make it move."
+  ],
+  [
+   "maddie",
+   "And five, the secret one: tell it to watch its own video… and fix the mistakes."
+  ],
+  [
+   "maddie",
+   "Want the free skill, and all five prompts? Comment MOTION, or send me this reel."
+  ],
+  [
+   "maddie",
+   "And follow… for more free AI skills."
+  ]
+ ]
+}

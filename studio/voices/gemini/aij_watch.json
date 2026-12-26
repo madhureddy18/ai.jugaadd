@@ -1,0 +1,56 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.2,
+ "style": "Young, charismatic creator who just discovered something wild and tells his best friend. Natural and real, close to the microphone, never announcer-like, never shouting, never robotic. Line 1: amazed, then slower on 'Really watch them', then a surprised 'And listen'. 'every boring second' is teasing. The four questions are crisp and useful, ticking them off. 'one chat' is a proud, satisfied punch. Friendly call to action. Medium pace, small natural pauses.",
+ "takes": [
+  {
+   "name": "watch1",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  },
+  {
+   "name": "watch2",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "ChatGPT can now watch your videos. Really watch them. And listen!"
+  ],
+  [
+   "maddie",
+   "Before, it only read the words. Now it sees your face, your hands… and every boring second."
+  ],
+  [
+   "maddie",
+   "So stop asking your friends, is my reel good?"
+  ],
+  [
+   "maddie",
+   "Upload your raw video, and ask it four things."
+  ],
+  [
+   "maddie",
+   "One: where would you stop watching? Two: which parts should I cut?"
+  ],
+  [
+   "maddie",
+   "Three: find my best line, and make it the hook. Four: write my captions, with the exact times."
+  ],
+  [
+   "maddie",
+   "That's what a real editor does. And you just did it… in one chat."
+  ],
+  [
+   "maddie",
+   "Want all four prompts, word for word? Comment WATCH, or send me this reel."
+  ],
+  [
+   "maddie",
+   "And follow… for more free AI tricks."
+  ]
+ ]
+}

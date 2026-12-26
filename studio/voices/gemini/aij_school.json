@@ -1,0 +1,56 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.2,
+ "style": "Young, charismatic creator telling his best friend a secret that could change his career. Natural and real, close to the microphone, never announcer-like, never shouting, never robotic. Line 1: impressed, weight on 'Twenty-seven Oscar-nominated', then a delighted 'free version'. Line 2 is a quick, cheeky punch. The four skills are quick and rhythmic, each one more exciting. 'the timeline moves' is a little awe. The call to action is friendly and easy. Medium pace, small natural pauses.",
+ "takes": [
+  {
+   "name": "school1",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  },
+  {
+   "name": "school2",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "Twenty-seven Oscar-nominated films used this software this year. And it has a free version."
+  ],
+  [
+   "maddie",
+   "And the full course? Also free!"
+  ],
+  [
+   "maddie",
+   "Film and video editors in America earn around seventy-five thousand dollars a year."
+  ],
+  [
+   "maddie",
+   "And the company itself teaches you. Twenty official lessons. Seventeen hours."
+  ],
+  [
+   "maddie",
+   "First, cutting. Then color. Then sound. Then visual effects."
+  ],
+  [
+   "maddie",
+   "Then you take the official exam, also free… and you get a real certificate."
+  ],
+  [
+   "maddie",
+   "And this year, they plugged Claude and ChatGPT right into it. You type… and the timeline moves."
+  ],
+  [
+   "maddie",
+   "Want all twenty lessons, in the right order? Comment SCHOOL, or send me this reel."
+  ],
+  [
+   "maddie",
+   "And follow… for more free courses."
+  ]
+ ]
+}
