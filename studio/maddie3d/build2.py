@@ -58,6 +58,15 @@ hd={b:J[sk['bones'][b]['head']].copy() for b in keep};tl={b:J[sk['bones'][b]['ta
 def pk(b):
     p=par[b]
     return None if p is None else mp(p)
+# ---- a bit of gym: thicken around the bone, fullest at the muscle belly
+MU=S.get('mus',{})
+if MU:
+    B0=B.copy()
+    for q in 'LR':
+        for grp,A_,C_,k_,c_,w_ in((('upperarm01','upperarm02'),'upperarm01.','lowerarm01.',MU['bicep'],.50,.34),(('lowerarm01','lowerarm02'),'lowerarm01.','wrist.',MU['fore'],.28,.30)):
+            p,e=hd[A_+q],hd[C_+q];ax=(e-p);L_=np.linalg.norm(ax);ax/=L_;w=Wm[:,[bi[g_+'.'+q] for g_ in grp]].sum(1);r=B0-p;t=r@ax;per=r-t[:,None]*ax;f=k_*(.45+.55*np.exp(-((t/L_-c_)/w_)**2))*w;B+=per*f[:,None]
+        p=hd['upperarm01.'+q];d=np.linalg.norm(B0-p,axis=1);w=np.exp(-(d/1.15)**2);B+=(B0-p)*(MU['delt']*w)[:,None]
+    y=B0[:,1];tor=Wm[:,[bi[g_] for g_ in('spine01','spine02','spine03','spine04')]+[bi['clavicle.L'],bi['clavicle.R'],bi['shoulder01.L'],bi['shoulder01.R']]].sum(1);bp_=np.exp(-((y-4.6)/1.35)**2)*tor;B[:,0]+=B0[:,0]*MU['chest']*bp_;B[:,2]+=(B0[:,2]-.0)*MU['chest']*1.5*bp_*(B0[:,2]>0);nk_=Wm[:,[bi['neck01'],bi['neck02']]].sum(1);B[:,0]+=B0[:,0]*.18*nk_
 # baked scale per bone: v' = c+s(v-c)
 sc={b:(1.,np.zeros(3)) for b in keep}
 def setsc(root,s):
