@@ -1483,6 +1483,58 @@
       "comment_replies_off": [],
       "only_keywords": false,
       "shared_reel": true
+    },
+    {
+      "id": "future",
+      "active": true,
+      "reel": "",
+      "reels": [],
+      "caption_has": "#futureme2027",
+      "reel_first": true,
+      "keywords": [
+        "future"
+      ],
+      "comment_replies": [],
+      "opening": "Hey {{name}} 📞 Future you is calling. Want the 2027 prompt? Tap below 👇",
+      "opening_button": "Send the prompt 📞",
+      "follow_gate": true,
+      "follow_text": "Almost there {{name}}! 😄 The link is for followers. Follow @maddiee.makess and tap below 👇",
+      "follow_button": "I followed ✅",
+      "final_text": "Here it is {{name}} 📞 Seven questions, one small step a week, and the Sunday check-in 👇",
+      "link_label": "Open the prompt 📞",
+      "link": "https://madhureddy18.github.io/ai.jugaadd/p/future/",
+      "direct": false,
+      "direct_text": "Here it is {{name}} 📞 Seven questions, one small step a week, and the Sunday check-in https://madhureddy18.github.io/ai.jugaadd/p/future/",
+      "any_comment": true,
+      "comment_replies_off": [],
+      "only_keywords": false,
+      "shared_reel": true
+    },
+    {
+      "id": "safe",
+      "active": true,
+      "reel": "",
+      "reels": [],
+      "caption_has": "#familysafeword",
+      "reel_first": true,
+      "keywords": [
+        "safe"
+      ],
+      "comment_replies": [],
+      "opening": "Hey {{name}} 🛡️ Want the one-page family plan? Tap below 👇",
+      "opening_button": "Send the plan 🛡️",
+      "follow_gate": true,
+      "follow_text": "Almost there {{name}}! 😄 The link is for followers. Follow @maddiee.makess and tap below 👇",
+      "follow_button": "I followed ✅",
+      "final_text": "Here you go {{name}} 🛡️ One secret word, one rule, and what to do if the call comes 👇",
+      "link_label": "Open the family plan 🛡️",
+      "link": "https://madhureddy18.github.io/ai.jugaadd/p/safe/",
+      "direct": false,
+      "direct_text": "Here you go {{name}} 🛡️ One secret word, one rule, and what to do if the call comes https://madhureddy18.github.io/ai.jugaadd/p/safe/",
+      "any_comment": true,
+      "comment_replies_off": [],
+      "only_keywords": false,
+      "shared_reel": true
     }
   ],
   "default": null,
