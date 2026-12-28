@@ -1,0 +1,60 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.2,
+ "style": "Young, charismatic creator telling his best friend a true story, natural and real, close to the microphone, never announcer-like, never shouting, never robotic. Medium pace, small natural pauses. It is a funny, slightly spooky phone call with himself from one year later. Line 1: hushed, amazed, 'It was... me!' is a shocked whisper-laugh. Line 2 is the older self on the phone: calm, warm, teasing. Line 3: proud and quick. Line 4 is the older self again: dry, disappointed, deadpan. Line 5: embarrassed 'Ouch', then curious. Lines 6 and 7: excited and clear. Line 8: quiet, determined, sincere. Then a friendly call to action, and the last line is a playful wink.",
+ "takes": [
+  {
+   "name": "future1",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  },
+  {
+   "name": "future2",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "My phone rang last night. It was… me! From December, twenty twenty-seven."
+  ],
+  [
+   "maddie",
+   "Hey. Remember your New Year promise?"
+  ],
+  [
+   "maddie",
+   "Of course I do!"
+  ],
+  [
+   "maddie",
+   "You quit. On January nineteenth."
+  ],
+  [
+   "maddie",
+   "Ouch. So he gave me one prompt."
+  ],
+  [
+   "maddie",
+   "It asks you seven questions. Then it plans your whole year. One small step a week."
+  ],
+  [
+   "maddie",
+   "And every Sunday, it asks one thing: did you do it?"
+  ],
+  [
+   "maddie",
+   "This year… I'm not quitting."
+  ],
+  [
+   "maddie",
+   "Want the same prompt? Comment FUTURE, or send me this reel."
+  ],
+  [
+   "maddie",
+   "And follow. Future you… already did."
+  ]
+ ]
+}

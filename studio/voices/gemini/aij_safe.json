@@ -1,0 +1,60 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.2,
+ "style": "Young, charismatic creator telling his best friend a true story, natural and real, close to the microphone, never announcer-like, never shouting, never robotic. Medium pace, small natural pauses. It is a serious, gripping warning that protects families, warm and never preachy. Line 1: plain and friendly, then slow and chilling on 'is not me'. Line 2: surprised, clear. Line 3: hushed, tense. Line 4 is acted: a scared son on the phone, breathless, crying, panicking. Line 5: quiet, heavy. Line 6: warm, firm. Lines 7 and 8: clear and practical, confident. Line 9: friendly and caring. Last line: a small smile.",
+ "takes": [
+  {
+   "name": "safe1",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  },
+  {
+   "name": "safe2",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "This is my voice. And this… is not me."
+  ],
+  [
+   "maddie",
+   "AI can copy your voice from just a few seconds of talking. One story. One voice note."
+  ],
+  [
+   "maddie",
+   "Then… it calls your mother."
+  ],
+  [
+   "maddie",
+   "Mom? I had an accident! Please… send money, fast!"
+  ],
+  [
+   "maddie",
+   "Same voice. Same crying. She will believe it."
+  ],
+  [
+   "maddie",
+   "So do this tonight. Pick one secret word with your family."
+  ],
+  [
+   "maddie",
+   "Any call asking for money? Ask for the word."
+  ],
+  [
+   "maddie",
+   "No word? Cut the call… and call me back."
+  ],
+  [
+   "maddie",
+   "Send this to your family group. And comment SAFE, for the one-page family plan."
+  ],
+  [
+   "maddie",
+   "And follow… for more tricks that protect you."
+  ]
+ ]
+}
