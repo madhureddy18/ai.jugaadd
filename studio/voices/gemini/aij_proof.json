@@ -1,0 +1,56 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.2,
+ "style": "Young, charismatic creator telling his best friend something really useful, natural and real, close to the microphone, never announcer-like, never shouting, never robotic. Lively medium pace, short natural pauses. Line 1: playful, a little cheeky, teasing. Line 2: turns confident, leans in on 'actually check'. Lines 3 to 6: energetic list, each number lands clearly, each brand name said with a small spark, each one a bit different in mood. Line 6: impressed. Line 7: warm, honest, relaxed. Line 8: friendly invitation. Last line: a smile in the voice.",
+ "takes": [
+  {
+   "name": "proof1",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  },
+  {
+   "name": "proof2",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "Anyone can type AI expert on a resume."
+  ],
+  [
+   "maddie",
+   "But these four certificates… a company can actually check!"
+  ],
+  [
+   "maddie",
+   "Number one, Google. Generative AI Leader. You don't need a tech background."
+  ],
+  [
+   "maddie",
+   "Number two, Amazon. AI Practitioner. It proves you can talk about AI at work."
+  ],
+  [
+   "maddie",
+   "Number three, NVIDIA. A one hour exam. It proves you know how AI really works inside."
+  ],
+  [
+   "maddie",
+   "Number four, Microsoft. This one's for coders. You build real AI agents!"
+  ],
+  [
+   "maddie",
+   "You don't need all four. Start with one."
+  ],
+  [
+   "maddie",
+   "Want the exam links, and a free study plan for each? Comment PROOF, or send me this reel."
+  ],
+  [
+   "maddie",
+   "And follow… your resume will thank you."
+  ]
+ ]
+}
