@@ -126,4 +126,22 @@ if which=='home':      # a warm family room
     l=bpy.data.lights.new('p','POINT');l.energy=150;l.color=(1,.62,.32);l.shadow_soft_size=.4;lo=bpy.data.objects.new('p',l);S.collection.objects.link(lo);lo.location=(2.7,6.9,3.2)
     area((-5,-1,6),(math.radians(48),0,-.8),4,4,(1,.72,.45),420);area((5,0,5),(math.radians(55),0,.8),3,3,(1,.55,.30),200)
     cam((0,-3.8,2.0),(0,8,2.75),46,1.8,9)
+if which=='vault':     # a hall of honour: warm light in deep teal niches, a round stage
+    wb.inputs[0].default_value=(.008,.03,.035,1);wb.inputs[1].default_value=.6
+    st=mat('st',(.035,.24,.25),.42,.05,coat=.35,noise=5);dk=mat('dk',(.02,.11,.12),.35,coat=.4);fl=mat('fl',(.010,.035,.04),.10,coat=.7);gl=mat('gl',(.95,.60,.22),.22,1);warm=mat('warm',(0,0,0),.5,em=(1,.58,.24),es=5);nic=mat('nic',(.55,.30,.12),.7,noise=12)
+    rbox(16,40,.2,.01,fl,(0,14,-.1),seg=1);rbox(16,.3,12,.01,st,(0,13.4,5),seg=1)
+    # back wall: big round light with an open middle for the cards
+    for rr_,w_,m_ in((2.02,.075,gl),(1.88,.035,warm),(2.30,.03,gl)):
+        bpy.ops.mesh.primitive_torus_add(major_radius=rr_,minor_radius=w_,major_segments=160,minor_segments=20,location=(0,13.0,4.45),rotation=(math.pi/2,0,0));o=bpy.context.object;o.data.materials.append(m_);bpy.ops.object.shade_smooth()
+    cyl(1.9,.12,mat('disc',(.012,.075,.085),.85),(0,13.15,4.45),(math.pi/2,0,0),v=128)
+    for s in(-1,1):
+        for k in range(4):
+            y=3.4+k*2.7;rbox(.5,.5,8,.09,st,(s*2.35,y,4));rbox(.74,.74,.35,.06,dk,(s*2.35,y,.17));rbox(.66,.66,.10,.03,gl,(s*2.35,y,.42));rbox(.035,.05,6.6,.01,warm,(s*2.08,y,4.1),seg=1)
+            # niche shelves with small gold cups between the pillars
+            rbox(.2,1.7,7.5,.02,dk,(s*2.85,y+1.35,3.9),seg=1)
+            for j in range(4):
+                z=1.1+j*1.45;rbox(.62,1.5,.07,.02,gl,(s*2.5,y+1.35,z));rbox(.03,1.4,.03,.005,warm,(s*2.72,y+1.35,z+1.2),seg=1);cyl(.13,.34,gl,(s*2.42,y+1.35,z+.42),v=32);sph(.17,gl,(s*2.42,y+1.35,z+.62),(1,1,.9));cyl(.17,.08,dk,(s*2.42,y+1.35,z+.09),v=32)
+    for r_,z,m_ in((1.9,.14,dk),(1.55,.34,st),(1.2,.52,dk)):cyl(r_,.2,m_,(0,8.2,z),bv=.04,v=128);bpy.ops.mesh.primitive_torus_add(major_radius=r_,minor_radius=.022,major_segments=160,location=(0,8.2,z+.10));bpy.context.object.data.materials.append(warm)
+    area((0,12.2,4.45),(math.radians(-90),0,0),3,3,(1,.62,.30),420).visible_camera=False;area((0,8,9.4),(0,0,0),5,10,(.55,.95,1),520).visible_camera=False;_a=area((0,2,4.5),(math.radians(80),0,0),3,3,(.7,.95,1),260);_a.visible_camera=False;_a.visible_glossy=False;spot((0,8,9.5),(0,9.5,.5),.7,(1,.78,.5),900,.3);area((-5,-2,6),(math.radians(50),0,-.8),3,3,(.35,.85,.9),200);area((5,-2,5),(math.radians(55),0,.9),3,3,(1,.60,.32),190)
+    cam((0,-4.2,2.0),(0,10,3.0),46,1.8,9)
 S.render.filepath=f'/home/claude/real/sets/{which}{"_t" if q<40 else ""}.png';bpy.ops.render.render(write_still=True)

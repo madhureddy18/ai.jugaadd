@@ -2,6 +2,7 @@ import{stage}from'./stage2.js';import{perform,ARM}from'./act2.js';
 let G,DD={},cur='';
 const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),pr=(t,a,b)=>cl((t-a)/(b-a)),ez=x=>x*x*x*(x*(x*6-15)+10),eo=x=>1-Math.pow(1-cl(x),3),lerp=(a,b,k)=>a+(b-a)*k,back=x=>{x=cl(x);const s=1.2,y=x-1;return 1+(s+1)*y*y*y+s*y*y};
 const LT={
+ p:{env:{top:[.36,.48,.50],mid:[.44,.47,.47],bot:[.14,.20,.20],box:[[9,9,[8.8,8.7,8.4],[-20,20,20]],[6,12,[5.8,3.2,1.4],[22,6,-10]]]},key:[1,.97,.93],ki:2.35,rim:[.25,.95,1],ri:5.5,rim2:[1,.62,.26],r2:5},
  f:{env:{top:[.36,.42,.66],mid:[.44,.44,.56],bot:[.16,.13,.22],box:[[9,9,[8.6,8.6,8.6],[-20,20,20]],[6,12,[5.5,3.0,1.3],[22,5,-10]]]},key:[1,.95,.90],ki:2.3,rim:[.42,.58,1],ri:5.5,rim2:[1,.60,.28],r2:4.5},
  g:{env:{top:[.40,.52,.70],mid:[.42,.50,.60],bot:[.20,.26,.34],box:[[9,9,[8.2,8.8,9.4],[20,20,20]]]},key:[.95,1,1],ki:2.4,rim:[.40,.85,1],ri:7,rim2:[.40,.80,1],r2:6},
  h:{env:{top:[.48,.44,.42],mid:[.48,.44,.42],bot:[.24,.16,.12],box:[[9,9,[8.8,8.5,8.2],[-20,20,20]],[6,12,[6,3.2,1.5],[22,6,-10]]]},key:[1,.97,.94],ki:2.35,rim:[1,.66,.34],ri:5,rim2:[1,.52,.28],r2:3.4},
@@ -40,9 +41,19 @@ k0:{floaty:.5,place:t=>{const k=ez(pr(t,1.4,1.95));return{x:lerp(540,790,k),y:14
 k1:{place:P(540,1500,122,9.75,13.3,{z:.10}),armL:[[0,'openHi'],[10.6,'head',.3],[11.5,'openHi',.3],[12.4,'cam',.25]],armR:[[0,'open'],[10.7,'wideUp',.3],[11.5,'open'],[12.4,'openHi']],ex:[[0,'sad'],[10.7,'wow'],[11.4,'sad'],[12.45,'wow'],[12.95,'smug']],look:[[0,'cam']],head:[[0,[.05,0,.07]],[10.7,[-.04,0,-.08],.2],[11.5,[.08,0,.07],.2],[12.4,[-.03,0,-.04],.2],[12.95,[.10,0,.10],.2]]},
 k2:{floaty:.5,place:t=>({x:540,y:800,ppu:46,yaw:.2*Math.sin(t*3)}),armL:[[0,'wideUp'],[21.6,'head']],armR:[[0,'openHi'],[21.6,'head']],ex:[[0,'ask'],[21.0,'wow']],look:[[0,'cam']]},
 };
+Object.assign(S,{
+p0:{place:P(540,1500,112,0,2.5,{z:.07}),armL:[[0,'openHi'],[.8,'up'],[1.7,'open']],armR:[[0,'down'],[1.6,'openHi']],ex:[[0,'smug'],[.8,'ask'],[1.7,'grin']],look:[[0,'cam'],[.75,UP],[1.6,'cam']],head:[[0,[0,0,.06]],[1.0,[-.04,0,-.06]],[1.8,[.03,0,.05]]]},
+p1:{place:P(540,1470,100,2.5,5.6,{z:.06}),armL:[[0,'down'],[3.1,'wideUp',.3],[4.6,'cam',.25]],armR:[[0,'down'],[3.1,'wideUp',.3],[4.5,'down']],ex:[[0,'serious'],[3.2,'wow'],[4.6,'smug']],look:[[0,'cam'],[3.2,UP],[4.2,'cam']],head:[[0,[.05,0,0]],[3.2,[-.06,0,.03]],[4.7,[.04,0,-.06]]]},
+p2:{place:P(540,1470,102,5.6,9.95,{z:.05,yaw:-.05,dyaw:.1}),armL:[[0,'up'],[7.2,'openHi'],[8.7,'wide']],armR:[[0,'down'],[7.2,'open'],[8.7,'wide']],ex:[[0,'smile'],[6.6,'wow'],[7.7,'smile'],[8.8,'soft']],look:[[0,'cam'],[6.5,UP],[7.4,'cam'],[8.9,UP],[9.4,'cam']],head:[[0,[0,0,-.05]],[6.6,[-.05,0,.05]],[8.7,[.03,0,-.06]]]},
+p3:{place:P(540,1470,102,9.95,14.5,{z:.05,yaw:.05,dyaw:-.1}),armL:[[0,'down'],[10.8,'openHi'],[12.6,'sideUp'],[13.7,'open']],armR:[[0,'up'],[11.2,'down'],[13.2,'sideUp']],ex:[[0,'smile'],[10.8,'grin'],[12.5,'ask'],[13.4,'smug']],look:[[0,'cam'],[10.9,UP],[11.5,'cam'],[12.7,UL],[13.3,UR],[13.9,'cam']],head:[[0,[0,0,.05]],[10.9,[-.04,0,-.05]],[12.7,[0,0,.05]],[13.5,[.03,0,-.05]]]},
+p4:{place:P(540,1470,102,14.5,20.0,{z:.05,yaw:-.05,dyaw:.1}),armL:[[0,'up'],[16.2,'open'],[17.6,'sideUp'],[19.0,'wideUp']],armR:[[0,'down'],[16.2,'cam'],[17.2,'down'],[19.0,'wideUp']],ex:[[0,'smile'],[15.5,'wow'],[16.4,'smile'],[17.5,'ask'],[19.0,'wow']],look:[[0,'cam'],[15.5,UP],[16.2,'cam'],[17.8,UP],[18.4,'cam'],[19.0,UP],[19.6,'cam']],head:[[0,[0,0,-.05]],[16.3,[0,0,.06]],[17.6,[.05,0,.07]],[19.0,[-.05,0,-.03]]]},
+p5:{place:P(540,1470,102,20.0,24.4,{z:.05,yaw:.05,dyaw:-.1}),armL:[[0,'openHi'],[21.6,{b:'hold',t:[2.3,.9,3.4]}],[22.8,'wideUp']],armR:[[0,'down'],[21.6,{b:'hold',t:[2.3,.9,3.4]}],[22.8,'wideUp']],ex:[[0,'smile'],[21.5,'serious'],[22.8,'wow'],[23.7,'grin']],look:[[0,'cam'],[20.9,UP],[21.6,'cam'],[22.8,UP],[23.6,'cam']],head:[[0,[0,0,.05]],[21.6,[.08,0,0]],[22.8,[-.06,0,.04]]]},
+p6:{place:P(540,1490,108,24.4,26.85,{z:.06}),armL:[[0,'open'],[25.9,'up']],armR:[[0,'openHi'],[25.8,'down']],ex:[[0,'calm'],[26.0,'smile']],look:[[0,'cam'],[24.9,UP],[25.5,'cam']],head:[[0,[0,.05,.05]],[24.9,[0,-.06,.04]],[25.9,[.03,0,-.05]]]},
+p7:{place:P(540,1470,100,26.85,31.5,{z:.05}),armL:[[0,'openHi'],[28.4,'open'],[29.7,'up'],[30.6,'down']],armR:[[0,'open'],[28.4,'sideUp'],[29.5,'down'],[30.6,'cam']],ex:[[0,'ask'],[28.0,'smile'],[29.8,'grin'],[30.7,'smug']],look:[[0,'cam'],[27.3,UP],[28.0,'cam'],[28.5,UR],[29.0,'cam'],[29.8,UP],[30.4,'cam']],head:[[0,[0,0,.06]],[28.4,[0,0,-.05]],[29.8,[-.03,0,.04]],[30.7,[.03,0,-.05]]]},
+p8:{place:P(540,1440,98,31.5,34.0,{z:.05}),armL:[[0,'down'],[31.8,'wave']],armR:[[0,'open'],[32.6,'thumb']],wave:{s:'L',a:32.0,b:33.9},ex:[[0,'smile'],[32.4,'grin']],look:[[0,'cam']],head:[[0,[0,0,-.06]],[32.6,[0,0,.07]]]}});
 const inn=(t,a)=>a.some(([x,y])=>t>x&&t<y);const PH=[[5.5,7.25],[8.1,10.2]];
 const MUTE=(id,t)=>id[0]==='f'?inn(t,PH):id==='g1'?!inn(t,PH):id[0]==='g'?true:id==='h0'?t>1.4:id==='k0'?t<1.4:id==='k2'?true:false;
 ARM.upHi.t=[3.55,2.5,2.3];ARM.upHi.dir=[.08,1,.1];ARM.open.t=[3.3,-.45,3.0];ARM.openHi.t=[3.9,.55,2.5];ARM.hold.t=[2.7,.1,3.4];
-const F={f:'future',g:'future',h:'safe',k:'safe'};
+const F={p:'proof',f:'future',g:'future',h:'safe',k:'safe'};
 export async function boot(){G=await stage();for(const k in F)DD[k]=await(await fetch('/mad/'+F[k]+'.json')).json()}
 export function grab(id,t,N){const k=id[0],s=S[id],D0=DD[k];const sh={floaty:.35,life:1,seed:id.charCodeAt(1)%7*.37,legL:[[0,'stand']],legR:[[0,'stand']],...s};return G.render(t,N,1/70,()=>{light(k);perform(G,MUTE(id,t)?{...DD[k],v:[],env:DD[k].env.map(()=>0),hl:[]}:DD[k],sh,t);return{ex:1.05}})}
