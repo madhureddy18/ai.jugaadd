@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T18:44+05:30",
+ "updated": "2026-12-28T23:37+05:30",
  "account": {
   "username": "maddiee.makess",
-  "followers_count": 2280,
+  "followers_count": 2303,
   "follows_count": 3,
-  "media_count": 31,
+  "media_count": 28,
   "id": "28220049247674020"
  },
  "followers_history": [
@@ -94,23 +94,65 @@
   ],
   [
    "2026-12-28",
-   2280
+   2303
   ]
  ],
  "reels": [
   {
+   "id": "18106588046422964",
+   "permalink": "https://www.instagram.com/reel/DhgChUjtd_6/",
+   "timestamp": "2026-12-28T17:28:52+0000",
+   "like_count": 2,
+   "comments_count": 0,
+   "media_product_type": "REELS",
+   "caption": "Anyone can type \"AI expert\" on a resume. These 4 certificates can be checked ✅\n\n1. Google: Generative AI Leader (no tech",
+   "views": 90,
+   "reach": 29,
+   "saved": 4,
+   "shares": 0,
+   "total_interactions": 6
+  },
+  {
+   "id": "18125435005975378",
+   "permalink": "https://www.instagram.com/reel/Dhfq5P8BSaN/",
+   "timestamp": "2026-12-28T14:02:25+0000",
+   "like_count": 33,
+   "comments_count": 0,
+   "media_product_type": "REELS",
+   "caption": "This is my voice. And this is not me 😳\n\nAI can copy your voice from a few seconds of talking, then call your family and ",
+   "views": 1363,
+   "reach": 1171,
+   "saved": 7,
+   "shares": 14,
+   "total_interactions": 55
+  },
+  {
+   "id": "18085862579780049",
+   "permalink": "https://www.instagram.com/reel/Dhfq0G8Bfg4/",
+   "timestamp": "2026-12-28T14:01:44+0000",
+   "like_count": 52,
+   "comments_count": 44,
+   "media_product_type": "REELS",
+   "caption": "Future me called last night. He says I quit on January 19 📞\n\nSo this year I'm using one prompt. It asks seven questions,",
+   "views": 2276,
+   "reach": 1907,
+   "saved": 10,
+   "shares": 2,
+   "total_interactions": 109
+  },
+  {
    "id": "18085750499755625",
    "permalink": "https://www.instagram.com/reel/DhdTx3Khcv_/",
    "timestamp": "2026-12-27T16:02:18+0000",
-   "like_count": 31,
+   "like_count": 32,
    "comments_count": 2,
    "media_product_type": "REELS",
    "caption": "ChatGPT can now watch your videos. Your face, your hands, and every boring second 👀\n\nStop asking your friends if your re",
-   "views": 1439,
-   "reach": 1221,
+   "views": 1446,
+   "reach": 1229,
    "saved": 16,
    "shares": 7,
-   "total_interactions": 58
+   "total_interactions": 59
   },
   {
    "id": "17986736256170480",
@@ -120,7 +162,7 @@
    "comments_count": 0,
    "media_product_type": "REELS",
    "caption": "This job pays around $100,000 a year in America, and Claude just learned it ✨\n\nMoving text, logos, intros, from one mess",
-   "views": 1170,
+   "views": 1171,
    "reach": 1063,
    "saved": 17,
    "shares": 2,
@@ -130,15 +172,15 @@
    "id": "17971851111249143",
    "permalink": "https://www.instagram.com/reel/DhdM8fjgDmd/",
    "timestamp": "2026-12-27T15:02:16+0000",
-   "like_count": 67,
-   "comments_count": 35,
+   "like_count": 74,
+   "comments_count": 45,
    "media_product_type": "REELS",
    "caption": "27 Oscar-nominated films used this software this year. It has a free version, and the full course is free too 🎬\n\nCutting",
-   "views": 1795,
-   "reach": 1476,
-   "saved": 43,
-   "shares": 23,
-   "total_interactions": 168
+   "views": 2034,
+   "reach": 1630,
+   "saved": 54,
+   "shares": 29,
+   "total_interactions": 203
   },
   {
    "id": "18032854985702442",
@@ -162,8 +204,8 @@
    "comments_count": 77,
    "media_product_type": "REELS",
    "caption": "A space telescope took a photo on your birthday 🔭\nSeptember 5 got the Pillars of Creation. December 17 got a rose made o",
-   "views": 2740,
-   "reach": 2124,
+   "views": 2748,
+   "reach": 2127,
    "saved": 9,
    "shares": 4,
    "total_interactions": 152
@@ -172,15 +214,15 @@
    "id": "18137247691829049",
    "permalink": "https://www.instagram.com/reel/DhXww58TFfK/",
    "timestamp": "2026-12-25T12:19:52+0000",
-   "like_count": 635,
-   "comments_count": 598,
+   "like_count": 636,
+   "comments_count": 600,
    "media_product_type": "REELS",
    "caption": "Harvard's most popular class is FREE online 🎮\nEleven weeks. No experience needed. Free certificate.\n\nYou build a game, l",
-   "views": 22004,
-   "reach": 17475,
-   "saved": 830,
-   "shares": 167,
-   "total_interactions": 2245
+   "views": 22156,
+   "reach": 17540,
+   "saved": 837,
+   "shares": 169,
+   "total_interactions": 2257
   },
   {
    "id": "18113786360578618",
@@ -204,11 +246,11 @@
    "comments_count": 29,
    "media_product_type": "REELS",
    "caption": "NVIDIA has a FREE AI course for beginners 💚\n3 hours 19 minutes. No experience needed. Pass one quiz and you get a certif",
-   "views": 2230,
+   "views": 2231,
    "reach": 1772,
-   "saved": 40,
+   "saved": 39,
    "shares": 9,
-   "total_interactions": 132
+   "total_interactions": 131
   },
   {
    "id": "18139959097735926",
@@ -228,29 +270,29 @@
    "id": "17888878749524306",
    "permalink": "https://www.instagram.com/reel/DhVUzgRz4KQ/",
    "timestamp": "2026-12-24T13:37:01+0000",
-   "like_count": 433,
+   "like_count": 434,
    "comments_count": 295,
    "media_product_type": "REELS",
    "caption": "Stanford just put its newest AI class online for FREE 🎓\n9 classes. About 1 hour each. No coding background needed.\n\nHow ",
-   "views": 14623,
-   "reach": 11736,
-   "saved": 645,
+   "views": 14675,
+   "reach": 11756,
+   "saved": 650,
    "shares": 162,
-   "total_interactions": 1549
+   "total_interactions": 1556
   },
   {
    "id": "17871165912677597",
    "permalink": "https://www.instagram.com/reel/DhQ8nUDv8Lh/",
    "timestamp": "2026-12-22T20:48:40+0000",
-   "like_count": 1382,
-   "comments_count": 709,
+   "like_count": 1389,
+   "comments_count": 712,
    "media_product_type": "REELS",
    "caption": "Google, OpenAI, Anthropic and IBM all give out AI badges for FREE 🏅\nAll 4 fit in one weekend: 45 min + 70 min + 2.5 hour",
-   "views": 59359,
-   "reach": 46412,
-   "saved": 3003,
-   "shares": 711,
-   "total_interactions": 5858
+   "views": 59559,
+   "reach": 46608,
+   "saved": 3010,
+   "shares": 713,
+   "total_interactions": 5877
   },
   {
    "id": "18120985355030740",
@@ -274,8 +316,8 @@
    "comments_count": 13,
    "media_product_type": "REELS",
    "caption": "If you use Claude Code without these 5 free plugins, you're doing double the work 🔌 Save this 🔖\n1. Claude Mem: memory ac",
-   "views": 2929,
-   "reach": 2401,
+   "views": 2930,
+   "reach": 2405,
    "saved": 128,
    "shares": 33,
    "total_interactions": 218
@@ -288,8 +330,8 @@
    "comments_count": 20,
    "media_product_type": "REELS",
    "caption": "I stopped using Claude for my animation… switched to GPT 6.3 Astra 🎬\nThe only setup you need: one project, 3 prompts. Th",
-   "views": 1606,
-   "reach": 1386,
+   "views": 1610,
+   "reach": 1388,
    "saved": 40,
    "shares": 15,
    "total_interactions": 104
@@ -302,8 +344,8 @@
    "comments_count": 19,
    "media_product_type": "REELS",
    "caption": "I made ChatGPT 6.3 Astra and Claude fight over one raw video 🎬\nSame clip. Same brief. Same style pack. One shot each, ze",
-   "views": 1947,
-   "reach": 1487,
+   "views": 1952,
+   "reach": 1491,
    "saved": 25,
    "shares": 10,
    "total_interactions": 83
@@ -312,15 +354,15 @@
    "id": "18119224061140038",
    "permalink": "https://www.instagram.com/reel/Dg9Y66ZNMdp/",
    "timestamp": "2026-12-15T06:31:26+0000",
-   "like_count": 2128,
-   "comments_count": 1345,
+   "like_count": 2131,
+   "comments_count": 1351,
    "media_product_type": "REELS",
    "caption": "Anthropic just released 11 free courses for a job that pays $200K–$300K a year 👀\nThe job: Forward Deployed Engineer (FDE",
-   "views": 77114,
-   "reach": 62271,
-   "saved": 5208,
-   "shares": 1008,
-   "total_interactions": 9729
+   "views": 77212,
+   "reach": 62351,
+   "saved": 5215,
+   "shares": 1009,
+   "total_interactions": 9746
   },
   {
    "id": "17930225979200350",
@@ -330,7 +372,7 @@
    "comments_count": 45,
    "media_product_type": "REELS",
    "caption": "4 tools give you FREE AI videos every day 🎬\n4 AI video tools hand out free credits every single day:\n① 50 credits a day ",
-   "views": 2446,
+   "views": 2447,
    "reach": 1885,
    "saved": 61,
    "shares": 20,
@@ -363,20 +405,6 @@
    "saved": 34,
    "shares": 13,
    "total_interactions": 100
-  },
-  {
-   "id": "18028112303715160",
-   "permalink": "https://www.instagram.com/reel/DgwkW9QhI3h/",
-   "timestamp": "2026-12-10T07:01:01+0000",
-   "like_count": 20,
-   "comments_count": 0,
-   "media_product_type": "REELS",
-   "caption": "How are people making these crazy 3D videos with AI? 🤯\nSomeone collected 703 of them on GitHub, with the exact prompt fo",
-   "views": 1351,
-   "reach": 1095,
-   "saved": 15,
-   "shares": 6,
-   "total_interactions": 41
   },
   {
    "id": "18293903539288774",
@@ -419,20 +447,6 @@
    "saved": 2,
    "shares": 0,
    "total_interactions": 36
-  },
-  {
-   "id": "18041998106652591",
-   "permalink": "https://www.instagram.com/reel/DgXkjBcJO2C/",
-   "timestamp": "2026-11-30T14:01:58+0000",
-   "like_count": 29,
-   "comments_count": 1,
-   "media_product_type": "REELS",
-   "caption": "Those tiny holes in your biscuit aren't just design 🍪\nDough has water. In the oven it turns into steam. With no holes, t",
-   "views": 1557,
-   "reach": 1318,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 30
   },
   {
    "id": "18174964804486369",
@@ -533,20 +547,6 @@
    "total_interactions": 77
   },
   {
-   "id": "18132593293697442",
-   "permalink": "https://www.instagram.com/reel/Dfv1NP8Cq2c/",
-   "timestamp": "2026-11-15T03:38:05+0000",
-   "like_count": 19,
-   "comments_count": 0,
-   "media_product_type": "REELS",
-   "caption": "One clip. 7 completely different edits 🎬\nComment EFFECTS and I'll DM you the repo + 1-line setup 📩\n\n#claudeeffects #clau",
-   "views": 1605,
-   "reach": 1366,
-   "saved": 3,
-   "shares": 1,
-   "total_interactions": 24
-  },
-  {
    "id": "17981258576924469",
    "permalink": "https://www.instagram.com/reel/DfrFzpdjm1M/",
    "timestamp": "2026-11-13T07:26:56+0000",
@@ -565,14 +565,14 @@
    "permalink": "https://www.instagram.com/reel/DfocJHkDszy/",
    "timestamp": "2026-11-12T06:44:09+0000",
    "like_count": 67,
-   "comments_count": 39,
+   "comments_count": 38,
    "media_product_type": "REELS",
    "caption": "13 Free Claude skills for Instagram 📲\nComment SKILL and I'll DM you the link + 2-minute setup 📩\n\n#claudeskills #claudeai",
    "views": 2545,
    "reach": 1974,
    "saved": 75,
    "shares": 38,
-   "total_interactions": 220
+   "total_interactions": 219
   },
   {
    "id": "17989012400886101",
@@ -596,7 +596,7 @@
    "comments_count": 654,
    "media_product_type": "REELS",
    "caption": "No extra cost, just your Claude.\nComment PROMPT and I'll DM you the prompt file\n\n#claudeai #aianimation #contentcreator ",
-   "views": 25953,
+   "views": 25955,
    "reach": 19004,
    "saved": 1066,
    "shares": 463,
@@ -615,20 +615,6 @@
    "saved": 32,
    "shares": 17,
    "total_interactions": 91
-  },
-  {
-   "id": "18651701617047946",
-   "permalink": "https://www.instagram.com/reel/DfUju6elyH8/",
-   "timestamp": "2026-11-04T13:25:22+0000",
-   "like_count": 19,
-   "comments_count": 7,
-   "media_product_type": "REELS",
-   "caption": "Comment any emoji and I'll DM you the exact things to do\n\nOnly Followers can get it\n\n#relatable #screentime #instagramre",
-   "views": 1614,
-   "reach": 1347,
-   "saved": 5,
-   "shares": 2,
-   "total_interactions": 34
   },
   {
    "id": "18018781232745096",
