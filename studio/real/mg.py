@@ -206,7 +206,7 @@ def caps2(im,t,T,base=366,acc='#ffd23f',sz=72):
                 b=p.out();b=cv2.add(cv2.convertScaleAbs(cv2.GaussianBlur(b,(0,0),12),alpha=1.5),cv2.convertScaleAbs(cv2.GaussianBlur(b,(0,0),3),alpha=.8));q=o.out();al=q[:,:,3];return cv2.add(cv2.multiply(b,cv2.merge([255-al]*4),scale=1/255.),q)
             sp=memo(('cap',id(T),i),f);k=eo(pr(t,c['s']-.03,c['s']+.13));place(im,sp,W/2,base-20+(1-k)*22,.94+.06*k,a=.45+.55*k,sh=0)
     return im
-def cta(im,t,C,kw,mat,acc,y=640,btn=None):
+def cta(im,t,C,kw,mat,acc,y=640,btn=None,p2='or send me this reel'):
     a=C['comment']-.05;e=C['cend']
     if t<a or t>e:return im
     out=1-pr(t,e-.2,e);k=back(pr(t,a,a+.45),1.6);n=len(kw)
@@ -219,7 +219,7 @@ def cta(im,t,C,kw,mat,acc,y=640,btn=None):
     if t>b:
         k2=back(pr(t,b,b+.42),1.6)
         def f2():
-            p=Pad(760,128);p.rr(0,0,760,128,64,'#0d0d14',.92);p.rr(0,0,760,128,64,None,1,'#ffffff',3,.55);p.tx('or send me this reel',70,80,50,'#ffffff',1,'Inter SemiBold');p.ln([(640,40),(704,64),(640,90),(652,65)],0,'#fff',1,True,acc);return p.out()
+            p=Pad(760,128);p.rr(0,0,760,128,64,'#0d0d14',.92);p.rr(0,0,760,128,64,None,1,'#ffffff',3,.55);p.tx(p2,70,80,50,'#ffffff',1,'Inter SemiBold',0,540);p.ln([(640,40),(704,64),(640,90),(652,65)],0,'#fff',1,True,acc);return p.out()
         place(im,memo(('snd',kw),f2),540,y+318,k2,rx=(1-k2)*-50,a=cl(k2*2)*out,glow=(BGR(acc),.3))
     return im
 def follow2(im,t,C,D,acc,sub,y=690,face=None):

@@ -2,7 +2,7 @@ import json,re,sys,numpy as np,cmudict
 D=cmudict.dict();VM=dict(AA='aa_02',AE='aa_ah_ax_01',AH='aa_ah_ax_01',AO='ao_03',AW='aw_09',AY='ay_11',EH='ey_eh_uh_04',EY='ey_eh_uh_04',UH='ey_eh_uh_04',ER='er_05',IH='y_iy_ih_ix_06',IY='y_iy_ih_ix_06',Y='y_iy_ih_ix_06',OW='ow_08',OY='oy_10',UW='w_uw_07',W='w_uw_07',HH='h_12',R='r_13',L='l_14',S='s_z_15',Z='s_z_15',SH='sh_ch_jh_zh_16',CH='sh_ch_jh_zh_16',JH='sh_ch_jh_zh_16',ZH='sh_ch_jh_zh_16',TH='th_dh_17',DH='th_dh_17',F='f_v_18',V='f_v_18',D='d_t_n_19',T='d_t_n_19',N='d_t_n_19',K='k_g_ng_20',G='k_g_ng_20',NG='k_g_ng_20',P='p_b_m_21',B='p_b_m_21',M='p_b_m_21')
 VOW={'AA','AE','AH','AO','AW','AY','EH','EY','UH','ER','IH','IY','OW','OY','UW'}
 import sys
-SAY={'$75,000':'seventy five thousand','$100,000':'a hundred thousand','27':'twenty seven','20':'twenty','17':'seventeen','Oscar-nominated':'oscar nominated','ChatGPT':'chat g p t','AI':'a i','SCHOOL':'school','MOTION':'motion','WATCH':'watch',"Claude's":'claudes'}
+SAY={'2027':'twenty twenty seven','19th':'nineteenth','FUTURE':'future','SAFE':'safe','one-page':'one page','$75,000':'seventy five thousand','$100,000':'a hundred thousand','27':'twenty seven','20':'twenty','17':'seventeen','Oscar-nominated':'oscar nominated','ChatGPT':'chat g p t','AI':'a i','SCHOOL':'school','MOTION':'motion','WATCH':'watch',"Claude's":'claudes'}
 for k in(sys.argv[1:] or('earth','month','plane')):
     T=json.load(open(f'/home/claude/real/{k}/timing.json'));W=[w for c in T['chunks'] for w in c['w']];env=np.zeros(int(T['D']*30)+40)
     for l in T['lines']:
