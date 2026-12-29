@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T22:46+05:30",
+ "updated": "2026-12-29T23:10+05:30",
  "account": {
   "username": "maddiee.makess",
-  "followers_count": 2350,
+  "followers_count": 2351,
   "follows_count": 3,
-  "media_count": 28,
+  "media_count": 29,
   "id": "28220049247674020"
  },
  "followers_history": [
@@ -98,10 +98,24 @@
   ],
   [
    "2026-12-29",
-   2350
+   2351
   ]
  ],
  "reels": [
+  {
+   "id": "18143089573633506",
+   "permalink": "https://www.instagram.com/reel/DhimRBJK6q5/",
+   "timestamp": "2026-12-29T17:19:40+0000",
+   "like_count": 1,
+   "comments_count": 1,
+   "media_product_type": "REELS",
+   "caption": "I didn't edit this. I just talked 🤯\n\nLights. Behind. Freeze. Tokyo. Every effect lands on my words. No After Effects, ju",
+   "views": 2,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 2
+  },
   {
    "id": "18106588046422964",
    "permalink": "https://www.instagram.com/reel/DhgChUjtd_6/",
@@ -110,8 +124,8 @@
    "comments_count": 15,
    "media_product_type": "REELS",
    "caption": "Anyone can type \"AI expert\" on a resume. These 4 certificates can be checked ✅\n\n1. Google: Generative AI Leader (no tech",
-   "views": 1591,
-   "reach": 1411,
+   "views": 1594,
+   "reach": 1416,
    "saved": 46,
    "shares": 13,
    "total_interactions": 95
@@ -134,15 +148,15 @@
    "id": "18085862579780049",
    "permalink": "https://www.instagram.com/reel/Dhfq0G8Bfg4/",
    "timestamp": "2026-12-28T14:01:44+0000",
-   "like_count": 63,
+   "like_count": 64,
    "comments_count": 66,
    "media_product_type": "REELS",
    "caption": "Future me called last night. He says I quit on January 19 📞\n\nSo this year I'm using one prompt. It asks seven questions,",
-   "views": 2534,
+   "views": 2556,
    "reach": 2107,
    "saved": 14,
    "shares": 2,
-   "total_interactions": 146
+   "total_interactions": 147
   },
   {
    "id": "18085750499755625",
@@ -176,15 +190,15 @@
    "id": "17971851111249143",
    "permalink": "https://www.instagram.com/reel/DhdM8fjgDmd/",
    "timestamp": "2026-12-27T15:02:16+0000",
-   "like_count": 85,
-   "comments_count": 64,
+   "like_count": 86,
+   "comments_count": 66,
    "media_product_type": "REELS",
    "caption": "27 Oscar-nominated films used this software this year. It has a free version, and the full course is free too 🎬\n\nCutting",
-   "views": 2311,
+   "views": 2319,
    "reach": 1803,
-   "saved": 60,
+   "saved": 61,
    "shares": 37,
-   "total_interactions": 249
+   "total_interactions": 253
   },
   {
    "id": "18032854985702442",
@@ -208,7 +222,7 @@
    "comments_count": 79,
    "media_product_type": "REELS",
    "caption": "A space telescope took a photo on your birthday 🔭\nSeptember 5 got the Pillars of Creation. December 17 got a rose made o",
-   "views": 2787,
+   "views": 2788,
    "reach": 2155,
    "saved": 9,
    "shares": 4,
@@ -222,11 +236,11 @@
    "comments_count": 618,
    "media_product_type": "REELS",
    "caption": "Harvard's most popular class is FREE online 🎮\nEleven weeks. No experience needed. Free certificate.\n\nYou build a game, l",
-   "views": 22632,
-   "reach": 17863,
-   "saved": 855,
+   "views": 22638,
+   "reach": 17876,
+   "saved": 856,
    "shares": 171,
-   "total_interactions": 2313
+   "total_interactions": 2314
   },
   {
    "id": "18113786360578618",
@@ -278,7 +292,7 @@
    "comments_count": 304,
    "media_product_type": "REELS",
    "caption": "Stanford just put its newest AI class online for FREE 🎓\n9 classes. About 1 hour each. No coding background needed.\n\nHow ",
-   "views": 14894,
+   "views": 14898,
    "reach": 11906,
    "saved": 659,
    "shares": 164,
@@ -288,15 +302,15 @@
    "id": "17871165912677597",
    "permalink": "https://www.instagram.com/reel/DhQ8nUDv8Lh/",
    "timestamp": "2026-12-22T20:48:40+0000",
-   "like_count": 1419,
-   "comments_count": 729,
+   "like_count": 1420,
+   "comments_count": 733,
    "media_product_type": "REELS",
    "caption": "Google, OpenAI, Anthropic and IBM all give out AI badges for FREE 🏅\nAll 4 fit in one weekend: 45 min + 70 min + 2.5 hour",
-   "views": 60336,
+   "views": 60353,
    "reach": 47213,
-   "saved": 3052,
+   "saved": 3053,
    "shares": 725,
-   "total_interactions": 5979
+   "total_interactions": 5985
   },
   {
    "id": "18120985355030740",
@@ -362,7 +376,7 @@
    "comments_count": 1362,
    "media_product_type": "REELS",
    "caption": "Anthropic just released 11 free courses for a job that pays $200K–$300K a year 👀\nThe job: Forward Deployed Engineer (FDE",
-   "views": 77540,
+   "views": 77547,
    "reach": 62492,
    "saved": 5240,
    "shares": 1016,
