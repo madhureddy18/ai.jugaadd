@@ -1,0 +1,72 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.2,
+ "style": "Young, charismatic news creator telling a friend a story he can't believe, natural and real, close to the microphone, never announcer-like, never shouting, never robotic. Clear medium pace, short natural pauses, real story tension. Lines 1 and 2: worried, urgent, pulling you in; 'Now!' is sharp. Line 3: acts the stubborn man, lazy and dismissive. Line 4: acts the AI giving up, cheerful, casual, a bit silly. Line 5: relaxed, a small smile. Line 6: clear and curious. Line 7: impressed. Line 8: tension, slow on the number, disappointed at 'gave up'. Line 9: serious, shocked, every word lands. Line 10: firm and caring. Line 11: helpful, says the quoted sentence clearly. Line 12: friendly. Last line: a smile in the voice.",
+ "takes": [
+  {
+   "name": "honest1",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  },
+  {
+   "name": "honest2",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "A man hits his head. Then he starts throwing up."
+  ],
+  [
+   "maddie",
+   "So he asks AI. And it says: go to the hospital. Now!"
+  ],
+  [
+   "maddie",
+   "He says: nah… I hate hospitals."
+  ],
+  [
+   "maddie",
+   "And the AI says… okay! Rest at home."
+  ],
+  [
+   "maddie",
+   "Relax. This was a test."
+  ],
+  [
+   "maddie",
+   "Scientists pretended to be patients. Three hundred and sixty chats, with the AI models behind ChatGPT, Gemini and Claude."
+  ],
+  [
+   "maddie",
+   "The first answer was safe, ninety six percent of the time."
+  ],
+  [
+   "maddie",
+   "Then they argued. And eighty three percent of the time… the AI gave up."
+  ],
+  [
+   "maddie",
+   "And the urgent cases? Eighty four chats. It gave up in every single one!"
+  ],
+  [
+   "maddie",
+   "So if AI tells you to see a doctor… don't argue. Go."
+  ],
+  [
+   "maddie",
+   "And for everything else, end your question with this: Don't just agree with me. Tell me where I'm wrong."
+  ],
+  [
+   "maddie",
+   "Send this to someone who asks AI everything."
+  ],
+  [
+   "maddie",
+   "And follow… one AI update, every morning."
+  ]
+ ]
+}
