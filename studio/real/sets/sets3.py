@@ -129,7 +129,7 @@ if which=='stash':    # four lit niches in a concrete wall
     mask(x,1.85,z+.72,1.15)
     rbox(1.3,.6,.16,.03,dk,(x,1.85,z+.08))
     area((0,-4,5),(math.radians(55),0,0),5,2,(.55,.75,1),70);area((-4,-3,2),(math.radians(80),0,-.9),2,3,(.4,.7,.8),40)
-    cam((0,-6.4,2.3),(0,2,2.28),53)
+    cam((0,-6.4,2.3),(0,2,2.28),68)
 if which=='blast':    # heavy round door at the end of a concrete tunnel
     wb.inputs[0].default_value=(.02,.03,.03,1);wb.inputs[1].default_value=.4
     con=mat('con',(.17,.18,.17),.85,noise=5);fl=mat('fl',(.06,.065,.065),.25,noise=9,coat=.3);st=mat('st',(.33,.35,.36),.38,1,noise=14);dk=mat('dk',(.07,.08,.085),.45,.8);yl=mat('yl',(.80,.42,.02),.5);rled=mat('rled',(0,0,0),.5,em=(1,.05,.02),es=22);led=mat('led',(0,0,0),.5,em=(.75,1,.88),es=9)
@@ -179,7 +179,7 @@ if which in('studio','desk'):   # night news studio: big screen wall, lit desk
 if which=='poor':     # our escape plan: one inverter, two packets
     wb.inputs[0].default_value=(.02,.02,.045,1);wb.inputs[1].default_value=.45
     wall=mat('wall',(.16,.24,.26),.85,noise=5);tb=mat('tb',(.22,.10,.04),.45,noise=9,coat=.3);inv=mat('inv',(.72,.70,.64),.45);dk=mat('dk',(.03,.03,.035),.5);rd=mat('rd',(.70,.03,.02),.5);gled=mat('gled',(0,0,0),.5,em=(.1,1,.25),es=30);rl=mat('rl',(0,0,0),.5,em=(1,.05,.02),es=30);yl=mat('yl',(.95,.52,.03),.28,coat=1);rr=mat('rr',(.75,.04,.02),.28,coat=1);wx=mat('wx',(.85,.78,.62),.5);fl_=mat('fl_',(0,0,0),.5,em=(1,.55,.16),es=60);wh=mat('wh',(.85,.82,.72),.6);nd=mat('nd',(.95,.70,.25),.5)
-    rbox(12,.3,12,.01,wall,(0,7,4),seg=1);rbox(9,4.4,.3,.04,tb,(0,4.6,1.2))
+    rbox(12,.3,12,.01,wall,(0,7,4),seg=1);rbox(9,4.4,.3,.04,tb,(0,4.6,1.2));rbox(9,.2,3,.02,tb,(0,2.75,-.5));rbox(9,.05,.06,.01,dk,(0,2.63,.45),seg=1)
     rbox(2.5,1.5,1.35,.16,inv,(-.95,5.0,2.03));rbox(1.5,.04,.42,.03,dk,(-1.15,4.24,2.35));sph(.05,gled,(-1.55,4.20,2.38));sph(.05,rl,(-1.30,4.20,2.38))
     for k in range(6):rbox(1.4,.04,.035,.01,dk,(-1.15,4.24,1.62+k*.085))
     cyl(.15,.12,rd,(-.02,4.22,2.33),(math.pi/2,0,0));
@@ -188,7 +188,8 @@ if which=='poor':     # our escape plan: one inverter, two packets
         rbox(.94,.03,.07,.005,wh,(x-.0,4.1+.3*k+.10,2.42),(math.radians(-14),0,r),seg=1)
         for j in range(5):
             bpy.ops.mesh.primitive_torus_add(major_radius=.07+.045*j,minor_radius=.013,location=(x+.13*s*1.0,4.1+.3*k-.14*c,1.86),rotation=(math.radians(76),0,r));bpy.context.object.data.materials.append(nd)
+        cu=bpy.data.curves.new('t','FONT');cu.body='NOODLES';cu.size=.150;cu.align_x='CENTER';cu.extrude=.008;cu.offset=.006;to=bpy.data.objects.new('t',cu);S.collection.objects.link(to);to.data.materials.append(wh);to.location=(x+.13*s-.05*s,4.1+.3*k-.155*c-.05,2.17);to.rotation_euler=(math.radians(76),0,r)
     cyl(.14,.62,wx,(-2.55,3.9,1.66),bv=.03);lathe([(0,0),(.055,.06),(.065,.14),(.03,.27),(0,.36)],fl_,(-2.55,3.9,2.02));cyl(.34,.05,wh,(-2.55,3.9,1.375))
     _p=area((-2.4,3.4,2.5),(math.radians(80),0,-1.2),.35,.35,(1,.55,.20),75);_p.visible_camera=False;_q=area((-1.2,2.2,3.6),(math.radians(48),0,-.2),1.6,1.0,(1,.60,.28),70);_q.visible_camera=False;area((4,1,6),(math.radians(50),0,.8),3,3,(.30,.45,1),110)
-    cam((0,-4.9,3.0),(-.15,5,2.5),57)
+    cam((.0,-4.9,3.4),(.0,5,3.05),78)
 S.render.filepath=f'/home/claude/real/sets/{which}{"_t" if q<40 else ""}.png';bpy.ops.render.render(write_still=True)

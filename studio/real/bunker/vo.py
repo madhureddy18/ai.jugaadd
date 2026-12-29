@@ -1,0 +1,28 @@
+RAW='raw2.wav';TEMPO=1.09;TAIL=0.62
+SEG=[('a',0,1.52,.12,'dark'),('a',1.96,2.72,.16,'house'),('a',3.20,3.99,.08,'notice'),
+('b',4.92,6.52,.34,'power'),('b',7.17,8.20,.20,'well'),('b',8.83,11.73,.18,'tanks'),
+('c',12.47,13.38,.36,'years'),('c',13.68,15.94,.10,'owner'),
+('d',16.92,17.44,.36,'guns'),('d',17.86,18.24,.24,'gold'),('d',18.80,19.72,.26,'pills'),('d',20.13,20.87,.24,'masks'),
+('e',21.74,22.34,.40,'who'),('e',23.17,23.74,.22,'soldier'),('e',24.27,24.81,.22,'spy'),('e',25.83,26.10,.38,'no'),
+('f',26.99,28.56,.34,'man'),('f',29.28,29.93,.30,'sam'),
+('g',30.81,31.54,.38,'asked'),('g',31.99,32.77,.10,'isthere'),('g',33.44,33.90,.24,'hesaid'),('g',34.63,34.93,.26,'just'),('g',35.31,36.16,.06,'under'),('g',36.29,36.84,.08,'heavy'),('g',37.20,37.96,.10,'reinf'),('g',38.69,39.17,.36,'base'),
+('h',39.92,40.77,.36,'alone'),('h',41.50,44.92,.24,'guess'),('h',45.23,46.13,.10,'plan'),
+('i',46.97,48.08,.34,'our'),('i',48.77,49.42,.24,'inv'),('i',50.05,51.08,.20,'noodles'),
+('j',52.01,52.83,.36,'know'),('j',53.00,53.62,.06,'wedont'),('j',54.49,55.10,.28,'nothing'),('j',55.77,57.44,.26,'rich'),('j',57.80,58.88,.14,'exp'),
+('k',59.60,60.57,.34,'strange'),('k',61.32,62.55,.22,'same'),('k',63.05,64.14,.16,'ifai'),('k',64.62,66.06,.16,'nobunk'),
+('l',66.90,67.35,.34,'so'),('l',67.89,68.45,.16,'why'),('l',69.58,71.05,.32,'notai'),('l',71.72,73.51,.24,'bombs'),
+('m',74.57,74.92,.36,'follow'),('m',75.67,76.64,.18,'net')]
+TXT=['If the whole world *goes dark* tonight…','this house *will*','*not notice.*',
+'It makes its *own electricity.*','It has its *own well.*','And tanks that hold more than *five lakh litres* of water.',
+'And years ago,','its owner *told a magazine* what he keeps ready.',
+'*Guns.*','*Gold.*','*Antibiotics.*','*Gas masks.*',
+'So *who is he?*','A *soldier?*','A *spy?*','*No.*',
+'He\'s the man behind *ChatGPT.*','*Sam Altman.*',
+'People *asked him:*','is there a *bunker?*','He said *no.*','Just…','*underground,*','*heavy,*','*reinforced…*','*basements.*',
+'And he\'s *not alone.*','One tech *billionaire* guessed that *more than half* of Silicon Valley\'s *richest*','have an *escape plan.*',
+'And *our* escape plan?','*One inverter.*','And *two packets* of noodles.',
+'So what *do they know,*','that *we don\'t?*','Maybe *nothing.*','Maybe rich people just *get scared…*','in *expensive ways.*',
+'But here\'s the *strange part.*','The *same man* once said:','if *AI goes wrong,*','*no bunker* is going to help *anyone.*',
+'So then…','why *get ready?*','He says it\'s *not* because of *AI.*','It\'s because people are *dropping bombs* again.',
+'*Follow.*','While we *still have* internet.']
+CUES={'five':('tanks','five'),'half':('guess','more'),'any':('nobunk','anyone'),'drop':('bombs','dropping'),'two':('noodles','two'),'bill':('guess','billionaire')}

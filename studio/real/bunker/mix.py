@@ -1,0 +1,41 @@
+import sys;sys.path.insert(0,'/home/claude/real');from groove import *
+M=Mix('/home/claude/real/bunker');C=M.C;D=M.D;f=M.f
+CH=[[45,57,60,64,69],[45,57,60,64,71],[41,57,60,65,69],[40,56,59,62,64]]
+groove(M,84,CH,0,D-.45,swing=.04,arp=.40,pad_=1.05,perc=.30,hat=.35,arpcut=1700,off=[(0,3.4),(18.4,19.3),(20.6,21.2),(23.6,24.9),(42.4,47.7),(50.4,52.6)])
+f(0,boom(2.2,32),.8);f(0,shim(1.6),.15)
+for i in range(9):f(1.12+.105*i,clunk(150+8*i),.5-.02*i,-.6+.15*i);f(1.13+.105*i,tick(),.3,-.6+.15*i)
+f(1.1,tape(1.2,500,90),.35);f(2.1,boom(1.6,34),.7);f(C['notice']-.02,thud(),.6)
+cutw(M,3.45,.5,.5)
+for x,n in((C['power']+.35,84),(C['well']+.10,88)):f(x,tap(),.6);f(x+.02,ding(2093,10),.22);f(x+.2,fwip(.25),.35)
+f(C['well']-.25,sw(.45),.35);c=C['tanks'];f(c-.25,sw(.5),.4);f(c,pop(420),.5)
+for i in range(26):f(c+.35+.062*i,pop(300+14*i),.16,.6*np.sin(i))
+f(C['five']+.65,bell(86),.35);f(C['five']+.65,thud(),.7)
+cutw(M,9.3,.45,.4);f(C['owner']-.15,fwip(.35),.5);f(C['owner']+.02,clunk(300),.4)
+cutw(M,12.72,.45,.4)
+for i,x in enumerate((C['guns'],C['gold'],C['pills'],C['masks'])):f(x-.12,sw(.3),.4);f(x,thud(),1.);f(x,clunk((160,420,300,190)[i]),.8);f(x,boom(1.2,38),.6)
+f(C['gold']+.02,bell(93),.3);coins(M,C['gold'],.3,6);f(C['masks']+.1,tape(.7,300,180),.2)
+cutw(M,16.25,.4,.4);f(C['who'],pop(420),.5);f(C['soldier'],pop(480),.7,-.4);f(C['spy'],pop(560),.7,.4);n=C['no']
+for i in range(2):f(n+.08*i,clunk(170),.9,(-.4,.4)[i]);f(n+.08*i,zap(300),.2)
+f(n,thud(),1.)
+cutw(M,19.27,.45,.4);f(C['man'],pop(360),.4);f(C['man']+.62,clunk(260),.6);s=C['sam'];f(s-.7,rise(.7),.42);f(s+.02,boom(2.0,32),1.);f(s+.02,crash(1.6),.14);f(s+.22,thud(),1.);f(s+.05,shim(1.3),.3)
+cutw(M,22.02,.45,.45);f(C['isthere'],pop(420),.4);f(C['isthere']+.18,clunk(280),.6);h=C['hesaid']+.25;f(h,thud(),1.);f(h,boom(1.2,38),.7)
+for x,p,g in((C['under'],210,.8),(C['heavy'],180,.95),(C['reinf'],150,1.1)):f(x,clunk(p),g);f(x,thud(),g);f(x,boom(1.1,36),.5)
+b=C['base'];f(b,pop(700),.7);f(b+.03,bell(81),.35);f(b+.15,tape(.4,500,260),.2)
+cutw(M,28.12,.4,.35);f(C['alone'],pop(420),.6);f(C['guess']-.25,fwip(.35),.45)
+for i in range(10):f(C['guess']+.10+.05*i,tick(),.4)
+for i in range(6):f(C['half']+.10*i,pop(440+70*i),.5,.5*np.sin(i));f(C['half']+.10*i,ding(1760+140*i,12),.14)
+f(C['plan'],clunk(260),.6);f(C['plan'],bell(86),.3)
+cutw(M,33.57,.4,.3);o=C['our'];f(o,pop(420),.5);f(o+.70,clunk(140),1.);f(o+.70,tape(.5,420,80),.4);i_=C['inv']
+for i in range(2):f(i_+.02+.16*i,zap(1500),.16)
+f(i_,thud(),.7);n=C['noodles'];f(n-.2,sw(.35),.35);f(n,pop(620),.7);f(C['two'],pop(760),.6);f(n+.45,ding(2349,9),.2)
+cutw(M,36.95,.4,.35);f(C['know'],pop(300),.6);f(C['know']+.05,bell(76),.3);f(C['nothing']+.08,pop(260),.6);f(C['rich'],pop(420),.5);f(C['rich']+.55,clunk(260),.6);e=C['exp'];f(e,pop(560),.5)
+for i in range(14):f(e+.1+.06*i,tick(),.4)
+coins(M,e+.2,.8,14,.14);f(e+.95,bell(88),.3)
+cutw(M,42.47,.45,.5);f(C['strange'],thud(),.7);f(C['same'],fwip(.35),.45);q=C['nobunk'];f(q-.6,rise(.6),.35);f(q,boom(1.8,32),1.);f(q,thud(),1.);f(C['any'],clunk(180),.7);f(C['any'],boom(1.3,36),.5)
+f(47.55,sw(.6),.35);f(C['why'],pop(420),.6);x=C['notai'];f(x+.35,pop(340),.5);f(x+.95,sw(.3),.45);f(x+1.1,clunk(200),.5);b=C['bombs']+.30
+for i,d in enumerate((0,.42,.95,1.45,2.0)):f(b+d+.08,boom(1.9,28+3*(i%3)),.9-.08*i,(-.6,.2,-.4,.5,-.7)[i])
+f(C['drop'],thud(),.7)
+cutw(M,52.67,.4,.3);f(C['follow']+.62,tap(),.9);f(C['follow']+.64,bell(88),.3);n=C['net']+.45
+for i in range(4):f(n+.13*i,zap(900-160*i),.16)
+f(D-.42,clunk(130),1.);f(D-.42,tape(.4,500,60),.5)
+M.out(.12,.34)
