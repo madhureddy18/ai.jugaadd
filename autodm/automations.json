@@ -1563,6 +1563,32 @@
       "comment_replies_off": [],
       "only_keywords": false,
       "shared_reel": true
+    },
+    {
+      "id": "crazy",
+      "active": true,
+      "reel": "",
+      "reels": [],
+      "caption_has": "#crazyclaudeedit",
+      "reel_first": true,
+      "keywords": [
+        "crazy"
+      ],
+      "comment_replies": [],
+      "opening": "Hey {{name}} 🤯 Want the full CRAZY edit setup? Tap below 👇",
+      "opening_button": "Send it 🎬",
+      "follow_gate": true,
+      "follow_text": "Almost there {{name}}! 😄 The link is for followers. Follow @maddiee.makess and tap below 👇",
+      "follow_button": "I followed ✅",
+      "final_text": "Here you go {{name}} 🎬 The PDF with the Claude setup, the master prompt and one prompt per effect 👇",
+      "link_label": "Get the PDF 🎬",
+      "link": "https://madhureddy18.github.io/ai.jugaadd/p/crazy/",
+      "direct": false,
+      "direct_text": "Here you go {{name}} 🎬 The full CRAZY edit setup https://madhureddy18.github.io/ai.jugaadd/p/crazy/",
+      "any_comment": true,
+      "comment_replies_off": [],
+      "only_keywords": false,
+      "shared_reel": true
     }
   ],
   "default": null,
