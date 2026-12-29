@@ -1,0 +1,39 @@
+name: render 3D reel (sharded)
+on:
+  workflow_dispatch:
+    inputs:
+      scene: { description: 'Scene in studio/maddie3d (name without .js); audio = studio/real/<scene>/mix.wav', default: 'crazy' }
+      samples: { description: 'Sub-frames per frame (motion blur + lens blur)', default: '12' }
+permissions:
+  contents: write
+jobs:
+  frames:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: studio }
+      - run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - run: mkdir kit && cd kit && npm init -y >/dev/null && PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm i --silent three@0.160.0 playwright-core@1.47.0
+      - run: cd kit && NODE_PATH=$PWD/node_modules node ../studio/maddie3d/shard.js "${{ github.event.inputs.scene }}.js" ${{ matrix.shard }} 12 "${{ github.event.inputs.samples }}" $GITHUB_WORKSPACE/seg_$(printf %02d ${{ matrix.shard }}).mp4
+      - uses: actions/upload-artifact@v4
+        with: { name: 'seg-${{ matrix.shard }}', path: 'seg_*.mp4', retention-days: 3 }
+  join:
+    needs: frames
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: studio }
+      - run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - uses: actions/download-artifact@v4
+        with: { path: segs, pattern: 'seg-*', merge-multiple: true }
+      - run: |
+          S="${{ github.event.inputs.scene }}"; ls segs/seg_*.mp4 | sort | sed "s#^#file '$PWD/#;s#\$#'#" > l.txt
+          mkdir -p pub/autodm; ffmpeg -v error -y -f concat -safe 0 -i l.txt -i studio/real/$S/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -shortest -movflags +faststart pub/$S.mp4
+          cd pub && echo '{"git":{"deploymentEnabled":false}}' > autodm/vercel.json && git init -q && git checkout -q -b render-out-$S
+          git -c user.name=render-bot -c user.email=bot@users.noreply.github.com add -A && git -c user.name=render-bot -c user.email=bot@users.noreply.github.com commit -qm "render ${{ github.run_id }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" render-out-$S
