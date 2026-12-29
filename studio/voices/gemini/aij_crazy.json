@@ -1,0 +1,84 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.3,
+ "style": "A young charismatic creator discovering he has a superpower: the video around him obeys every word he says. Natural, real, close to the microphone, never announcer-like, never robotic. Leave a clear one second pause between lines. Line 1: hushed secret, then 'Lights!' is a sharp command. Lines 2 to 4: playful, giving orders, enjoying it more each time. Line 5 'Freeze!': sudden and sharp. Line 6: a slow, breathy whisper. Lines 7 to 9: growing excitement, amazed. Line 10: loud. Line 11: a huge joyful shout. Line 12: suddenly tiny, calm and quiet. Line 13: relaxed, honest, proud. Line 14: slow, a little smug. Line 15: warm and friendly. Last line: a smile in the voice, 'you talk, it edits' said slowly.",
+ "takes": [
+  {
+   "name": "crazy1",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  },
+  {
+   "name": "crazy2",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "This edit… can hear me! Watch. Lights!"
+  ],
+  [
+   "maddie",
+   "Put the text behind me."
+  ],
+  [
+   "maddie",
+   "Now… in front!"
+  ],
+  [
+   "maddie",
+   "Now put it inside the room."
+  ],
+  [
+   "maddie",
+   "Freeze!"
+  ],
+  [
+   "maddie",
+   "Okay… now move."
+  ],
+  [
+   "maddie",
+   "Make it rain!"
+  ],
+  [
+   "maddie",
+   "Make it Tokyo!"
+  ],
+  [
+   "maddie",
+   "Make it space!"
+  ],
+  [
+   "maddie",
+   "Louder!"
+  ],
+  [
+   "maddie",
+   "LOUDER!"
+  ],
+  [
+   "maddie",
+   "Now stop."
+  ],
+  [
+   "maddie",
+   "No After Effects. No editing app. I just told Claude what I wanted."
+  ],
+  [
+   "maddie",
+   "And every single thing you saw… is code."
+  ],
+  [
+   "maddie",
+   "Want my full setup? Comment CRAZY, and I'll send you the PDF."
+  ],
+  [
+   "maddie",
+   "And follow. Next time… you talk. It edits."
+  ]
+ ]
+}
