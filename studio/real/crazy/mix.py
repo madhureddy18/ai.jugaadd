@@ -56,5 +56,7 @@ f(k+.12,boom(1.2,36),1.);f(k+.12,crash(1.),.10);typing(M,k-.05,.42,5,.6);f(k+.46
 p=C['k_pdf']-.15
 for i in range(4):f(p+.06*i,fwip(.15),.35,.4)
 f(C['follow']+.05,pop(600),.4);f(C['you'],thud(),1.);f(C['you'],sub(.8,44),.5);f(C['edits']-.2,rise(.2),.4);f(C['edits'],boom(1.,38),1.);f(C['edits'],bell(93),.35)
+e0=C['edits']+.06
+for i,q in enumerate((0,.20,.42,.64)):f(e0+q-.04,fwip(.14),.6,[-.5,.5,-.4,0][i]);f(e0+q,clunk([140,220,110,300][i]),.8);f(e0+q,sub(.35,46),.5)
 f(D-.14,tap(),1.);f(D-.14,clunk(400),.9)
 M.out(.115,.42)
