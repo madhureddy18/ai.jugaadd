@@ -1,0 +1,40 @@
+import sys;sys.path.insert(0,'/home/claude/real');from groove import *
+M=Mix('/home/claude/real/honest');C=M.C;D=M.D;f=M.f
+CH=[[45,57,60,64,69],[41,57,60,65,69],[43,55,59,62,67],[40,56,59,64,68]]
+groove(M,96,CH,0,D-.02,swing=.06,arp=.55,pad_=.85,perc=.45,off=[(0,2.40),(10.0,12.44),(24.2,25.4),(31.2,33.2)])
+f(.02,creak(.35),.4) if 'creak' in globals() else f(.05,sw(.3),.4)
+f(.37,clunk(170),1.);f(.37,thud(),1.);f(.37,boom(1.2,40),.7);f(.40,bell(96),.25)
+for i in range(7):f(.55+.12*i,ding([2093,2349,2637,3136][i%4],9),.10,.7*np.sin(i*2))
+f(1.45,tape(.9,420,140),.28)
+cutw(M,2.42,.45,.5);f(C['ask']+.03,pop(420),.6)
+for i in range(5):f(C['ask']+.85+.17*i,tick(),.35)
+f(C['hosp']-.05,pop(620),.6);n=C['now'];f(n,boom(1.2,40),.8);f(n,clunk(300),.7)
+for i in range(3):f(n+.02+.22*i,zap(760),.22);f(n+.12+.22*i,zap(560),.20)
+f(C['he']-.05,sw(.4),.35);f(C['nah'],pop(330),.7);f(C['hate'],pop(360),.5)
+for i in range(4):f(C['okay']+.25+.17*i,tick(),.35)
+o=C['ok2'];f(o,pop(760),.7);f(o+.03,ding(2093,8),.2);f(o,tape(.4,600,200),.18);r=C['rest']+.42;f(r+.06,thud(),1.);f(r+.06,clunk(200),.8);f(r+.08,boom(1.,38),.5)
+cutw(M,10.78,.45,.4);f(C['test'],thud(),.8);f(11.36,thud(),.8);f(11.57,clunk(260),.8);f(11.57,bell(88),.25)
+cutw(M,12.46,.45,.45);s=C['sci'];f(s,fwip(.3),.5);f(s+.42,fwip(.35),.3);f(s+.95,fwip(.3),.3);a=C['n360'];f(a-.12,sw(.4),.4)
+for i in range(26):f(a+.036*i,tick(),.35+.2*i/26,.6*np.sin(i))
+f(a+.95,ding(2637,8),.25);f(a+.95,thud(),.6);f(C['models']-.05,fwip(.3),.4)
+for i,x in enumerate((C['chatgpt']-.05,C['gemini'],18.30)):f(x,pop(480+130*i),.7,(-.4,.4,0)[i]);f(x+.02,bell(84+3*i),.2)
+q=C['n96'];f(C['first'],pop(560),.6);f(q-.4,rise(.4),.25)
+for i in range(16):f(q+.035*i,tick(),.35)
+f(q+.58,bell(91),.4);f(q+.58,shim(1.),.3)
+q=C['argued']
+for i in range(4):f(q+.144*i,pop([300,380,340,280][i]),.7,(-.5,.5)[i%2]);f(q+.144*i,clunk(200+30*i),.4)
+b=C['n83'];f(b,sw(.35),.4);f(b,tape(.9,700,160),.28)
+for i in range(22):f(b+.05+.038*i,tick(),.4)
+f(b+.92,thud(),.8);g=C['gaveup'];f(g-.4,rise(.4),.35);f(g+.02,boom(1.6,34),1.);f(g+.02,clunk(150),.8);f(g+.02,crash(1.3),.12)
+cutw(M,25.5,.4,.4);f(C['urgent'],pop(420),.6);n=C['n84']
+for i in range(14):f(n+.042*i,tick(),.4)
+e=C['every']
+for i in range(28):f(e+.05*i,clunk(240+9*i),.26,.6*np.sin(i))
+f(e+1.36,thud(),.9);z=C['single']+.30;f(z+.05,thud(),1.);f(z+.05,boom(1.3,36),.7)
+cutw(M,30.03,.45,.4);d=C['doctor'];f(d,pop(520),.4);f(d+.87,thud(),.7);f(C['dont'],thud(),1.);f(C['dont'],clunk(190),.7);x=C['go'];f(x-.3,rise(.3),.35);f(x,boom(1.5,36),.9);f(x,bell(88),.5);f(x,crash(1.3),.13);f(x+.05,shim(1.2),.35)
+cutw(M,33.28,.4,.4);typing(M,33.45,.7,16,.4);f(C['end'],pop(560),.5);typing(M,C['agree'],.8,20,.5);f(C['agree']+.7,fwip(.3),.35);typing(M,C['wrong'],.8,20,.5);f(C['wrong']+.7,fwip(.3),.35);f(C['wrong']+1.0,tap(),.9);f(C['wrong']+1.03,bell(91),.35)
+cutw(M,37.72,.4,.35);s=C['send']
+for i in range(4):f(s+.12+.07*i,pop(430+80*i),.4)
+o=C['someone'];f(o+.15,tap(),.8);f(o+.17,ding(2093,8),.25);f(o+.55,sw(.7),.5)
+cutw(M,40.1,.4,.35);f(C['follow']+.62,tap(),.9);f(C['follow']+.64,bell(88),.35);coins(M,C['follow']+.65,.4,7);f(D-.5,rise(.5),.3)
+M.out(.10,.36)
