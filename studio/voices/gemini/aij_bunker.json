@@ -1,0 +1,72 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.2,
+ "style": "Young, charismatic storyteller presenting a news mystery, like a sharp TV news anchor who enjoys the secret: calm, low, confident, dry wit, close to the microphone. Never shouting, never robotic, never rushed. Facts land one by one with short pauses that create suspense. Lines 1 to 3: cool, mysterious. Line 4: the list, each item slow and separate. Line 5: playful questions, then a tiny pause and 'No.' flat. Line 6: the reveal, quiet and heavy. Line 7: amused, dry pause before 'basements'. Line 8: intrigued. Line 9: funny, self-mocking, deadpan. Line 10: genuinely curious, then a shrug. Line 11: leaning in, serious, slow. Line 12: a quiet punchline. Line 13: a small smile.",
+ "takes": [
+  {
+   "name": "bunker1",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  },
+  {
+   "name": "bunker2",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "If the whole world goes dark tonight… this house will not notice."
+  ],
+  [
+   "maddie",
+   "It makes its own electricity. It has its own well. And tanks that hold more than five lakh litres of water."
+  ],
+  [
+   "maddie",
+   "And years ago, its owner told a magazine what he keeps ready."
+  ],
+  [
+   "maddie",
+   "Guns. Gold. Antibiotics. Gas masks."
+  ],
+  [
+   "maddie",
+   "So who is he? A soldier? A spy? … No."
+  ],
+  [
+   "maddie",
+   "He's the man behind ChatGPT. Sam Altman."
+  ],
+  [
+   "maddie",
+   "People asked him: is there a bunker? He said no. Just underground, heavy, reinforced… basements."
+  ],
+  [
+   "maddie",
+   "And he's not alone. One tech billionaire guessed that more than half of Silicon Valley's richest have an escape plan."
+  ],
+  [
+   "maddie",
+   "And our escape plan? One inverter. And two packets of noodles."
+  ],
+  [
+   "maddie",
+   "So what do they know, that we don't? Maybe nothing. Maybe rich people just get scared… in expensive ways."
+  ],
+  [
+   "maddie",
+   "But here's the strange part. The same man once said: if AI goes wrong, no bunker is going to help anyone."
+  ],
+  [
+   "maddie",
+   "So then… why get ready?"
+  ],
+  [
+   "maddie",
+   "Follow. While we still have internet."
+  ]
+ ]
+}
