@@ -2,7 +2,7 @@
  "model": "gemini-3.8-flash-tts",
  "fallback_models": [],
  "temperature": 1.2,
- "style": "Young, charismatic storyteller presenting a news mystery, like a sharp TV news anchor who enjoys the secret: calm, low, confident, dry wit, close to the microphone. Never shouting, never robotic, never rushed. Facts land one by one with short pauses that create suspense. Lines 1 to 3: cool, mysterious. Line 4: the list, each item slow and separate. Line 5: playful questions, then a tiny pause and 'No.' flat. Line 6: the reveal, quiet and heavy. Line 7: amused, dry pause before 'basements'. Line 8: intrigued. Line 9: funny, self-mocking, deadpan. Line 10: genuinely curious, then a shrug. Line 11: leaning in, serious, slow. Line 12: a quiet punchline. Line 13: a small smile.",
+ "style": "Young, charismatic storyteller presenting a news mystery, like a sharp TV news anchor who enjoys the secret: calm, low, confident, dry wit, close to the microphone. Never shouting, never robotic, never rushed. Facts land one by one with short pauses that create suspense. Lines 1 to 3: cool, mysterious. Line 4: the list, each item slow and separate. Line 5: playful questions, then a tiny pause and 'No.' flat. Line 6: the reveal, quiet and heavy. Line 7: amused, dry pause before 'basements'. Line 8: intrigued. Line 9: funny, self-mocking, deadpan. Line 10: genuinely curious, then a shrug. Line 11: leaning in, serious, slow. Line 12: a soft question, then the answer, quiet and heavy. Line 13: a small smile.",
  "takes": [
   {
    "name": "bunker1",
@@ -62,7 +62,7 @@
   ],
   [
    "maddie",
-   "So then… why get ready?"
+   "So then… why get ready? He says it's not because of AI. It's because people are dropping bombs again."
   ],
   [
    "maddie",
