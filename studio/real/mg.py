@@ -206,7 +206,7 @@ def caps2(im,t,T,base=366,acc='#ffd23f',sz=72):
                 b=p.out();b=cv2.add(cv2.convertScaleAbs(cv2.GaussianBlur(b,(0,0),12),alpha=1.5),cv2.convertScaleAbs(cv2.GaussianBlur(b,(0,0),3),alpha=.8));q=o.out();al=q[:,:,3];return cv2.add(cv2.multiply(b,cv2.merge([255-al]*4),scale=1/255.),q)
             sp=memo(('cap',id(T),i),f);k=eo(pr(t,c['s']-.03,c['s']+.13));place(im,sp,W/2,base-20+(1-k)*22,.94+.06*k,a=.45+.55*k,sh=0)
     return im
-def cta(im,t,C,kw,mat,acc,y=640,btn=None,p2='or send me this reel'):
+def cta(im,t,C,kw,mat,acc,y=640,btn=None,p2='or send me this reel',hh=None):
     a=C['comment']-.05;e=C['cend']
     if t<a or t>e:return im
     out=1-pr(t,e-.2,e);k=back(pr(t,a,a+.45),1.6);n=len(kw)
@@ -214,7 +214,7 @@ def cta(im,t,C,kw,mat,acc,y=640,btn=None,p2='or send me this reel'):
         p=Pad(920,430);p.rr(0,0,920,430,64,btn or acc,1);p.rr(0,0,920,430,64,p.lg(0,0,0,430,(0,'#ffffff',.30),(.45,'#ffffff',.03),(1,'#000000',.22)));p.rr(0,0,920,430,64,None,1,'#ffffff',4,.5)
         p.rr(300,50,62,46,16,'#ffffff');p.ln([(316,90),(312,114),(340,92)],0,'#fff',1,True,'#ffffff');p.tx('Comment',385,92,62,'#ffffff',1,'Inter Bold');return p.out()
     sp=memo(('cta',kw),f);pu=1+.018*math.sin((t-a)*7)*(t>a+.6);place(im,sweep(sp,((t-a-.7)%1.6)/.8,.35,90),540,y,k*pu,rx=(1-k)*40+3*math.sin(t*1.3),ry=4*math.sin(t*1.1),a=cl(k*2)*out,glow=(BGR(acc),.75),gr=46)
-    word3d(im,kw,mat,540,y+62,170 if n<6 else 160,drop(t,C['kw']-.16,.045,420,.45),out*1.,sw=((t-C['kw']-.8)%1.7)/1.0,sh=.55)
+    word3d(im,kw,mat,540,y+62,hh or (170 if n<6 else 160),drop(t,C['kw']-.16,.045,420,.45),out*1.,sw=((t-C['kw']-.8)%1.7)/1.0,sh=.55)
     b=C['send']-.05
     if t>b:
         k2=back(pr(t,b,b+.42),1.6)
