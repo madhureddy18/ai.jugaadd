@@ -1,0 +1,52 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.2,
+ "style": "Young friend sharing a slightly spooky secret late at night on New Year's Eve, playful and conspiratorial, then warm and honest. Natural, real, warm, close to the microphone, short pauses before each punchline. Never announcer-like, never shouting, never robotic, clear medium-fast pace. Line 1: whispery, spooky hook. Line 2: urgent, fun. Line 3: quick list, each one a little more personal. Line 4: a pause, honest, hit in the heart. Line 5: hopeful, energy. Line 6: amused, a little embarrassed. Line 7: direct, friendly. Line 8: warm, smiling.",
+ "takes": [
+  {
+   "name": "year1",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  },
+  {
+   "name": "year2",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "ChatGPT has been listening to you all year."
+  ],
+  [
+   "maddie",
+   "So ask it one question… before midnight on December thirty first!"
+  ],
+  [
+   "maddie",
+   "What did I worry about? What did I keep starting? And what did I never finish?"
+  ],
+  [
+   "maddie",
+   "It doesn't guess. It looks at what you really asked."
+  ],
+  [
+   "maddie",
+   "Then it picks just three things for twenty twenty seven."
+  ],
+  [
+   "maddie",
+   "Mine said… stop planning. Start posting. Ouch!"
+  ],
+  [
+   "maddie",
+   "Want the exact prompt? Comment YEAR, or send me this reel."
+  ],
+  [
+   "maddie",
+   "And follow. Happy new year!"
+  ]
+ ]
+}

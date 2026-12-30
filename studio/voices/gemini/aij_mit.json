@@ -1,0 +1,48 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.2,
+ "style": "Young, excited friend who just found something unbelievable and free, and can't wait to tell you. Natural, real, warm, close to the microphone, short pauses before each punchline. Never announcer-like, never shouting, never robotic, clear medium-fast pace. Line 1: big hook, surprise on 'free'. Line 2: curious, impressed. Line 3: helpful, quick. Line 4: playful, delighted on 'music'. Line 5: reassuring, kind. Line 6: direct and friendly. Line 7: a smile.",
+ "takes": [
+  {
+   "name": "mit1",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  },
+  {
+   "name": "mit2",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "M I T starts its AI class on January fourth. And you can take it at home. For free!"
+  ],
+  [
+   "maddie",
+   "It teaches how ChatGPT, face unlock and AI images really work."
+  ],
+  [
+   "maddie",
+   "The last full class is already online. All of it."
+  ],
+  [
+   "maddie",
+   "And in the first lab… you teach a computer to make music!"
+  ],
+  [
+   "maddie",
+   "New to AI? MIT has a free beginner course too. Start there."
+  ],
+  [
+   "maddie",
+   "Want both links, and a simple plan? Comment MIT, or send me this reel."
+  ],
+  [
+   "maddie",
+   "And follow, for more like this."
+  ]
+ ]
+}

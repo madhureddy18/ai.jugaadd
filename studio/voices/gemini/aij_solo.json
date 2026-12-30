@@ -1,0 +1,52 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.2,
+ "style": "Young, charismatic storyteller telling a friend about a real person who beat the system. Cool, a little cinematic, impressed. Natural, real, warm, close to the microphone, short pauses before each punchline. Never announcer-like, never shouting, never robotic, clear medium-fast pace. Line 1: slow and heavy, disbelief on 'two million dollars a year'. Line 2: dry, one beat each. Line 3: simple, quiet. Line 4: turning point, energy rises. Line 5: quick rhythm, building. Line 6: calm, powerful. Line 7: direct, friendly. Line 8: a smile.",
+ "takes": [
+  {
+   "name": "solo1",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  },
+  {
+   "name": "solo2",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "One man. Zero employees. More than two million dollars a year!"
+  ],
+  [
+   "maddie",
+   "No office. No boss. No team."
+  ],
+  [
+   "maddie",
+   "He just builds small websites. Alone."
+  ],
+  [
+   "maddie",
+   "And today, AI can do the other jobs."
+  ],
+  [
+   "maddie",
+   "One finds ideas. One builds. One writes. One answers customers. And one checks the money."
+  ],
+  [
+   "maddie",
+   "You do the one job AI can't. You decide."
+  ],
+  [
+   "maddie",
+   "Want all five, ready to copy? Comment SOLO, or send me this reel."
+  ],
+  [
+   "maddie",
+   "And follow. Your team starts today."
+  ]
+ ]
+}
