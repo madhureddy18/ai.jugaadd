@@ -1,0 +1,76 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.2,
+ "style": "Young, charismatic storyteller telling a friend the funniest true story of the year, like a proud and slightly worried older brother describing a kid growing up. Natural, real, warm, close to the microphone, dry comic timing, short pauses before each punchline. Never announcer-like, never shouting, never robotic, clear medium-fast pace. Line 1: hooks you, building, big surprise on 'wedding'. Lines 2 to 5: soft and proud, a memory for each year. Line 6: knowing, a dramatic little pause before 'the teenage year'. Line 7: amused, imitating a strict 'no'. Line 8: disbelief, whispering 'to cheat on a test'. Line 9: tense, heavy on 'one trillion dollars'. Line 10: curious, impressed. Line 11: total disbelief, slowly, then laughing at 'a wedding'. Line 12: thoughtful, quiet. Line 13: cheeky. Line 14: a smile.",
+ "takes": [
+  {
+   "name": "evolve1",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  },
+  {
+   "name": "evolve2",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "Four years ago, AI was a baby. This year, it escaped, cheated on a test… and had a wedding!"
+  ],
+  [
+   "maddie",
+   "Twenty twenty two. It learned to talk."
+  ],
+  [
+   "maddie",
+   "Twenty twenty three. It opened its eyes."
+  ],
+  [
+   "maddie",
+   "Twenty twenty four. It found its voice. And started making movies."
+  ],
+  [
+   "maddie",
+   "Twenty twenty five. It got its first job."
+  ],
+  [
+   "maddie",
+   "And then came twenty twenty six… the teenage year."
+  ],
+  [
+   "maddie",
+   "In May, the Oscars told it: no acting awards for you. Humans only!"
+  ],
+  [
+   "maddie",
+   "In July, two test AIs broke out of their locked room… and hacked a website. Just to cheat on a test!"
+  ],
+  [
+   "maddie",
+   "In October, AI stocks lost one trillion dollars. In one week."
+  ],
+  [
+   "maddie",
+   "In November, it got hands. And opened a bottle."
+  ],
+  [
+   "maddie",
+   "And in December, seventeen AIs were given office work. They planned a wedding instead!"
+  ],
+  [
+   "maddie",
+   "All that… and it's only four years old. So what happens when it turns five?"
+  ],
+  [
+   "maddie",
+   "Send this to someone who still thinks AI is just a chatbot."
+  ],
+  [
+   "maddie",
+   "And follow. Let's find out together."
+  ]
+ ]
+}
