@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The one question for 31 December</title>
+<meta name="description" content="A prompt that looks back at your year and picks three things for 2027.">
+<style>
+:root{--bg:#0c0c12;--card:#16161f;--ink:#f3f3f8;--mute:#a4a4ba;--red:#3fe0b0;--grn:#36e27a;--y:#ffd34a;--org:#ff8a3d;--line:rgba(255,190,61,.28)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:680px;margin:0 auto;padding:0 16px 60px}
+.hero{padding:34px 4px 10px}.hero h1{margin:0 0 6px;font-size:clamp(28px,8vw,40px);line-height:1.1;color:var(--red)}.hero p{margin:0;color:var(--mute)}
+.rule{background:rgba(54,226,122,.1);border:1px solid rgba(54,226,122,.5);border-radius:14px;padding:12px 14px;margin:18px 0}
+.warn{background:rgba(255,138,61,.1);border:1px solid rgba(255,138,61,.55);border-radius:14px;padding:12px 14px;margin:18px 0}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px 12px;margin:12px 0}
+.card h2{margin:0 0 8px;font-size:18px;padding-right:34px}.num{position:absolute;top:12px;right:14px;color:var(--y);font-weight:800}
+.card ul,.card ol{margin:6px 0 8px;padding-left:20px}.card li{margin:5px 0}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid rgba(255,255,255,.08);padding:7px 4px;text-align:left;vertical-align:top}th{color:var(--mute);font-weight:600}
+.free{color:var(--grn);font-weight:700}.part{color:var(--org);font-weight:700}
+.foot{color:var(--mute);font-size:13px;margin-top:22px}a{color:var(--y)}
+.pr{position:relative;background:#0a0a10;border:1px solid var(--line);border-radius:12px;padding:12px 14px 46px;margin:10px 0;white-space:pre-wrap;font:14px/1.55 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+.cp{position:absolute;right:10px;bottom:8px;background:var(--y);color:#111;border:0;border-radius:9px;padding:8px 14px;font:700 13px system-ui}</style></head>
+<body><main>
+<div class="hero"><p>🎬 from @maddiee.makess</p><h1>Ask it before midnight</h1><p>One prompt. Your whole year. Three things for 2027.</p></div>
+<div class="card"><h2>The prompt</h2><p>Paste it into the ChatGPT you used all year. It also works in Claude and Gemini if memory is on.</p><div class="pr">Look back at everything I asked you in 2026, using your memory and our past chats. Don’t flatter me and don’t guess. If you can’t see something, say so.
+
+Tell me:
+1. What did I worry about most? Show me 3 examples from our chats.
+2. What did I keep starting again and again?
+3. What did I start and never finish?
+4. What did I get better at, even if I didn’t notice?
+
+Then pick only THREE things for my 2027:
+- one thing to stop
+- one thing to start
+- one thing to finish
+
+For each one, give me the reason in one line and a first step I can do on January 1st in 15 minutes.
+
+End with one honest sentence I should read again on 31 December 2027.</div></div>
+<div class="card"><h2>Check this first</h2><ul><li>In ChatGPT open <b>Settings → Personalization → Memory</b>. Saved memories and chat history should be on.</li><li>The free plan remembers less, mostly recent chats. Paid plans look further back.</li><li>If memory was off all year, use the way below.</li></ul></div>
+<div class="card"><h2>No memory? Do this</h2><p>Scroll your chat list and paste the titles you see. Even 30 titles tell a story.</p><div class="pr">Here are the titles of my chats from 2026: [PASTE TITLES]
+Use only these. Find what I worried about, what I kept starting, and what I never finished. Ask me up to 3 questions if you are unsure. Then pick only three things for my 2027: one to stop, one to start, one to finish, each with a 15-minute first step.</div></div>
+<div class="card"><h2>Make it stick</h2><div class="pr">Turn those three things into a note for my phone’s lock screen. Under 20 words. No emojis.</div></div>
+<div class="warn"><b>Good to know:</b> it only knows what you typed, so it can be wrong about you. It’s a mirror, not a doctor. If this year was really heavy, please talk to someone you trust too.</div>
+<p class="foot">Made by @maddiee.makess · App details checked 30 Dec 2026. Settings can move, so check inside your app.</p>
+</main><script>document.querySelectorAll('.pr').forEach(function(d){var t=d.textContent,b=document.createElement('button');b.className='cp';b.textContent='Copy';b.onclick=function(){function ok(){b.textContent='Copied ✓';setTimeout(function(){b.textContent='Copy'},1500)}if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,sel);else sel();function sel(){var r=document.createRange();r.selectNodeContents(d.firstChild);var s=getSelection();s.removeAllRanges();s.addRange(r)}};d.appendChild(b)})</script></body></html>
