@@ -1,0 +1,64 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.2,
+ "style": "Young, curious friend showing you an experiment he just ran himself. Excited but relaxed, playful, reacting for real to what he hears. Natural, warm, close to the microphone, short pauses before each punchline. Never announcer-like, never shouting, never robotic, clear medium-fast pace. Line 1: big hook, mischievous on 'so we tried it'. Line 2: explaining simply, amused. Line 3: lowers his voice, expectant. Line 4: laughing, cringing. Line 5: curious. Line 6: surprised, impressed. Line 7: quiet, almost a whisper, goosebumps. Line 8: amazed, honest. Line 9: proud, simple. Line 10: direct, friendly. Line 11: a smile.",
+ "takes": [
+  {
+   "name": "song1",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  },
+  {
+   "name": "song2",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "M I T says you can teach a computer to make music. So… we tried it!"
+  ],
+  [
+   "maddie",
+   "We gave it eight hundred old Irish songs. Not the sound. Just the letters on the page."
+  ],
+  [
+   "maddie",
+   "This was its first try."
+  ],
+  [
+   "maddie",
+   "Oh no. That's terrible!"
+  ],
+  [
+   "maddie",
+   "But it kept practicing. Four hundred rounds later…"
+  ],
+  [
+   "maddie",
+   "Wait. That's almost a song!"
+  ],
+  [
+   "maddie",
+   "Three thousand rounds. Now… listen to this."
+  ],
+  [
+   "maddie",
+   "That song did not exist this morning. A computer made it up!"
+  ],
+  [
+   "maddie",
+   "No music teacher. No fancy machine. Just M I T's free lab."
+  ],
+  [
+   "maddie",
+   "Want to try it yourself? Comment MIT, or send me this reel."
+  ],
+  [
+   "maddie",
+   "And follow, for the next experiment."
+  ]
+ ]
+}
