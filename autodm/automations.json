@@ -1667,6 +1667,32 @@
       "comment_replies_off": [],
       "only_keywords": false,
       "shared_reel": true
+    },
+    {
+      "id": "mitsong",
+      "active": true,
+      "reel": "",
+      "reels": [],
+      "caption_has": "#aimademusic",
+      "reel_first": true,
+      "keywords": [
+        "mit"
+      ],
+      "comment_replies": [],
+      "opening": "Hey {{name}} 🎵 Want to make your own AI song with MIT’s free lab? Tap below 👇",
+      "opening_button": "Send the lab 🎵",
+      "follow_gate": true,
+      "follow_text": "Almost there {{name}}! 😄 The link is for followers. Follow @maddiee.makess and tap below 👇",
+      "follow_button": "I followed ✅",
+      "final_text": "Here you go {{name}} 🎵 The free lab, the steps, and every song from the reel 👇",
+      "link_label": "Open the lab 🎵",
+      "link": "https://madhureddy18.github.io/ai.jugaadd/p/mitsong/",
+      "direct": false,
+      "direct_text": "Here you go {{name}} 🎵 The free lab, the steps, and every song from the reel https://madhureddy18.github.io/ai.jugaadd/p/mitsong/",
+      "any_comment": true,
+      "comment_replies_off": [],
+      "only_keywords": false,
+      "shared_reel": true
     }
   ],
   "default": null,

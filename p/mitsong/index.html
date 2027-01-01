@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The song a computer wrote, and how to make yours</title>
+<meta name="description" content="Hear the AI songs and run MIT’s free music lab yourself.">
+<style>
+:root{--bg:#0c0c12;--card:#16161f;--ink:#f3f3f8;--mute:#a4a4ba;--red:#ffb84a;--grn:#36e27a;--y:#ffd34a;--org:#ff8a3d;--line:rgba(255,190,61,.28)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:680px;margin:0 auto;padding:0 16px 60px}
+.hero{padding:34px 4px 10px}.hero h1{margin:0 0 6px;font-size:clamp(28px,8vw,40px);line-height:1.1;color:var(--red)}.hero p{margin:0;color:var(--mute)}
+.rule{background:rgba(54,226,122,.1);border:1px solid rgba(54,226,122,.5);border-radius:14px;padding:12px 14px;margin:18px 0}
+.warn{background:rgba(255,138,61,.1);border:1px solid rgba(255,138,61,.55);border-radius:14px;padding:12px 14px;margin:18px 0}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px 12px;margin:12px 0}
+.card h2{margin:0 0 8px;font-size:18px;padding-right:34px}.num{position:absolute;top:12px;right:14px;color:var(--y);font-weight:800}
+.card ul,.card ol{margin:6px 0 8px;padding-left:20px}.card li{margin:5px 0}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid rgba(255,255,255,.08);padding:7px 4px;text-align:left;vertical-align:top}th{color:var(--mute);font-weight:600}
+.free{color:var(--grn);font-weight:700}.part{color:var(--org);font-weight:700}
+.foot{color:var(--mute);font-size:13px;margin-top:22px}a{color:var(--y)}
+.pr{position:relative;background:#0a0a10;border:1px solid var(--line);border-radius:12px;padding:12px 14px 46px;margin:10px 0;white-space:pre-wrap;font:14px/1.55 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+.cp{position:absolute;right:10px;bottom:8px;background:var(--y);color:#111;border:0;border-radius:9px;padding:8px 14px;font:700 13px system-ui}</style></head>
+<body><main>
+<div class="hero"><p>🎬 from @maddiee.makess</p><h1>Make your own AI song</h1><p>MIT’s free lab, step by step. Plus every song from the reel.</p></div>
+<div class="card"><h2>Hear how it learned</h2><p><b>Round 0: its first try</b><br><audio controls preload="none" src="first.mp3" style="width:100%;margin-top:6px"></audio></p><p><b>Round 400: “Misic in the Sorna”</b><br><audio controls preload="none" src="mid.mp3" style="width:100%;margin-top:6px"></audio></p><p><b>Round 3,000: “Genty Maidsoom”, only the computer’s tune</b><br><audio controls preload="none" src="lead.mp3" style="width:100%;margin-top:6px"></audio></p><p><b>The same tune with our guitar, bass and drum</b><br><audio controls preload="none" src="final.mp3" style="width:100%;margin-top:6px"></audio></p></div>
+<div class="card"><h2>Run the lab yourself</h2><ol><li><a href="https://colab.research.google.com/github/MITDeepLearning/introtodeeplearning/blob/master/lab1/PT_Part2_Music_Generation.ipynb">Open the music lab</a> in Google Colab. You need a free Google account.</li><li>Choose <b>Runtime → Change runtime type → GPU</b>.</li><li>Make a free account on <a href="https://www.comet.com/signup">Comet</a> and paste your key where the lab asks. It draws the progress chart.</li><li>Run the boxes from top to bottom. Some have a <b>TODO</b>, which is a small gap for you to fill.</li><li>Stuck? Compare with <a href="https://github.com/MITDeepLearning/introtodeeplearning/blob/master/lab1/solutions/PT_Part2_Music_Generation_Solution.ipynb">MIT’s own answers</a>.</li><li>The last boxes write new songs and play them.</li></ol></div>
+<div class="card"><h2>Never coded? Use this while you do it</h2><div class="pr">I am doing MIT 6.S191 Lab 1 Part 2 (music generation with an LSTM) in Google Colab. I am a beginner. I will paste one code box at a time. Explain what it does in 3 simple lines. If it has a TODO, give me a hint first and the answer only when I ask. If I paste an error, tell me the fix in one step.</div></div>
+<div class="card"><h2>What we did</h2><p>We used MIT’s lab with its normal settings: 817 Irish tunes written as letters, 3,000 rounds of practice. It took 13 minutes on an ordinary computer processor, without a graphics card. Then we let it write many songs and picked the one we liked most.</p><p>This is exactly what it wrote, title included:</p><div class="pr">X:5
+T:Genty Maidsoom
+Z: id:dc-reel-230
+M:C
+L:1/8
+K:A Dorian
+A2BA BAGB|A2AG A2EA|ABcd e2de|dBAG E2 G2|D2 GE EDB,2|!
+EAAB G2EG|A3B cBcd|eAcA eAcA|dcAG FDDC|B,DFA d2ef|g3f edBc|ABcd efge|dBA:|!
+Bd|e3g eaa^g|a^gab a=ged|dcBA G2|A2AB c2A2|ABcd efge|dcAd cABG|!
+Add2 fAeA|fAec dcBA|EFGE FGAG|FGAc BGG|]!</div></div>
+<div class="card"><h2>Want the full class?</h2><p><a href="https://madhureddy18.github.io/ai.jugaadd/p/mit/">All 9 MIT lectures, 3 labs and a simple plan</a></p></div>
+<div class="warn"><b>Good to know:</b> many songs it writes are bad or broken, and that’s normal. It learned the style from old tunes, so small bits can sound familiar. We compared ours with all 817: no more than 11 notes in a row match any of them.</div>
+<p class="foot">Lab: © MIT Introduction to Deep Learning, introtodeeplearning.com, MIT License. Page made by @maddiee.makess, not by MIT.</p>
+</main><script>document.querySelectorAll('.pr').forEach(function(d){var t=d.textContent,b=document.createElement('button');b.className='cp';b.textContent='Copy';b.onclick=function(){function ok(){b.textContent='Copied ✓';setTimeout(function(){b.textContent='Copy'},1500)}if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,sel);else sel();function sel(){var r=document.createRange();r.selectNodeContents(d.firstChild);var s=getSelection();s.removeAllRanges();s.addRange(r)}};d.appendChild(b)})</script></body></html>
