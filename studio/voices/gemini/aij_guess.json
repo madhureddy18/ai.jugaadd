@@ -1,0 +1,59 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.2,
+ "style": "Young, charming quiz show host who is also your friend. Curious, playful, teasing, warm, close to the microphone. Real pauses, as if waiting for the listener to answer. Never announcer-like, never shouting, never robotic, clear medium-fast pace. Line 1: a game, inviting, leaves the line hanging. Line 2: happy, a little smug. Line 3: explaining simply, each 'next' quicker. Line 4: impressed. Line 5: teasing, leaves the line hanging. Line 6: laughing, then deadpan on 'John'. Line 7: quieter, the real point. Line 8: clever, then delighted on 'Rahul'. Line 9: clear, counting on fingers. Line 10: warm, cheeky. Line 11: a playful whisper, like starting the game again.",
+ "takes": [
+  {
+   "name": "guess1",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "Finish this line. Twinkle, twinkle, little…"
+  ],
+  [
+   "maddie",
+   "Star! You guessed it before I said it."
+  ],
+  [
+   "maddie",
+   "That's how ChatGPT talks too. It guesses the next word. Then the next. Then the next."
+  ],
+  [
+   "maddie",
+   "We tested a small AI. Star? Ninety one percent sure."
+  ],
+  [
+   "maddie",
+   "But now, try this one. My best friend's name is…"
+  ],
+  [
+   "maddie",
+   "It has no idea! But it still gives you a name. John."
+  ],
+  [
+   "maddie",
+   "That's one reason AI makes things up. It would rather guess than stay quiet."
+  ],
+  [
+   "maddie",
+   "So tell it first. My best friend is Rahul. Now ask again. Rahul! Thirty five percent. With just one line."
+  ],
+  [
+   "maddie",
+   "So next time, tell it three things first. Who you are. What you want. And one example."
+  ],
+  [
+   "maddie",
+   "Send this to the friend who says AI always lies. And follow."
+  ],
+  [
+   "maddie",
+   "Okay… one more."
+  ]
+ ]
+}
