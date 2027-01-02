@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mosquito Night: play it, and the exact words</title>
+<meta name="description" content="Play the game and copy the prompts to make your own.">
+<style>
+:root{--bg:#0c0c12;--card:#16161f;--ink:#f3f3f8;--mute:#a4a4ba;--red:#ffe14d;--grn:#36e27a;--y:#ffd34a;--org:#ff8a3d;--line:rgba(255,190,61,.28)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:680px;margin:0 auto;padding:0 16px 60px}
+.hero{padding:34px 4px 10px}.hero h1{margin:0 0 6px;font-size:clamp(28px,8vw,40px);line-height:1.1;color:var(--red)}.hero p{margin:0;color:var(--mute)}
+.rule{background:rgba(54,226,122,.1);border:1px solid rgba(54,226,122,.5);border-radius:14px;padding:12px 14px;margin:18px 0}
+.warn{background:rgba(255,138,61,.1);border:1px solid rgba(255,138,61,.55);border-radius:14px;padding:12px 14px;margin:18px 0}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px 12px;margin:12px 0}
+.card h2{margin:0 0 8px;font-size:18px;padding-right:34px}.num{position:absolute;top:12px;right:14px;color:var(--y);font-weight:800}
+.card ul,.card ol{margin:6px 0 8px;padding-left:20px}.card li{margin:5px 0}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid rgba(255,255,255,.08);padding:7px 4px;text-align:left;vertical-align:top}th{color:var(--mute);font-weight:600}
+.free{color:var(--grn);font-weight:700}.part{color:var(--org);font-weight:700}
+.foot{color:var(--mute);font-size:13px;margin-top:22px}a{color:var(--y)}
+.pr{position:relative;background:#0a0a10;border:1px solid var(--line);border-radius:12px;padding:12px 14px 46px;margin:10px 0;white-space:pre-wrap;font:14px/1.55 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+.cp{position:absolute;right:10px;bottom:8px;background:var(--y);color:#111;border:0;border-radius:9px;padding:8px 14px;font:700 13px system-ui}</style></head>
+<body><main>
+<div class="hero"><p>🎬 from @maddiee.makess</p><h1>Mosquito Night</h1><p>Play it. Then make your own, without writing code.</p></div>
+<div class="card"><h2>Play it first</h2><p><a href="https://madhureddy18.github.io/ai.jugaadd/p/mosquito/">▶ Play Mosquito Night</a></p><p>Drag the bat with your finger. Zap them before they reach you. The boss comes at 25 points. My score in the reel: <b>126</b>.</p></div>
+<div class="card"><h2>1. The first prompt</h2><p>Open Claude, ChatGPT or Gemini and paste this:</p><div class="pr">Make me a small mobile game in ONE HTML file, no libraries.
+The idea: one electric mosquito bat, one dark bedroom at night, and a lot of mosquitoes.
+I drag the bat with my finger. Mosquitoes fly towards me and get bigger. If the bat touches one, it gets zapped with sparks and I score a point. If one reaches me, it bites and I lose one of 3 hearts.
+Draw everything with code: a bedroom with a moon in the window, a lamp, a bed, cartoon mosquitoes with big angry eyes, and a yellow bat with lightning on the net.
+Portrait screen, big score on top, a play button, a game over screen with my best score. Explain nothing, just give me the full file.</div></div>
+<div class="card"><h2>2. Then I got greedy</h2><div class="pr">Now make it harder as my score goes up: more mosquitoes, and faster. Add combos if I zap them quickly.
+At 25 points bring a BOSS mosquito: huge, red, with a crown, a moustache and a health bar. It needs many hits. Shake the screen when it arrives and when it dies.
+Add zap sounds and a buzzing sound, made with code. Give me the full file again.</div></div>
+<div class="card"><h2>3. If something breaks</h2><div class="pr">Here is what went wrong: [SAY WHAT YOU SEE]. Fix only that, and give me the full file again.</div></div>
+<div class="card"><h2>Put it on your phone</h2><ol><li>The chat usually shows a preview. Play it there first.</li><li>Save the code as <b>index.html</b>.</li><li>Drop the file on <a href="https://app.netlify.com/drop">Netlify Drop</a> or put it on GitHub Pages. Both have a free plan. You get a link that opens on any phone.</li></ol></div>
+<div class="card"><h2>Make it yours</h2><ul><li>Auntie’s chappal against cockroaches</li><li>Catch the chai glasses before they fall</li><li>Dodge the potholes on a scooter</li></ul><p>Change the idea line in the first prompt. Keep the rest.</p></div>
+<div class="warn"><b>Good to know:</b> AI gives a different game every time, and the first version often has a bug. We polished ours in a few more rounds, and made it with Claude. Free AI plans have daily limits, so you may need to continue the next day.</div>
+<p class="foot">Made by @maddiee.makess · 2 January 2027</p>
+</main><script>document.querySelectorAll('.pr').forEach(function(d){var t=d.textContent,b=document.createElement('button');b.className='cp';b.textContent='Copy';b.onclick=function(){function ok(){b.textContent='Copied ✓';setTimeout(function(){b.textContent='Copy'},1500)}if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,sel);else sel();function sel(){var r=document.createRange();r.selectNodeContents(d.firstChild);var s=getSelection();s.removeAllRanges();s.addRange(r)}};d.appendChild(b)})</script></body></html>
