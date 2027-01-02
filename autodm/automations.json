@@ -1693,6 +1693,58 @@
       "comment_replies_off": [],
       "only_keywords": false,
       "shared_reel": true
+    },
+    {
+      "id": "makegame",
+      "active": true,
+      "reel": "",
+      "reels": [],
+      "caption_has": "#mosquitogame",
+      "reel_first": true,
+      "keywords": [
+        "game"
+      ],
+      "comment_replies": [],
+      "opening": "Hey {{name}} 🦟 Want to play it, and get the exact words I used? Tap below 👇",
+      "opening_button": "Send the game 🦟",
+      "follow_gate": true,
+      "follow_text": "Almost there {{name}}! 😄 The link is for followers. Follow @maddiee.makess and tap below 👇",
+      "follow_button": "I followed ✅",
+      "final_text": "Here you go {{name}} 🦟 Play the game, and copy the prompts to make your own 👇",
+      "link_label": "Open the game 🦟",
+      "link": "https://madhureddy18.github.io/ai.jugaadd/p/makegame/",
+      "direct": false,
+      "direct_text": "Here you go {{name}} 🦟 Play the game, and copy the prompts to make your own https://madhureddy18.github.io/ai.jugaadd/p/makegame/",
+      "any_comment": true,
+      "comment_replies_off": [],
+      "only_keywords": false,
+      "shared_reel": true
+    },
+    {
+      "id": "googleclass",
+      "active": true,
+      "reel": "",
+      "reels": [],
+      "caption_has": "#googleaiclass",
+      "reel_first": true,
+      "keywords": [
+        "google"
+      ],
+      "comment_replies": [],
+      "opening": "Hey {{name}} 🎓 Want both free Google classes and the day by day plan? Tap below 👇",
+      "opening_button": "Send the links 🎓",
+      "follow_gate": true,
+      "follow_text": "Almost there {{name}}! 😄 The link is for followers. Follow @maddiee.makess and tap below 👇",
+      "follow_button": "I followed ✅",
+      "final_text": "Here you go {{name}} 🎓 Both free classes and the plan to 25 January 👇",
+      "link_label": "Open the plan 🎓",
+      "link": "https://madhureddy18.github.io/ai.jugaadd/p/google/",
+      "direct": false,
+      "direct_text": "Here you go {{name}} 🎓 Both free classes and the plan to 25 January https://madhureddy18.github.io/ai.jugaadd/p/google/",
+      "any_comment": true,
+      "comment_replies_off": [],
+      "only_keywords": false,
+      "shared_reel": true
     }
   ],
   "default": null,
