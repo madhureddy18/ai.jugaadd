@@ -1,0 +1,16 @@
+name: show hidden comments
+on:
+  workflow_dispatch:
+    inputs:
+      code: { description: 'Reel code from its link, e.g. Dhr5uAQNtwD', required: true }
+jobs:
+  unhide:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node tools/unhide.js
+        env:
+          IG_TOKEN: ${{ secrets.AIJUGAADIGTOKEN }}
+          CODE: ${{ github.event.inputs.code }}
