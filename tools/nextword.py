@@ -1,7 +1,7 @@
 # What does a small open AI model guess as the next word? Prints real probabilities.
 import torch,sys
 from transformers import AutoModelForCausalLM,AutoTokenizer
-P=["Twinkle, twinkle, little","Twinkle twinkle little","My favourite food is","My favourite food in the world is","I love to eat","I am from Hyderabad. It is Sunday. My favourite food is","I'm from Hyderabad and it's Sunday lunch. My favourite food is","I am from Hyderabad, it is Sunday, and my favourite food is","The capital of India is","Good morning, how are","My best friend's name is","Once upon a"]
+P=["Twinkle, twinkle, little","My best friend's name is","Rahul is my best friend. My best friend's name is","My best friend is Rahul. My best friend's name is","My best friend is Rahul. We grew up together. My best friend's name is","I grew up with Rahul, my best friend. My best friend's name is"]
 for name in sys.argv[1:]:
     tk=AutoTokenizer.from_pretrained(name);m=AutoModelForCausalLM.from_pretrained(name,torch_dtype=torch.float32).eval();print('#####',name,sum(p.numel() for p in m.parameters())//10**6,'M')
     for p in P:
