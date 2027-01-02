@@ -1,0 +1,10 @@
+const{chromium}=require('playwright');const fs=require('fs');(async()=>{const b=await chromium.launch({args:['--no-sandbox']});const g=await b.newPage({viewport:{width:540,height:960},deviceScaleFactor:2});g.on('pageerror',e=>console.log('ERR',e.message));await g.goto('file:///home/claude/ai.jugaadd/p/mosquito/index.html?demo=1');await g.waitForTimeout(500);
+const out={};
+await g.evaluate(()=>{window.AI=(mode)=>{const L=G.M.filter(m=>m.boss?m.t>.9||mode==='fight':m.z>.22).sort((a,b)=>(b.boss?2:b.z)-(a.boss?2:a.z));const q=window.q||(window.q={x:270,y:600});let X=270+60*Math.sin(G.s.T*1.3),Y=560+30*Math.sin(G.s.T*2);if(L[0]){const[a,c]=G.pos(L[0]);if(L[0].boss){const w=Math.sin(G.s.T*16);X=a+w*120;Y=c+80+40*Math.cos(G.s.T*16)}else{X=a;Y=c+52}}if(mode==='hold'){X=270+14*Math.sin(G.s.T*30);Y=720}const k=mode==='fight'?.34:.17;q.x+=(X-q.x)*k;q.y+=(Math.max(160,Y)-q.y)*k;G.bat.tx=q.x;G.bat.ty=q.y}});
+async function clip(name,n,modef){const ev=[];for(let i=0;i<n;i++){const r=await g.evaluate(([m])=>{const a=G.s;for(let k=0;k<2;k++){AI(m);G.step(1/60)}G.draw();const z=G.s;return[a.score,z.score,a.hp,z.hp,z.lives,a.lives]},[modef(i)]);if(r[1]!==r[0])ev.push([+(i/30).toFixed(3),r[1]-r[0],r[1]]);if(r[4]!==r[5])console.log('life lost',name,i);await g.screenshot({path:`/home/claude/real/game/g/${name}_${String(i).padStart(4,'0')}.jpg`,type:'jpeg',quality:93})}out[name]=ev;console.log(name,JSON.stringify(ev),JSON.stringify(await g.evaluate(()=>G.s)))}
+await g.evaluate(()=>{for(let i=0;i<60;i++)G.step(1/60);G.draw()});await clip('M',130,()=>'');   // menu
+await g.evaluate(()=>{G.start();G.set({best:92,bossAt:9999,score:0});for(let i=0;i<100;i++){G.step(1/60)}});await clip('A',125,()=>'');
+await g.evaluate(()=>{G.set({score:44});for(let i=0;i<50;i++){AI('');G.step(1/60)}});await clip('B',145,()=>'');
+await g.evaluate(()=>{G.set({bossAt:0})});let first=true;
+await g.evaluate(()=>{G.step(1/60);G.set({hp:7})});await clip('C',130,i=>i<43?'hold':'fight');
+fs.writeFileSync('/home/claude/real/game/ev.json',JSON.stringify(out));await b.close()})()

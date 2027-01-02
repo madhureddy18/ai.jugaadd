@@ -1,0 +1,6 @@
+const{chromium}=require('playwright');const fs=require('fs');(async()=>{const b=await chromium.launch({args:['--no-sandbox']});const g=await b.newPage({viewport:{width:540,height:960},deviceScaleFactor:2});await g.goto('file:///home/claude/ai.jugaadd/p/mosquito/index.html?demo=1');await g.waitForTimeout(500);
+const sv=async(n,f,a)=>{const u=await g.evaluate(f,a);fs.writeFileSync('/home/claude/real/game/'+n+'.png',Buffer.from(u.split(',')[1],'base64'))};
+for(let i=0;i<4;i++)await sv('mos'+i,i=>{x.setTransform(1,0,0,1,0,0);x.clearRect(0,0,c.width,c.height);x.setTransform(K,0,0,K,0,0);T=10+i*.0165;bat.x=270;bat.y=900;mosq({x:270,y:400,tx:270,ty:400,z:1.0,ph:0,wob:0,fx:1,fy:1,hit:0});return c.toDataURL()},i);
+await sv('boss',()=>{x.setTransform(1,0,0,1,0,0);x.clearRect(0,0,c.width,c.height);x.setTransform(K,0,0,K,0,0);T=0;M=[];mosq({boss:1,x:270,y:420,S:3.2,hp:0,mx:1,hit:0,ph:0});x.clearRect(0,0,540,175);return c.toDataURL()});
+await sv('bat',()=>{x.setTransform(1,0,0,1,0,0);x.clearRect(0,0,c.width,c.height);x.setTransform(K,0,0,K,0,0);bat.x=270;bat.y=430;bat.r=.25;bat.zap=.2;racket();return c.toDataURL()});
+await sv('room',()=>{draw.call;x.setTransform(1,0,0,1,0,0);x.drawImage(room(),0,0);return c.toDataURL()});await b.close()})()
