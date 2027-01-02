@@ -1,0 +1,15 @@
+name: next word test
+on:
+  workflow_dispatch:
+    inputs:
+      models: { description: 'Model names', default: 'gpt2-large Qwen/Qwen2.5-1.5B' }
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: tools }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip -q install torch --index-url https://download.pytorch.org/whl/cpu && pip -q install transformers
+      - run: python tools/nextword.py ${{ github.event.inputs.models }}
