@@ -1,0 +1,43 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.2,
+ "style": "Young, excited friend who just found something good and wants you to have it. Warm, quick, close to the microphone, playful on the catch. Never announcer-like, never shouting, never robotic, clear medium-fast pace. Line 1: big hook. Line 2: lowers his voice, the catch. Line 3: clever, sharing a trick. Line 4: encouraging. Line 5: impressed. Line 6: direct, friendly. Line 7: a smile.",
+ "takes": [
+  {
+   "name": "google1",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "Google starts a free AI class on January twenty fifth. And it's only five days long!"
+  ],
+  [
+   "maddie",
+   "But there's a catch. It's not for beginners. You need to know how AI agents work first."
+  ],
+  [
+   "maddie",
+   "So here's the trick. Google has a free beginner class too. Also five days. Do that one first."
+  ],
+  [
+   "maddie",
+   "You have three weeks. Then walk into the live class… ready!"
+  ],
+  [
+   "maddie",
+   "More than two million people have taken these classes."
+  ],
+  [
+   "maddie",
+   "Want both links, and a day by day plan? Comment GOOGLE, or send me this reel."
+  ],
+  [
+   "maddie",
+   "And follow. See you on the twenty fifth."
+  ]
+ ]
+}

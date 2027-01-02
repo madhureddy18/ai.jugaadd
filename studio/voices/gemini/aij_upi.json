@@ -1,0 +1,51 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.2,
+ "style": "Young, curious Indian friend sharing a surprising secret at a chai stall. Warm, amused, close to the microphone, storytelling with real pauses before each reveal. Never announcer-like, never shouting, never robotic, clear medium-fast pace. Line 1: a curious question. Line 2: everyday, relaxed, happy on 'ting'. Line 3: lowers his voice, a secret. Line 4: explaining simply, quick. Line 5: quick like a fast conversation. Line 6: amused. Line 7: amazed. Line 8: playful. Line 9: a smile.",
+ "takes": [
+  {
+   "name": "upi1",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "What makes U P I so fast?"
+  ],
+  [
+   "maddie",
+   "You pay ten rupees for chai. A few seconds later… ting!"
+  ],
+  [
+   "maddie",
+   "But here's the secret. Between the banks… no money has moved yet!"
+  ],
+  [
+   "maddie",
+   "Only messages did. Your phone says: pay ten rupees to the chai shop."
+  ],
+  [
+   "maddie",
+   "U P I asks your bank: is the PIN right? Is there money? Yes! Then it tells his bank: add ten rupees. Done!"
+  ],
+  [
+   "maddie",
+   "The banks settle the real money later. All together. About ten times a day."
+  ],
+  [
+   "maddie",
+   "And this happens more than nine thousand times… every second!"
+  ],
+  [
+   "maddie",
+   "Send this to the friend who always asks: did it come?"
+  ],
+  [
+   "maddie",
+   "And follow, for more like this."
+  ]
+ ]
+}

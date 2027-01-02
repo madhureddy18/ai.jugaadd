@@ -1,0 +1,47 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "fallback_models": [],
+ "temperature": 1.2,
+ "style": "Young, curious friend showing you something silly he just made. Mischievous, playful, real reactions, warm, close to the microphone, short pauses before each punchline. Never announcer-like, never shouting, never robotic, clear medium-fast pace. Line 1: big curious hook. Line 2: annoyed at mosquitoes, funny. Line 3: surprised and delighted. Line 4: greedy, cheeky grin. Line 5: genuinely scared, laughing. Line 6: proud, quiet, simple. Line 7: direct, friendly. Line 8: a playful challenge.",
+ "takes": [
+  {
+   "name": "game1",
+   "maddie": "Charon",
+   "claude": "Schedar"
+  }
+ ],
+ "lines": [
+  [
+   "maddie",
+   "Is it possible to make a game… without writing one line of code?"
+  ],
+  [
+   "maddie",
+   "I hate mosquitoes. So I told AI: give me one bat, one dark room, and a lot of mosquitoes."
+  ],
+  [
+   "maddie",
+   "Wait. It actually works!"
+  ],
+  [
+   "maddie",
+   "Then I got greedy. Make them faster. Add a boss mosquito!"
+  ],
+  [
+   "maddie",
+   "Oh no. He's huge!"
+  ],
+  [
+   "maddie",
+   "Lines of code I wrote? Zero. And it opens on any phone. No download."
+  ],
+  [
+   "maddie",
+   "Want to play it, and get the exact words I used? Comment GAME, or send me this reel."
+  ],
+  [
+   "maddie",
+   "And follow. But first… beat my score!"
+  ]
+ ]
+}
